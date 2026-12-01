@@ -58,9 +58,9 @@ h2{font-size:18px;margin:18px 0 8px}
 .tile b{font-size:15px}
 .tile span{font-size:12.5px;color:var(--muted)}
 .empty{padding:24px 8px;text-align:center;color:var(--muted)}
-.tabs{position:fixed;inset:auto 0 0 0;z-index:10;display:grid;grid-template-columns:repeat(5,1fr);
+.tabs{position:fixed;inset:auto 0 0 0;z-index:10;display:grid;grid-template-columns:repeat(6,1fr);
   background:var(--card);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
-.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 9px;font-size:11.5px;color:var(--muted);text-decoration:none}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 9px;font-size:10.5px;color:var(--muted);text-decoration:none}
 .tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tabs a[aria-current=page]{color:var(--accent);font-weight:600}
 .sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center}
@@ -172,3 +172,12 @@ ul.checks li::before{content:"✓";position:absolute;left:2px;color:var(--ok);fo
 
 .note.lawdiff{background:var(--bg);border:1px dashed var(--line);color:var(--muted);margin-top:14px}
 .note.lawdiff b{color:var(--ink)}
+
+/* zakładka Ustawa */
+.usgsec{scroll-margin-top:60px}
+.usgsec h2{margin:0 0 6px;font-size:17px}
+.usgsec ul{margin:0;padding-left:18px}
+.usgsec li{margin:4px 0;line-height:1.4;font-size:14.5px}
+.chips.usgjump{position:sticky;top:calc(56px + var(--safe-t));z-index:2;background:var(--bg);padding:8px 0;margin:0 0 6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.chips.usgjump .chip{flex:0 0 auto}
+.usgsec{scroll-margin-top:120px}

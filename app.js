@@ -202,6 +202,17 @@
             ${openQ(w) ? `<div class="row"><span class="badge warn">Sprawdź i powiedz mi (${openQ(w)})</span></div>` : ''}</button>`).join('')}</div>`;
     },
 
+    ustawa() {
+      const k = DB.kafle.filter(x => x.sekcja === 'usg'), src = DB.zrodla.usg || {};
+      view.innerHTML = `<h1>Ustawa o strażach gminnych</h1>
+        <p class="small muted" style="margin:-6px 0 10px">Najważniejsze przepisy w punktach. ${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.nazwa)}</a>` : esc(src.nazwa || '')}</p>
+        <div class="chips jump usgjump">${k.map(x => `<button class="chip" data-jump="sec-${esc(x.id)}">${esc(x.tytul.replace(/ \(.*\)$/, ''))}</button>`).join('')}</div>
+        ${k.map(x => `<section class="answer usgsec" id="sec-${esc(x.id)}"><h2>${esc(x.tytul)}</h2>
+          <ul>${x.punkty.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+          ${x.id === 'usg-spb' ? `<button class="btn" data-kafel="spb-katalog" style="width:100%;margin-top:6px">Środki przymusu bezpośredniego – szczegóły</button>` : ''}</section>`).join('')}
+        <p class="disclaimer">Sprawdzono z tekstem ustawy: ${esc(DB.dataBazy)}. Zawsze sprawdź aktualny tekst aktu.</p>`;
+    },
+
     nowy() {
       const k = DB.kafle.filter(x => x.sekcja === 'nowy');
       view.innerHTML = `<h1>Nowy strażnik</h1><div class="tiles">${k.map(x => `

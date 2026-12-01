@@ -1,6 +1,6 @@
 {
- "wersja": "0.10",
- "dataBazy": "2026-11-19",
+ "wersja": "0.11",
+ "dataBazy": "2026-12-01",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
   "kw": {
@@ -44,7 +44,7 @@
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2019/2310/text.html"
   },
   "usg": {
-   "nazwa": "Ustawa o strażach gminnych – t.j. Dz.U. 2021 poz. 1763",
+   "nazwa": "Ustawa z 29.08.1997 o strażach gminnych – t.j. Dz.U. 2021 poz. 1763 (bez zmian po tekście jednolitym, stan 26.07.2026)",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2021/1763/text/T/D20211763L.pdf"
   },
   "uwt": {
@@ -238,6 +238,10 @@
   "spb37": {
    "nazwa": "Art. 36–37 u. ŚPB, t.j. Dz.U. 2026 poz. 244 (LexLege/ArsLege)",
    "url": "https://arslege.pl/ustawa-o-srodkach-przymusu-bezposredniego-i-broni-palnej/k1027/a69244/"
+  },
+  "ud482": {
+   "nazwa": "Projekt UD 482 – założenia nowelizacji ustawy o strażach gminnych (wykaz prac RM, 29.09.2026)",
+   "url": "https://autoblog.spidersweb.pl/straz-miejska-nowe-uprawnienia-2026"
   }
  },
  "wpisy": [
@@ -8154,9 +8158,253 @@
     "spb11",
     "spb37"
    ]
+  },
+  {
+   "id": "usg-tworzenie",
+   "sekcja": "usg",
+   "tytul": "Czym jest straż i kto ją tworzy",
+   "potoczne": [
+    "kto tworzy straż",
+    "straż miejska a gminna",
+    "kto powołuje straż",
+    "komendant straży",
+    "regulamin straży",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "Straż to samorządowa, umundurowana formacja do ochrony porządku publicznego na terenie gminy (art. 1 ust. 1).",
+    "Tworzy ją rada gminy uchwałą, po opinii komendanta wojewódzkiego Policji; zawiadamia wojewodę. Bez opinii po 14 dniach od wniosku (art. 2 ust. 1–2).",
+    "W gminie z burmistrzem lub prezydentem miasta: „straż miejska” (art. 2 ust. 3). Wrocław – Rada Miejska tworzy, prezydent kieruje.",
+    "Sąsiednie gminy jednego województwa mogą mieć wspólną straż na podstawie porozumienia (art. 3). Rozwiązuje – rada gminy, ta sama procedura (art. 4).",
+    "Komendanta zatrudnia wójt, burmistrz lub prezydent miasta po opinii komendanta wojewódzkiego Policji; jest jego przełożonym (art. 7 ust. 1–2).",
+    "Regulamin straży nadaje rada gminy (art. 8 ust. 2)."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg"
+   ]
+  },
+  {
+   "id": "usg-nadzor",
+   "sekcja": "usg",
+   "tytul": "Nadzór i współpraca z Policją",
+   "potoczne": [
+    "nadzór nad strażą",
+    "wojewoda straż",
+    "współpraca z policją",
+    "porozumienie z policją",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "Nadzór ogólny: wójt, burmistrz, prezydent miasta (art. 9 ust. 1).",
+    "Nadzór nad uprawnieniami z art. 12, użyciem ŚPB i broni oraz ewidencją: wojewoda przy pomocy komendanta wojewódzkiego Policji – kontrole i zalecenia pokontrolne (art. 9 ust. 2–3).",
+    "Współpraca z Policją, w tym porozumienie o współpracy (art. 9 ust. 4–5).",
+    "W sytuacjach kryzysowych wojewoda może zarządzić wspólne działania z Policją (art. 9 ust. 5a–5b).",
+    "Ewidencja etatów, wyposażenia i wyników oraz przekazywanie informacji (art. 9a–9b)."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg"
+   ]
+  },
+  {
+   "id": "usg-zadania",
+   "sekcja": "usg",
+   "tytul": "Zadania straży (art. 11)",
+   "potoczne": [
+    "zadania straży",
+    "cele straży",
+    "po co jest straż",
+    "art 11 usg",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "Ogólnie: ochrona porządku publicznego wynikająca z ustaw i aktów prawa miejscowego (art. 10 ust. 1).",
+    "pkt 1 – ochrona spokoju i porządku w miejscach publicznych.",
+    "pkt 2 – czuwanie nad porządkiem i kontrola ruchu drogowego w zakresie z PoRD (art. 129b).",
+    "pkt 2a – kontrola publicznego transportu zbiorowego (art. 45 ust. 1 u.p.t.z.).",
+    "pkt 3 – współdziałanie przy ratowaniu życia i zdrowia, usuwaniu awarii i skutków klęsk.",
+    "pkt 4 – zabezpieczenie miejsca przestępstwa lub katastrofy do przyjazdu służb, ustalenie świadków.",
+    "pkt 5 – ochrona obiektów komunalnych i urządzeń użyteczności publicznej.",
+    "pkt 6 – współpraca przy ochronie porządku na zgromadzeniach i imprezach.",
+    "pkt 7 – doprowadzanie osób nietrzeźwych do izby wytrzeźwień lub miejsca zamieszkania.",
+    "pkt 8 – informowanie o zagrożeniach, profilaktyka przestępstw i wykroczeń.",
+    "pkt 9 – konwojowanie dokumentów, wartości i pieniędzy na potrzeby gminy.",
+    "Ust. 2–3: obserwowanie i rejestrowanie obrazu w miejscach publicznych (monitoring)."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg"
+   ]
+  },
+  {
+   "id": "usg-uprawnienia",
+   "sekcja": "usg",
+   "tytul": "Uprawnienia strażnika (art. 12)",
+   "potoczne": [
+    "uprawnienia strażnika",
+    "co może strażnik",
+    "kontrola osobista",
+    "przeszukanie bagażu",
+    "art 12 usg",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "pkt 1 – pouczenia, zwracanie uwagi, ostrzeganie, inne środki oddziaływania wychowawczego.",
+    "pkt 2 – legitymowanie w celu ustalenia tożsamości (w uzasadnionych przypadkach).",
+    "pkt 3 – ujęcie osoby stwarzającej oczywiste zagrożenie dla życia, zdrowia lub mienia i przekazanie Policji.",
+    "pkt 3a – kontrola osobista i przeglądanie bagażu podręcznego (uzasadnione podejrzenie czynu zabronionego albo przy ujęciu).",
+    "pkt 3b – sprawdzenie prewencyjne osób doprowadzanych (pkt 7 art. 11).",
+    "pkt 4 – mandaty karne.",
+    "pkt 5 – czynności wyjaśniające, wnioski o ukaranie, oskarżyciel publiczny, środki odwoławcze (k.p.w.).",
+    "pkt 6 – usuwanie pojazdów i blokowanie kół (PoRD).",
+    "pkt 7 – polecenia określonego zachowania, w granicach niezbędnych do czynności z pkt 1–6.",
+    "pkt 8 – żądanie pomocy od instytucji państwowych i samorządowych.",
+    "pkt 9 – w nagłych przypadkach prośba o pomoc do firm, organizacji i osób.",
+    "Zawsze: poszanowanie godności i praw człowieka, jak najmniejsze naruszenie dóbr osobistych (ust. 1a).",
+    "Kontrola osobista: protokół; zażalenie do sądu rejonowego w ciągu 7 dni (ust. 1c–1n)."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg"
+   ]
+  },
+  {
+   "id": "usg-spb",
+   "sekcja": "usg",
+   "tytul": "Środki przymusu i broń (art. 14–17)",
+   "potoczne": [
+    "śpb",
+    "środki przymusu",
+    "broń straż",
+    "paralizator",
+    "pałka",
+    "kajdanki",
+    "gaz",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "ŚPB w przypadkach z art. 11 pkt 1–6, 8–10 i 12–14 ustawy o ŚPB (art. 14 ust. 1).",
+    "Dozwolone: siła fizyczna (techniki transportowe, obrony, obezwładnienia), kajdanki na ręce, pałka służbowa, pies służbowy, ręczny miotacz substancji obezwładniających, paralizator (art. 14 ust. 1).",
+    "Wobec zwierzęcia bezpośrednio zagrażającego życiu lub zdrowiu – siatka obezwładniająca (art. 14 ust. 3).",
+    "Broń palna: tylko w przypadkach z art. 45 pkt 1 lit. a, b, e i pkt 2 oraz art. 47 pkt 3, 5, 6 u. ŚPB (art. 14 ust. 2); straż może ją mieć do ochrony obiektów komunalnych i konwojów – art. 11 pkt 5 i 9 (art. 15 ust. 1 pkt 1).",
+    "Paralizatory powyżej 10 mA i broń – na podstawie świadectwa broni (art. 15).",
+    "Użycie, wykorzystanie i dokumentowanie – według ustawy o ŚPB (art. 14 ust. 4).",
+    "Szczegóły (zasady, obowiązki po użyciu) – kafel „Środki przymusu bezpośredniego”."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg",
+    "spb"
+   ]
+  },
+  {
+   "id": "usg-kadry",
+   "sekcja": "usg",
+   "tytul": "Kto może być strażnikiem, szkolenie, stanowiska",
+   "potoczne": [
+    "wymagania strażnik",
+    "aplikant",
+    "szkolenie podstawowe",
+    "egzamin",
+    "stanowiska straż",
+    "ślubowanie",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "Wymagania (art. 24): obywatelstwo polskie, ukończone 21 lat, pełnia praw publicznych, co najmniej wykształcenie średnie lub średnie branżowe, nienaganna opinia, sprawność fizyczna i psychiczna, niekaralność za umyślne przestępstwo lub przestępstwo skarbowe z oskarżenia publicznego, uregulowany stosunek do służby wojskowej.",
+    "Badania lekarskie i psychologiczne (art. 24a).",
+    "Pierwsza umowa: na czas określony do 12 miesięcy, w tym czasie szkolenie podstawowe (art. 25 ust. 1).",
+    "Szkolenie kończy egzamin przed komisją powołaną przez komendanta wojewódzkiego Policji (art. 25 ust. 2).",
+    "Po zdanym egzaminie: umowa do 3 lat albo na czas nieokreślony (art. 25 ust. 3). Zadania strażnika wykonuje osoba po pozytywnym szkoleniu (art. 10 ust. 2).",
+    "Ślubowanie przy zatrudnieniu (art. 26).",
+    "Stanowiska (art. 8a): aplikant → młodszy strażnik → strażnik → starszy strażnik → młodszy specjalista → specjalista → starszy specjalista → młodszy inspektor → inspektor → starszy inspektor → zastępca kierownika → kierownik → zastępca naczelnika → naczelnik → zastępca komendanta → komendant."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg"
+   ]
+  },
+  {
+   "id": "usg-obowiazki",
+   "sekcja": "usg",
+   "tytul": "Obowiązki, mundur, legitymacja, ochrona prawna",
+   "potoczne": [
+    "obowiązki strażnika",
+    "legitymacja służbowa",
+    "przedstawienie się",
+    "funkcjonariusz publiczny",
+    "mundur",
+    "partia polityczna",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "Obowiązki (art. 27): przestrzegać prawa i wykonywać polecenia przełożonych, szanować godność obywateli i własną, zachować tajemnicę, interweniować przy zagrożeniu życia, zdrowia, mienia lub dóbr osobistych, być uprzejmym, podnosić kwalifikacje, zachowywać się godnie także poza pracą.",
+    "Przy czynnościach z art. 12 podajesz imię i nazwisko; na żądanie okazujesz legitymację tak, by dało się zanotować nazwisko i organ (art. 22).",
+    "Strażnik korzysta z ochrony prawnej jak funkcjonariusz publiczny (art. 23).",
+    "Mundur, legitymacja, znak identyfikacyjny i emblemat gminy – obowiązkowo przy wykonywaniu zadań (art. 21 ust. 1).",
+    "Zakaz członkostwa w partii politycznej (art. 30 ust. 2); inne zajęcie zarobkowe tylko za zgodą komendanta (art. 31).",
+    "Zawieszenie w obowiązkach przy postępowaniu karnym (art. 26a)."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg"
+   ]
+  },
+  {
+   "id": "usg-zmiany",
+   "sekcja": "usg",
+   "tytul": "Planowane zmiany (projekt UD 482)",
+   "potoczne": [
+    "nowelizacja ustawy o strażach",
+    "ud 482",
+    "nowe uprawnienia straży",
+    "ustawa o strażach gminnych"
+   ],
+   "punkty": [
+    "29.09.2026 w wykazie prac legislacyjnych Rady Ministrów opublikowano założenia projektu UD 482 – kompleksowej nowelizacji ustawy o strażach gminnych.",
+    "To dopiero projekt – obecnie obowiązuje tekst z t.j. Dz.U. 2021 poz. 1763. Aplikacja zostanie zaktualizowana, gdy zmiany wejdą w życie."
+   ],
+   "sprawdzono": [
+    "Ustawa o strażach gminnych, t.j. Dz.U. 2021 poz. 1763 – odczyt 1.12.2026"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "usg",
+    "ud482"
+   ]
   }
  ],
  "zmiany": [
+  {
+   "data": "1.12.2026",
+   "tytul": "Aplikacja v0.11: zakładka „Ustawa”",
+   "opis": "Nowa zakładka na dolnym pasku: najważniejsze przepisy ustawy o strażach gminnych w punktach – kto tworzy straż, nadzór, zadania, uprawnienia, ŚPB i broń, wymagania i szkolenie, obowiązki, planowane zmiany.",
+   "zrodla": [
+    "usg"
+   ]
+  },
   {
    "data": "19.11.2026",
    "tytul": "Kwoty 20–500 zł tam, gdzie brak stawki",
