@@ -27,25 +27,52 @@
 
   function buildIndex() {
     INDEX = [];
-    const add = (item, type, fields) => {
+    ARTS = new Set();
+    const add = (item, type, fields, artFields) => {
       const weighted = [];
       fields.forEach(([txt, w]) => tokens(txt).forEach(t => weighted.push([t, w])));
+      artFields.forEach(([txt, w, main]) => artNums(txt).forEach((n, i) => {
+        weighted.push(['a' + n, i === 0 && main ? w + 2 : w]);
+        if (main) ARTS.add(n);
+      }));
       INDEX.push({ item, type, weighted, title: norm(item.tytul), phrases: (item.potoczne || []).map(norm) });
     };
     DB.wpisy.forEach(w => add(w, 'wpis', [
       [w.tytul, 3], [(w.potoczne || []).join(' '), 3], [(w.znaki || []).join(' '), 5], [w.podstawa, 4], [w.opis, 1]
-    ]));
-    DB.kafle.forEach(k => add(k, 'kafel', [[k.tytul, 3], [(k.potoczne || []).join(' '), 3], [(k.punkty || []).join(' '), 1]]));
+    ], [[w.podstawa, 6, true], [w.sm?.podstawa, 2], [w.ustawaInaczej, 2]]));
+    DB.kafle.forEach(k => add(k, 'kafel', [[k.tytul, 3], [(k.potoczne || []).join(' '), 3], [(k.punkty || []).join(' '), 1]],
+      [[k.tytul, 5], [(k.punkty || []).join(' '), 2]]));
   }
 
+  /* numery artykułów: „art. 43¹”, „art. 145a”, „art. 77‒79”, „art. 92–94” -> 431/43, 145a/145, 77, 78, 79 */
+  let ARTS = new Set();
+  function artNums(txt) {
+    const out = [], s = String(txt || '');
+    const re = /art\.?\s*(\d+)([a-z]?)([¹²³⁴⁵⁶⁷⁸⁹]?)(?:\s*[‒–-]\s*(\d+)(?![\d.]))?/gi;
+    let m;
+    while ((m = re.exec(s))) {
+      const n = +m[1], suf = m[2].toLowerCase(), sup = m[3] ? '¹²³⁴⁵⁶⁷⁸⁹'.indexOf(m[3]) + 1 : '';
+      out.push(String(n) + (suf || sup));
+      if (suf || sup) out.push(String(n));
+      if (m[4] && +m[4] > n && +m[4] - n <= 20) for (let k = n + 1; k <= +m[4]; k++) out.push(String(k));
+    }
+    return [...new Set(out)];
+  }
+  const isNum = t => /^\d+[a-z]?$/.test(t);
+
   function search(q) {
-    const qt = tokens(q), nq = norm(q);
+    const qt = tokens(q), nq = norm(q), numOnly = qt.length > 0 && qt.every(isNum);
     if (!qt.length) return [];
     const scored = INDEX.map(e => {
       let total = 0, hits = 0;
       for (const t of qt) {
         let best = 0;
         for (const [w, wt] of e.weighted) {
+          if (isNum(t)) {   // numery: tylko dokładnie (14 ≠ 145); w zapytaniu z samych numerów – tylko numery artykułów
+            if (w === 'a' + t) best = Math.max(best, wt * 2);
+            else if (w === t && !numOnly) best = Math.max(best, wt);
+            continue;
+          }
           if (w === t) best = Math.max(best, wt * 2);
           else if (w.startsWith(t) && t.length >= 2) best = Math.max(best, wt * 1.3);
           else if (t.length >= 4 && w.includes(t)) best = Math.max(best, wt);
@@ -61,6 +88,17 @@
     const all = scored.filter(r => r.hits === qt.length);
     const res = (all.length ? all : scored).sort((a, b) => b.total - a.total);
     return res.map(r => r.e);
+  }
+
+  function emptyMsg(qv) {
+    const qt = tokens(qv), nums = qt.filter(isNum);
+    if (nums.length === 1 && qt.length === 1) {
+      const n = parseInt(nums[0], 10), all = [...ARTS].filter(isNum).map(a => [a, parseInt(a, 10)]).filter(([a, v]) => String(v) === a);
+      const near = all.sort((x, y) => Math.abs(x[1] - n) - Math.abs(y[1] - n) || x[1] - y[1]).slice(0, 4).sort((x, y) => x[1] - y[1]);
+      return `<div class="empty">Brak wpisu z art. ${esc(nums[0])} w bazie aplikacji.<br><span class="small">Baza obejmuje wykroczenia, za które SM może nałożyć mandat, i najważniejsze przepisy o straży – nie cały kodeks.</span></div>
+        ${near.length ? `<p class="muted small">Najbliższe artykuły w bazie:</p><div class="chips">${near.map(([a]) => `<button class="chip" data-q="art. ${esc(a)}">art. ${esc(a)}</button>`).join('')}</div>` : ''}`;
+    }
+    return `<div class="empty">Brak wyników dla „${esc(qv)}”.<br><span class="small">Tego może jeszcze nie być w bazie prototypu.</span></div>`;
   }
 
   /* ---------- fragmenty UI ---------- */
@@ -150,7 +188,7 @@
         const cards = listCards(r, new Set(r.filter(e => e.type === 'wpis').map(e => e.item.id))), n = cards.length;
         res.innerHTML = n
           ? `<p class="muted small">${n} ${n === 1 ? 'wynik' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 > 20) ? 'wyniki' : 'wyników'}</p><div class="list">${cards.join('')}</div>`
-          : `<div class="empty">Brak wyników dla „${esc(q.value)}”.<br><span class="small">Tego może jeszcze nie być w bazie prototypu.</span></div>`;
+          : emptyMsg(q.value);
       };
       q.addEventListener('input', render);
       res.addEventListener('click', e => { const c = e.target.closest('[data-q]'); if (c) { q.value = c.dataset.q; render(); } });

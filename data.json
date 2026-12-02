@@ -1,5 +1,5 @@
 {
- "wersja": "0.11",
+ "wersja": "0.11.1",
  "dataBazy": "2026-12-01",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
@@ -8397,6 +8397,12 @@
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-02",
+   "tytul": "Aplikacja v0.11.1: wyszukiwanie po numerze artykułu",
+   "opis": "Wpisz sam numer (np. 145, 43, 96b) albo „art. 145”. Numery są dopasowywane dokładnie (14 nie pokazuje już art. 145), obejmują zakresy (art. 77‒79) i artykuły z indeksem (43¹). Gdy artykułu nie ma w bazie, aplikacja to mówi i podsuwa najbliższe artykuły.",
+   "zrodla": []
+  },
   {
    "data": "1.12.2026",
    "tytul": "Aplikacja v0.11: zakładka „Ustawa”",
