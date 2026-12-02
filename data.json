@@ -1,6 +1,6 @@
 {
- "wersja": "0.11.1",
- "dataBazy": "2026-12-01",
+ "wersja": "0.12",
+ "dataBazy": "2026-12-02",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
   "kw": {
@@ -242,6 +242,30 @@
   "ud482": {
    "nazwa": "Projekt UD 482 – założenia nowelizacji ustawy o strażach gminnych (wykaz prac RM, 29.09.2026)",
    "url": "https://autoblog.spidersweb.pl/straz-miejska-nowe-uprawnienia-2026"
+  },
+  "regWroc2026": {
+   "nazwa": "Uchwała nr XXXII/789/26 RMW z 14.05.2026 zmieniająca regulamin czystości (Dz. Urz. Woj. Doln. 2026 poz. 2388) – nowy § 17 i § 17a",
+   "url": "https://ekosystem.wroc.pl/wp-content/uploads/2026/06/Regulamin-utrzymania-czystosci-i-porzadku_-zmieniony-uchala-RM-Wroclawia.pdf"
+  },
+  "regWrocBip": {
+   "nazwa": "BIP UM Wrocławia – wykaz uchwał o odpadach (XXX/739/26, XXXII/789/26)",
+   "url": "https://bip.um.wroc.pl/artykul/1071/63853/oplata-za-gospodarowanie-odpadami-komunalnymi"
+  },
+  "alkoWroc": {
+   "nazwa": "Uchwała nr LIX/1377/18 RMW z 5.07.2018 w sprawie odstępstw od zakazu spożywania napojów alkoholowych (Dz. Urz. Woj. Doln. 2018 poz. 3663)",
+   "url": "https://edzienniki.duw.pl/WDU_D/2018/3663/akt.pdf"
+  },
+  "parkKult": {
+   "nazwa": "wroclaw.pl – Park Kulturowy „Stare Miasto”: pytania i odpowiedzi (uchwała LVI/1465/14, od 23.04.2015)",
+   "url": "https://www.wroclaw.pl/przedsiebiorczy-wroclaw/park-kuturowy-we-wroclawiu-pytania-i-odpowiedzi"
+  },
+  "piroWroc": {
+   "nazwa": "Rozstrzygnięcie nadzorcze Wojewody Dolnośląskiego z 24.02.2026 (PNK-N.4131.155.10.2026.MS6) – nieważność uchwały XXVII/603/26 (zakaz pirotechniki)",
+   "url": "https://www.gov.pl/attachment/6226cc6e-1c5b-4680-b8f1-e21702825be1"
+  },
+  "sctWroc": {
+   "nazwa": "Strefa czystego transportu – Wrocław odkłada SCT co najmniej do 2028 r. (autocentrum.pl, 2026)",
+   "url": "https://www.autocentrum.pl/newsy/koniec-obaw-kierowcow-wroclaw-przesuwa-strefe-czystego-transportu-do-2028-roku/"
   }
  },
  "wpisy": [
@@ -423,7 +447,9 @@
     "piwo w parku",
     "picie alkoholu",
     "alkohol na ulicy",
-    "wódka"
+    "wódka",
+    "wyspa słodowa",
+    "gdzie można pić"
    ],
    "podstawa": "art. 43¹ ust. 1 u.w.t.p.a. w zw. z art. 14 ust. 2a",
    "opis": "Spożywanie napojów alkoholowych w miejscu publicznym, poza miejscami przeznaczonymi do spożycia na miejscu w punktach sprzedaży.",
@@ -437,7 +463,7 @@
     "lp": "tab. A lp. 77"
    },
    "warunki": [
-    "Rada gminy może uchwałą wprowadzić odstępstwo od zakazu w określonym miejscu publicznym (art. 14 ust. 2b). Sprawdź uchwały Wrocławia.",
+    "Wrocław – odstępstwa od zakazu (uchwała LIX/1377/18, od 2018 r.): cała Wyspa Słodowa oraz wyznaczone i oznakowane miejsca (promień 50 m od punktu na mapie w załączniku) w Parku Wschodnim, Lesie Rędzińskim, Lesie Osobowickim, Lesie Sołtysowickim i Parku Tysiąclecia. Tam mandatu z art. 43¹ nie ma.",
     "Usiłowanie jest karalne (art. 43¹ ust. 2)."
    ],
    "sprawdzono": [
@@ -447,7 +473,8 @@
     "Taryfikator tab. A lp. 77: art. 43¹ ust. 1 – 100 zł",
     "Rozp. MSWiA § 2 ust. 1 pkt 3: „art. 43¹ ust. 1 i 2”",
     "Tekst ujednolicony (stan 23.07.2026): art. 14 ust. 2a–2b i art. 43¹ bez zmian z Dz.U. 2026 poz. 875 (ta ustawa zmienia m.in. art. 18 ust. 3aa od 1.01.2027)",
-    "Mandatownik tab. A lp. 77: Spożywanie napojów alkoholowych w miejscach objętych zakazem… – 100 zł"
+    "Mandatownik tab. A lp. 77: Spożywanie napojów alkoholowych w miejscach objętych zakazem… – 100 zł",
+    "Uchwała LIX/1377/18 RMW (Dz. Urz. Woj. Doln. 2018 poz. 3663) § 1 pkt 1–6 i zał. 1–5: Wyspa Słodowa – cały obszar; pozostałe – promień 50 m, wyznaczone i oznakowane miejsce"
    ],
    "sprawdz": [],
    "zrodla": [
@@ -455,7 +482,8 @@
     "taryfA",
     "rozpSM",
     "uwt-tu",
-    "mandatownik"
+    "mandatownik",
+    "alkoWroc"
    ]
   },
   {
@@ -620,7 +648,9 @@
    ],
    "warunki": [
     "Nieuprzątnięty (np. nieodśnieżony) chodnik wzdłuż nieruchomości: art. 10 ust. 2 u.c.p.g. – 100 zł (tab. A lp. 22), osobny wpis."
-   ]
+   ],
+   "grupa": "g-kw117",
+   "par": "§ 1"
   },
   {
    "id": "pord47",
@@ -6001,10 +6031,13 @@
   {
    "id": "zabytki",
    "kat": "szczegolne",
-   "tytul": "Naruszenie zakazów w parku kulturowym",
+   "tytul": "Naruszenie zakazów w parku kulturowym („Stare Miasto” we Wrocławiu)",
    "potoczne": [
     "park kulturowy",
-    "reklama w parku kulturowym"
+    "reklama w parku kulturowym",
+    "szyld",
+    "stare miasto reklama",
+    "ogródek gastronomiczny"
    ],
    "podstawa": "art. 112 ust. 1 i 2 ustawy o ochronie zabytków",
    "opis": "Naruszanie zakazów lub ograniczeń obowiązujących na terenie parku kulturowego lub jego części (art. 112 ust. 1); także nieumyślnie (ust. 2).",
@@ -6020,15 +6053,21 @@
    },
    "sprawdzono": [
     "Ustawa o ochronie zabytków art. 112 ust. 1: „podlega karze aresztu, ograniczenia wolności albo grzywny”; ust. 2: nieumyślnie – grzywna",
-    "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 10: art. 112 ust. 1 i 2"
+    "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 10: art. 112 ust. 1 i 2",
+    "wroclaw.pl (Park kulturowy – pytania i odpowiedzi): naruszenie uchwały o PK „Stare Miasto” = wykroczenie z art. 112; mandat SM"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: czy we Wrocławiu jest utworzony park kulturowy? Bez uchwały o parku ten przepis nie ma zastosowania."
+    "Sprawdź i powiedz mi: uchwałę LVI/1465/14 zmieniano (m.in. po 2020 r.). Jakie zakazy parku najczęściej egzekwujecie (reklamy, szyldy, ogródki, handel)? Dopiszę je w punktach."
    ],
    "zrodla": [
     "zabytki",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "parkKult"
+   ],
+   "warunki": [
+    "We Wrocławiu działa Park Kulturowy „Stare Miasto” (uchwała LVI/1465/14 RMW, przepisy od 23.04.2015) – Stare Miasto, Wyspy Odrzańskie i pl. Kościuszki.",
+    "Miasto wskazuje, że naruszenie przepisów uchwały o parku to wykroczenie z art. 112 ustawy o ochronie zabytków, a mandat wystawia straż miejska."
    ]
   },
   {
@@ -6824,13 +6863,14 @@
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?"
+    "Sprawdź i powiedz mi: uchwała XXXII/789/26 tego paragrafu nie zmienia (tylko § 17 i § 17a). Treści wcześniejszej XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy ten paragraf brzmi nadal tak samo?"
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
    ]
   },
   {
@@ -6861,13 +6901,14 @@
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?"
+    "Sprawdź i powiedz mi: uchwała XXXII/789/26 tego paragrafu nie zmienia (tylko § 17 i § 17a). Treści wcześniejszej XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy ten paragraf brzmi nadal tak samo?"
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
    ]
   },
   {
@@ -6898,14 +6939,15 @@
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?",
+    "Sprawdź i powiedz mi: uchwała XXXII/789/26 tego paragrafu nie zmienia (tylko § 17 i § 17a). Treści wcześniejszej XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy ten paragraf brzmi nadal tak samo?",
     "Sprawdź i powiedz mi: puszczanie psa bez kontroli może być też wykroczeniem z ustawy o ochronie zwierząt (art. 10a ust. 3) – którą podstawę stosujecie?"
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
    ]
   },
   {
@@ -6936,13 +6978,14 @@
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?"
+    "Sprawdź i powiedz mi: uchwała XXXII/789/26 tego paragrafu nie zmienia (tylko § 17 i § 17a). Treści wcześniejszej XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy ten paragraf brzmi nadal tak samo?"
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
    ]
   },
   {
@@ -6974,14 +7017,15 @@
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?",
+    "Sprawdź i powiedz mi: uchwała XXXII/789/26 tego paragrafu nie zmienia (tylko § 17 i § 17a). Treści wcześniejszej XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy ten paragraf brzmi nadal tak samo?",
     "Sprawdź i powiedz mi: czy karmienie ptaków resztkami jedzenia kwalifikujecie z § 4 ust. 5? Przepis mówi o odpadach żywności pozostawionych poza pojemnikami."
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
    ]
   },
   {
@@ -6994,8 +7038,8 @@
     "worki przed czasem",
     "brak pojemnika"
    ],
-   "podstawa": "art. 10 ust. 2a u.c.p.g. w zw. z § 9, § 12, § 14–17 regulaminu Wrocławia",
-   "opis": "Właściciel nieruchomości ma pojemniki szczelne, oznaczone i w kolorach frakcji, o wymaganej pojemności, ustawione na swojej nieruchomości (na cudzej – za pisemną zgodą) i dostępne dla śmieciarki; worki z selektywną zbiórką wystawia najwcześniej dzień przed odbiorem; pojemniki myje i dezynfekuje co najmniej raz na pół roku; miejsce gromadzenia odpadów i 1,5 m wokół utrzymuje w czystości (sprzątanie co najmniej raz w tygodniu).",
+   "podstawa": "art. 10 ust. 2a u.c.p.g. w zw. z § 9, § 12, § 14–17a regulaminu Wrocławia",
+   "opis": "Właściciel nieruchomości ma pojemniki szczelne, oznaczone i w kolorach frakcji, o wymaganej pojemności, ustawione na swojej nieruchomości (na cudzej – za pisemną zgodą) i dostępne dla śmieciarki; worki z selektywną zbiórką wystawia najwcześniej dzień przed odbiorem; pojemniki myje i dezynfekuje co najmniej raz na 6 miesięcy (§ 16). Miejsce gromadzenia odpadów (§ 17, od 2026 r.): uprzątanie odpadów i zanieczyszczeń poza workami i pojemnikami co najmniej raz w tygodniu, mycie (jeśli powierzchnia się do tego nadaje) i dezynfekcja – co najmniej raz na 6 miesięcy; zgłoszenie lokalizacji miejsca gromadzenia odpadów do miasta (§ 17a), zmiany – w 14 dni.",
    "sm": {
     "moze": "tak",
     "podstawa": "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
@@ -7007,18 +7051,24 @@
     "uwaga": "Regulamin nie ma osobnych kwot. Sankcja: grzywna z art. 10 ust. 2a u.c.p.g. (20–5000 zł, art. 24 § 1 k.w.); mandat SM do 500 zł. Taryfikator nie podaje stawki."
    },
    "sprawdzono": [
-    "Regulamin Wrocławia (t.j. 2024 poz. 3562) § 9, § 12, § 14–17",
+    "Regulamin Wrocławia (t.j. 2024 poz. 3562) § 9, § 12, § 14–16; § 16 pkt 1: mycie i dezynfekcja pojemników co najmniej raz na 6 miesięcy",
+    "Uchwała XXXII/789/26 (Dz. Urz. 2026 poz. 2388): nowe brzmienie § 17 (pkt 1 lit. a–c, pkt 2) i nowy § 17a ust. 1–5",
     "u.c.p.g. art. 10 ust. 2a: „podlega karze grzywny”",
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?"
+    "Sprawdź i powiedz mi: treści uchwały XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy zmieniła § 9, § 12 lub § 14–16?",
+    "Sprawdź i powiedz mi: czy niezgłoszenie lokalizacji miejsca gromadzenia odpadów (§ 17a) kwalifikujecie z art. 10 ust. 2a u.c.p.g.? To obowiązek formalny wobec miasta."
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
+   ],
+   "warunki": [
+    "Nowy § 17 nie wspomina już pasa 1,5 m wokół miejsca gromadzenia odpadów (był w tekście jednolitym z 2024 r.)."
    ]
   },
   {
@@ -7049,13 +7099,14 @@
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?"
+    "Sprawdź i powiedz mi: uchwała XXXII/789/26 tego paragrafu nie zmienia (tylko § 17 i § 17a). Treści wcześniejszej XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy ten paragraf brzmi nadal tak samo?"
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
    ]
   },
   {
@@ -7086,13 +7137,14 @@
     "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g.)"
    ],
    "sprawdz": [
-    "Sprawdź i powiedz mi: regulamin zmieniano w 2026 r. (uchwały XXX/739/26 i XXXII/789/26). Czy ten paragraf brzmi nadal tak samo?"
+    "Sprawdź i powiedz mi: uchwała XXXII/789/26 tego paragrafu nie zmienia (tylko § 17 i § 17a). Treści wcześniejszej XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – czy ten paragraf brzmi nadal tak samo?"
    ],
    "zrodla": [
     "regWroc",
     "ucpg",
     "rozpSM-tj",
-    "kpw"
+    "kpw",
+    "regWroc2026"
    ]
   },
   {
@@ -7971,6 +8023,489 @@
    "znaki": [
     "P-22"
    ]
+  },
+  {
+   "id": "rower-czerwone",
+   "kat": "znaki",
+   "tytul": "Rower / hulajnoga: przejazd na czerwonym świetle",
+   "potoczne": [
+    "czerwone światło",
+    "rowerzysta na czerwonym",
+    "przejazd na czerwonym",
+    "sygnalizacja",
+    "światła"
+   ],
+   "znaki": [
+    "S-1"
+   ],
+   "podstawa": "art. 92 § 1 k.w. (§ 95–98, 102, 104 lub 106 rozp. o znakach)",
+   "opis": "Niestosowanie się do sygnałów świetlnych przez kierującego pojazdem.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 129b ust. 2 PoRD nie daje SM kontroli kierującego pojazdem silnikowym za sygnały świetlne. Właściwa jest Policja.",
+    "wyjatek": "Wobec rowerzysty, osoby na hulajnodze elektrycznej lub UTO, motorowerzysty: TAK (art. 129b ust. 2 pkt 2 lit. b PoRD)."
+   },
+   "kwota": {
+    "typ": "stala",
+    "min": 500,
+    "lp": "lp. M 339",
+    "uwaga": "Przejazd kolejowy przy czerwonym sygnale – art. 97a (osobny wpis)."
+   },
+   "pkt": {
+    "liczba": 15,
+    "kod": "C 02",
+    "uwaga": "Punkty tylko dla motorowerzysty. Rower, hulajnoga elektryczna, UTO – 0 pkt (ewidencja obejmuje pojazdy silnikowe, motorowery i tramwaje)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 339: kierującego pojazdem, z wyłączeniem lp. 109 – 500 zł, 15 pkt (C 02); przepisy § 95–98, 102, 104 lub 106",
+    "Rozp. MSWiA § 2 ust. 2: art. 92 § 1 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "Rozp. MSWiA 2026 poz. 724, zał. 1: C 02 – niezastosowanie się do sygnałów świetlnych – 15 pkt",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "znaki",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "rower-b20",
+   "kat": "znaki",
+   "tytul": "B-20 „stop” – niezatrzymanie się (rower, hulajnoga)",
+   "potoczne": [
+    "stop",
+    "znak stop",
+    "niezatrzymanie przed stopem"
+   ],
+   "znaki": [
+    "B-20"
+   ],
+   "podstawa": "art. 92 § 1 k.w. (§ 21 ust. 1 pkt 1 i ust. 2 lub ust. 4 rozp. o znakach)",
+   "opis": "Niestosowanie się do znaku B-20 „stop”.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 129b ust. 2 PoRD nie daje SM kontroli kierującego pojazdem silnikowym za B-20. Właściwa jest Policja.",
+    "wyjatek": "Wobec rowerzysty, osoby na hulajnodze elektrycznej lub UTO, motorowerzysty: TAK (art. 129b ust. 2 pkt 2 lit. b PoRD)."
+   },
+   "kwota": {
+    "typ": "stala",
+    "min": 300,
+    "lp": "lp. M 295"
+   },
+   "pkt": {
+    "liczba": 8,
+    "kod": "C 16",
+    "uwaga": "Punkty tylko dla motorowerzysty. Rower, hulajnoga elektryczna, UTO – 0 pkt (ewidencja obejmuje pojazdy silnikowe, motorowery i tramwaje)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 295: B-20 „stop” – 300 zł, 8 pkt (C 16)",
+    "Rozp. MSWiA § 2 ust. 2: art. 92 § 1 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "Rozp. MSWiA 2026 poz. 724, zał. 1: C 16 – niezatrzymanie pojazdu w związku ze znakiem B-20 – 8 pkt",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "znaki",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "rower-b21",
+   "kat": "znaki",
+   "tytul": "B-21 / B-22 – zakaz skręcania w lewo / w prawo (rower, hulajnoga)",
+   "potoczne": [
+    "zakaz skrętu",
+    "zakaz skręcania w lewo",
+    "zakaz skręcania w prawo"
+   ],
+   "znaki": [
+    "B-21",
+    "B-22"
+   ],
+   "podstawa": "art. 92 § 1 k.w. (§ 22 ust. 1 rozp. o znakach)",
+   "opis": "Niestosowanie się do znaku B-21 „zakaz skręcania w lewo” lub B-22 „zakaz skręcania w prawo”.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 129b ust. 2 PoRD nie daje SM kontroli kierującego pojazdem silnikowym za B-21 i B-22. Właściwa jest Policja.",
+    "wyjatek": "Wobec rowerzysty, osoby na hulajnodze elektrycznej lub UTO, motorowerzysty: TAK (art. 129b ust. 2 pkt 2 lit. b PoRD)."
+   },
+   "kwota": {
+    "typ": "widelki",
+    "min": 20,
+    "max": 5000,
+    "lp": "lp. M 296–297"
+   },
+   "pkt": {
+    "liczba": 5,
+    "kod": "C 08",
+    "uwaga": "Punkty tylko dla motorowerzysty. Rower, hulajnoga elektryczna, UTO – 0 pkt (ewidencja obejmuje pojazdy silnikowe, motorowery i tramwaje)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 296–297: B-21, B-22 – 20–5000 zł, 5 pkt (C 08)",
+    "Rozp. MSWiA § 2 ust. 2: art. 92 § 1 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "Rozp. MSWiA 2026 poz. 724, zał. 1: C 08 – B-21 lub B-22 – 5 pkt",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "znaki",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "rower-b23",
+   "kat": "znaki",
+   "tytul": "B-23 „zakaz zawracania” (rower, hulajnoga)",
+   "potoczne": [
+    "zakaz zawracania",
+    "zawracanie"
+   ],
+   "znaki": [
+    "B-23"
+   ],
+   "podstawa": "art. 92 § 1 k.w. (art. 22 ust. 6 PoRD albo § 22 ust. 5 rozp. o znakach)",
+   "opis": "Niestosowanie się do znaku B-23 „zakaz zawracania”.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 129b ust. 2 PoRD nie daje SM kontroli kierującego pojazdem silnikowym za B-23. Właściwa jest Policja.",
+    "wyjatek": "Wobec rowerzysty, osoby na hulajnodze elektrycznej lub UTO, motorowerzysty: TAK (art. 129b ust. 2 pkt 2 lit. b PoRD)."
+   },
+   "kwota": {
+    "typ": "widelki",
+    "min": 20,
+    "max": 5000,
+    "lp": "lp. M 298"
+   },
+   "pkt": {
+    "liczba": 5,
+    "kod": "D 03",
+    "uwaga": "Punkty tylko dla motorowerzysty. Rower, hulajnoga elektryczna, UTO – 0 pkt (ewidencja obejmuje pojazdy silnikowe, motorowery i tramwaje). Mandatownik (2022) podaje 10 pkt i kod D 10 – tego kodu nie ma w rozp. z 2026 r.; obecnie D 03 „naruszenie zakazu zawracania” – 5 pkt."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 298: B-23 „zakaz zawracania” – 20–5000 zł, 10 pkt (D 10)",
+    "Rozp. MSWiA § 2 ust. 2: art. 92 § 1 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "Rozp. MSWiA 2026 poz. 724, zał. 1: D 03 – naruszenie zakazu zawracania – 5 pkt; kodu D 10 brak",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "sprawdz": [
+    "B-23 u motorowerzysty: czy w praktyce wpisujecie D 03 (5 pkt)? Mandatownik ma nieaktualny kod D 10 (10 pkt)."
+   ],
+   "zrodla": [
+    "mandatownik",
+    "znaki",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ]
+  },
+  {
+   "id": "rower-c12",
+   "kat": "znaki",
+   "tytul": "C-12 „ruch okrężny” – niestosowanie się (rower, hulajnoga)",
+   "potoczne": [
+    "rondo",
+    "ruch okrężny",
+    "rondo pod prąd"
+   ],
+   "znaki": [
+    "C-12"
+   ],
+   "podstawa": "art. 92 § 1 k.w. (§ 36 ust. 1 rozp. o znakach)",
+   "opis": "Niestosowanie się do znaku C-12 „ruch okrężny”.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 129b ust. 2 PoRD nie daje SM kontroli kierującego pojazdem silnikowym za C-12. Właściwa jest Policja.",
+    "wyjatek": "Wobec rowerzysty, osoby na hulajnodze elektrycznej lub UTO, motorowerzysty: TAK (art. 129b ust. 2 pkt 2 lit. b PoRD)."
+   },
+   "kwota": {
+    "typ": "stala",
+    "min": 250,
+    "lp": "lp. M 310"
+   },
+   "pkt": {
+    "liczba": 5,
+    "kod": "C 09",
+    "uwaga": "Punkty tylko dla motorowerzysty. Rower, hulajnoga elektryczna, UTO – 0 pkt (ewidencja obejmuje pojazdy silnikowe, motorowery i tramwaje)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 310: C-12 „ruch okrężny” – 250 zł, 5 pkt (C 09)",
+    "Rozp. MSWiA § 2 ust. 2: art. 92 § 1 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "Rozp. MSWiA 2026 poz. 724, zał. 1: C 09 – znaki nakazu C-1 do C-12 – 5 pkt",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "znaki",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "rower-telefon",
+   "kat": "rowery",
+   "tytul": "Rower / hulajnoga: telefon w ręku podczas jazdy",
+   "potoczne": [
+    "telefon na rowerze",
+    "telefon w ręku",
+    "komórka",
+    "smartfon",
+    "rozmowa przez telefon"
+   ],
+   "podstawa": "art. 97 k.w. w zw. z art. 45 ust. 2 pkt 1 PoRD",
+   "opis": "Korzystanie podczas jazdy z telefonu wymagające trzymania słuchawki lub mikrofonu w ręku przez kierującego pojazdem.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 129b ust. 2 PoRD nie daje SM kontroli kierującego pojazdem silnikowym za telefon w ręku. Właściwa jest Policja.",
+    "wyjatek": "Wobec rowerzysty, osoby na hulajnodze elektrycznej lub UTO, motorowerzysty: TAK (art. 129b ust. 2 pkt 2 lit. b PoRD)."
+   },
+   "kwota": {
+    "typ": "stala",
+    "min": 500,
+    "lp": "lp. M 73",
+    "uwaga": "Pieszy z telefonem na przejściu – art. 14 pkt 8 PoRD (osobny wpis)."
+   },
+   "pkt": {
+    "liczba": 12,
+    "kod": "H 09",
+    "uwaga": "Punkty tylko dla motorowerzysty. Rower, hulajnoga elektryczna, UTO – 0 pkt (ewidencja obejmuje pojazdy silnikowe, motorowery i tramwaje)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 73: telefon w ręku podczas jazdy (kierujący pojazdem) – 500 zł, 12 pkt (H 09)",
+    "Rozp. MSWiA § 2 ust. 2: art. 97 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "Rozp. MSWiA 2026 poz. 724, zał. 1: H 09 – telefon trzymany w ręku podczas jazdy – 12 pkt",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "rower-prawostronna",
+   "kat": "rowery",
+   "tytul": "Rower / hulajnoga: jazda lewą stroną jezdni",
+   "potoczne": [
+    "jazda pod prąd",
+    "lewą stroną",
+    "jazda prawostronna",
+    "rower pod prąd"
+   ],
+   "podstawa": "art. 97 k.w. w zw. z art. 16 ust. 1–4 PoRD",
+   "opis": "Naruszenie obowiązku „jazdy prawostronnej”.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 129b ust. 2 PoRD nie daje SM kontroli kierującego pojazdem silnikowym za jazdę prawostronną. Właściwa jest Policja.",
+    "wyjatek": "Wobec rowerzysty, osoby na hulajnodze elektrycznej lub UTO, motorowerzysty: TAK (art. 129b ust. 2 pkt 2 lit. b PoRD)."
+   },
+   "kwota": {
+    "typ": "widelki",
+    "min": 20,
+    "max": 3000,
+    "lp": "lp. M 56",
+    "uwaga": "Rolki / deskorolka po drodze dla rowerów – osobny wpis (art. 15a ust. 1)."
+   },
+   "pkt": {
+    "liczba": 6,
+    "kod": "H 06",
+    "uwaga": "Punkty tylko dla motorowerzysty. Rower, hulajnoga elektryczna, UTO – 0 pkt (ewidencja obejmuje pojazdy silnikowe, motorowery i tramwaje)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 56: naruszenie obowiązku „jazdy prawostronnej” (art. 16 ust. 1–4) – 20–3000 zł, 6 pkt (H 06)",
+    "Rozp. MSWiA § 2 ust. 2: art. 97 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "Rozp. MSWiA 2026 poz. 724, zał. 1: H 06 – naruszenie obowiązku jazdy prawostronnej – 6 pkt",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "rower-omijanie-przejscie",
+   "kat": "rowery",
+   "tytul": "Rower: omijanie pojazdu zatrzymanego przed przejściem",
+   "potoczne": [
+    "omijanie przed przejściem",
+    "wyprzedzanie przed pasami",
+    "rower przed przejściem"
+   ],
+   "podstawa": "art. 97 k.w. w zw. z art. 26 ust. 3 pkt 2 PoRD",
+   "opis": "Kierujący pojazdem innym niż mechaniczny omija pojazd, który jechał w tym samym kierunku, lecz zatrzymał się w celu ustąpienia pierwszeństwa pieszemu.",
+   "sm": {
+    "moze": "tak",
+    "podstawa": "Rozp. MSWiA § 2 ust. 2 (art. 97 k.w.) + art. 129b ust. 2 pkt 2 lit. b PoRD"
+   },
+   "kwota": {
+    "typ": "widelki",
+    "min": 50,
+    "max": 500,
+    "lp": "lp. M 53"
+   },
+   "pkt": {
+    "liczba": 0,
+    "brak": "Ewidencja obejmuje tylko kierujących pojazdami silnikowymi, motorowerami i tramwajami (§ 1 rozp.). Rower, hulajnoga elektryczna, UTO i pieszy – 0 pkt (art. 2 pkt 32 PoRD)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 53 (dział II B – pojazd inny niż mechaniczny): omijanie pojazdu zatrzymanego, by ustąpić pieszemu – 50–500 zł, art. 97",
+    "Rozp. MSWiA § 2 ust. 2: art. 97 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "rower-przystanek",
+   "kat": "rowery",
+   "tytul": "Rower: niezatrzymanie się przy przystanku bez wysepki",
+   "potoczne": [
+    "przystanek bez wysepki",
+    "tramwaj przystanek rower",
+    "pasażerowie wysiadają"
+   ],
+   "podstawa": "art. 97 k.w. w zw. z art. 26 ust. 6 PoRD",
+   "opis": "Kierujący pojazdem innym niż mechaniczny nie zatrzymuje pojazdu w takim miejscu i na taki czas, aby umożliwić pieszym swobodny dostęp do pojazdów komunikacji publicznej – przy braku wysepki dla pasażerów na przystanku.",
+   "sm": {
+    "moze": "tak",
+    "podstawa": "Rozp. MSWiA § 2 ust. 2 (art. 97 k.w.) + art. 129b ust. 2 pkt 2 lit. b PoRD"
+   },
+   "kwota": {
+    "typ": "stala",
+    "min": 50,
+    "lp": "lp. M 55"
+   },
+   "pkt": {
+    "liczba": 0,
+    "brak": "Ewidencja obejmuje tylko kierujących pojazdami silnikowymi, motorowerami i tramwajami (§ 1 rozp.). Rower, hulajnoga elektryczna, UTO i pieszy – 0 pkt (art. 2 pkt 32 PoRD)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 55 (dział II B – pojazd inny niż mechaniczny): art. 26 ust. 6 – 50 zł; komórka kwalifikacji pusta – naruszenie PoRD spoza art. 86b, więc art. 97 k.w.",
+    "Rozp. MSWiA § 2 ust. 2: art. 97 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "jezdziec-czerwone",
+   "kat": "rowery",
+   "tytul": "Jeździec, poganiacz, kolumna pieszych: wejście na czerwonym",
+   "potoczne": [
+    "koń na czerwonym",
+    "kolumna pieszych czerwone",
+    "poganiacz czerwone"
+   ],
+   "podstawa": "art. 92 § 1 k.w. (§ 100 rozp. o znakach)",
+   "opis": "Niestosowanie się do sygnałów świetlnych przez kierującego kolumną pieszych, jeźdźca lub poganiacza (z wyłączeniem przejazdu kolejowego – lp. 16).",
+   "sm": {
+    "moze": "tak",
+    "podstawa": "Rozp. MSWiA § 2 ust. 2 (art. 92 § 1 k.w.) + art. 129b ust. 2 pkt 2 lit. b i c PoRD"
+   },
+   "kwota": {
+    "typ": "stala",
+    "min": 200,
+    "lp": "lp. M 338",
+    "uwaga": "Przejazd kolejowy przy czerwonym sygnale (kolumna pieszych, poganiacz) – art. 97a, 2000 zł (lp. M 16)."
+   },
+   "pkt": {
+    "liczba": 0,
+    "brak": "Ewidencja obejmuje tylko kierujących pojazdami silnikowymi, motorowerami i tramwajami (§ 1 rozp.). Rower, hulajnoga elektryczna, UTO i pieszy – 0 pkt (art. 2 pkt 32 PoRD)."
+   },
+   "sprawdzono": [
+    "Mandatownik lp. M 338: kierującego kolumną pieszych, jeźdźca lub poganiacza, z wyłączeniem lp. 16 – 200 zł, bez pkt",
+    "Rozp. MSWiA § 2 ust. 2: art. 92 § 1 k.w.",
+    "PoRD art. 129b ust. 2 pkt 2 lit. b i c",
+    "k.p.w. art. 96 § 1ad: rozdział XI k.w. – mandat do 5000 zł (zbieg: 6000 zł)"
+   ],
+   "zrodla": [
+    "mandatownik",
+    "znaki",
+    "pord",
+    "rozpSM",
+    "kpw",
+    "punkty2026"
+   ],
+   "sprawdz": []
+  },
+  {
+   "id": "kw117-2",
+   "kat": "porzadek",
+   "tytul": "Przewoźnik: brudny środek transportu",
+   "potoczne": [
+    "brudny autobus",
+    "brudna taksówka",
+    "stan sanitarny pojazdu",
+    "higiena przewoźnik"
+   ],
+   "podstawa": "art. 117 § 2 k.w.",
+   "opis": "Nieutrzymywanie przez przewoźnika obowiązanego do zapewnienia podróżnym odpowiednich warunków higieny środka transportu we właściwym stanie sanitarnym.",
+   "sm": {
+    "moze": "tak",
+    "podstawa": "§ 2 ust. 1 pkt 1 rozp. MSWiA – „art. 117”"
+   },
+   "kwota": {
+    "typ": "widelki",
+    "min": 100,
+    "max": 250,
+    "lp": "tab. A lp. 16a"
+   },
+   "sprawdzono": [
+    "k.w. art. 117 § 2: tej samej karze (jak § 1) podlega przewoźnik… który nie utrzymuje środka transportu we właściwym stanie sanitarnym",
+    "Rozp. MSWiA § 2 ust. 1 pkt 1: „art. 117” (cały artykuł)",
+    "Mandatownik tab. A lp. 16a: przewoźnik – od 100 do 250 zł"
+   ],
+   "zrodla": [
+    "kw",
+    "rozpSM",
+    "mandatownik"
+   ],
+   "sprawdz": [],
+   "grupa": "g-kw117",
+   "par": "§ 2"
   }
  ],
  "kafle": [
@@ -8399,6 +8934,19 @@
  "zmiany": [
   {
    "data": "2026-12-02",
+   "tytul": "Aplikacja v0.12: 11 nowych wpisów z mandatownika i prawo miejscowe z BIP",
+   "opis": "Rowerzysta / hulajnoga / motorower: czerwone światło (500 zł), B-20 stop, B-21/B-22, B-23, C-12, telefon w ręku, jazda lewą stroną, omijanie pojazdu przed przejściem, przystanek bez wysepki. Jeździec i kolumna pieszych na czerwonym. Art. 117 § 2 (przewoźnik). Punkty sprawdzone z rozp. 2026 poz. 724. Prawo miejscowe: zmiana regulaminu czystości z 2026 r. (nowy § 17 i § 17a), Park Kulturowy „Stare Miasto”, miejsca, gdzie wolno pić alkohol, nieważny zakaz pirotechniki, brak strefy czystego transportu.",
+   "zrodla": [
+    "mandatownik",
+    "punkty2026",
+    "regWroc2026",
+    "alkoWroc",
+    "parkKult",
+    "piroWroc"
+   ]
+  },
+  {
+   "data": "2026-12-02",
    "tytul": "Aplikacja v0.11.1: wyszukiwanie po numerze artykułu",
    "opis": "Wpisz sam numer (np. 145, 43, 96b) albo „art. 145”. Numery są dopasowywane dokładnie (14 nie pokazuje już art. 145), obejmują zakresy (art. 77‒79) i artykuły z indeksem (43¹). Gdy artykułu nie ma w bazie, aplikacja to mówi i podsuwa najbliższe artykuły.",
    "zrodla": []
@@ -8548,14 +9096,16 @@
   {
    "nazwa": "Regulamin utrzymania czystości i porządku na terenie Wrocławia",
    "akt": "Uchwała nr XXV/672/20 Rady Miejskiej Wrocławia z 23.07.2020 (Dz. Urz. Woj. Doln. 2020 poz. 4465)",
-   "stan": "Tekst jednolity z 6.06.2024 (Dz. Urz. Woj. Doln. 2024 poz. 3562). W 2026 r. zmieniony uchwałami nr XXX/739/26 (23.04.2026) i XXXII/789/26 (14.05.2026) – ich treści nie odczytałem.",
+   "stan": "Tekst jednolity z 6.06.2024 (Dz. Urz. Woj. Doln. 2024 poz. 3562). Zmiany w 2026 r.: uchwała XXX/739/26 z 23.04.2026 (Dz. Urz. 2026 poz. 2195) oraz XXXII/789/26 z 14.05.2026 (Dz. Urz. 2026 poz. 2388, w życie 14 dni od ogłoszenia) – nowy § 17 (miejsce gromadzenia odpadów) i nowy § 17a (zgłoszenie lokalizacji). Paragrafy o psach, zwierzętach, myciu aut i terenie nieruchomości (§ 4, § 24–29) uchwała XXXII/789/26 pozostawia bez zmian.",
    "sankcja": "art. 10 ust. 2a u.c.p.g. – grzywna; mandat SM (rozp. MSWiA § 2 ust. 1 pkt 5)",
    "zrodla": [
     "regWroc",
+    "regWroc2026",
+    "regWrocBip",
     "regWrocAnaliza",
     "ucpg"
    ],
-   "sprawdz": "Sprawdź i powiedz mi: co zmieniły uchwały XXX/739/26 i XXXII/789/26 w paragrafach o psach, chodnikach i myciu aut?"
+   "sprawdz": "Sprawdź i powiedz mi: treści uchwały XXX/739/26 (Dz. Urz. 2026 poz. 2195) nie odczytałem – BIP nie udostępnił pliku. Czy zmieniła któryś paragraf z wpisów (§ 4, § 24–29)?"
   },
   {
    "nazwa": "Uchwała antysmogowa dla Gminy Wrocław",
@@ -8568,6 +9118,46 @@
     "pos"
    ],
    "sprawdz": "Sprawdź i powiedz mi: czy uchwała XLI/1405/17 była zmieniana po 2023 r.? Nie odczytałem samego tekstu uchwały, tylko jej streszczenie."
+  },
+  {
+   "nazwa": "Park Kulturowy „Stare Miasto”",
+   "akt": "Uchwała nr LVI/1465/14 Rady Miejskiej Wrocławia z 10.04.2014 (ze zm.)",
+   "stan": "Przepisy obowiązują od 23.04.2015. Obszar: Stare Miasto, Wyspy Odrzańskie, pl. Kościuszki. Zakazy i ograniczenia m.in. reklam, szyldów, ogródków i handlu.",
+   "sankcja": "art. 112 ustawy o ochronie zabytków – mandat SM (rozp. MSWiA § 2 ust. 1 pkt 10); wpis „Naruszenie zakazów w parku kulturowym”",
+   "zrodla": [
+    "parkKult",
+    "zabytki"
+   ],
+   "sprawdz": "Sprawdź i powiedz mi: nie odczytałem aktualnego tekstu jednolitego uchwały – podam zakazy w punktach, gdy go dostanę albo potwierdzisz, które egzekwujecie."
+  },
+  {
+   "nazwa": "Miejsca, gdzie wolno pić alkohol (odstępstwa)",
+   "akt": "Uchwała nr LIX/1377/18 Rady Miejskiej Wrocławia z 5.07.2018 (Dz. Urz. Woj. Doln. 2018 poz. 3663)",
+   "stan": "Wyspa Słodowa (cały obszar); Park Wschodni, Las Rędziński, Las Osobowicki, Las Sołtysowicki, Park Tysiąclecia – tylko wyznaczone i oznakowane miejsce w promieniu 50 m od punktu z mapy. Bez ograniczeń godzinowych.",
+   "sankcja": "W tych miejscach nie ma wykroczenia z art. 43¹ u.w.t.p.a. (zakaz z art. 14 ust. 2a nie obowiązuje). Inne przepisy (np. art. 51 k.w., zaśmiecanie) nadal tak.",
+   "zrodla": [
+    "alkoWroc",
+    "uwt"
+   ]
+  },
+  {
+   "nazwa": "Zakaz używania pirotechniki – NIE OBOWIĄZUJE",
+   "akt": "Uchwała nr XXVII/603/26 Rady Miejskiej Wrocławia z 22.01.2026",
+   "stan": "Wojewoda Dolnośląski stwierdził nieważność uchwały rozstrzygnięciem nadzorczym z 24.02.2026 (przepisy porządkowe wykraczały poza art. 40 ust. 3 u.s.g.).",
+   "sankcja": "Brak – uchwała nieważna. Fajerwerki: tylko przepisy ogólne (np. art. 51 k.w. – zakłócanie spokoju).",
+   "zrodla": [
+    "piroWroc"
+   ]
+  },
+  {
+   "nazwa": "Strefa czystego transportu – brak",
+   "akt": "—",
+   "stan": "Wrocław nie ustanowił SCT; według doniesień z 2026 r. najwcześniej od 2028 r. Uprawnienie SM z art. 129b ust. 2 pkt 2 lit. d PoRD na razie się tu nie stosuje.",
+   "sankcja": "—",
+   "zrodla": [
+    "sctWroc",
+    "pord"
+   ]
   }
  ],
  "grupy": [
@@ -8720,6 +9310,21 @@
     [
      "uwr-tylem",
      "pkt 5"
+    ]
+   ]
+  },
+  {
+   "id": "g-kw117",
+   "tytul": "Art. 117 k.w. – czystość i porządek",
+   "podstawa": "art. 117 k.w.",
+   "czlonkowie": [
+    [
+     "kw117",
+     "§ 1"
+    ],
+    [
+     "kw117-2",
+     "§ 2"
     ]
    ]
   }
