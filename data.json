@@ -1,5 +1,5 @@
 {
- "wersja": "0.13",
+ "wersja": "0.13.1",
  "dataBazy": "2026-12-08",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
@@ -8526,6 +8526,67 @@
    "sprawdz": [],
    "grupa": "g-kw117",
    "par": "§ 2"
+  },
+  {
+   "id": "kw150",
+   "kat": "lesne",
+   "tytul": "Uszkodzenie cudzego ogrodu, drzewa lub krzewu owocowego",
+   "potoczne": [
+    "zniszczony ogródek",
+    "zniszczenie ogrodu",
+    "uszkodzenie ogrodu",
+    "ogródek działkowy",
+    "działka",
+    "połamane drzewko owocowe",
+    "zniszczone grządki",
+    "kwiaty w ogrodzie"
+   ],
+   "podstawa": "art. 150 § 1 k.w.",
+   "opis": "Kto uszkadza nienależący do niego ogród warzywny, owocowy lub kwiatowy, drzewo owocowe lub krzew owocowy.",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Art. 150 nie występuje w rozp. MSWiA § 2 – SM nie nakłada mandatu; właściwa Policja."
+   },
+   "kwota": {
+    "typ": "brak",
+    "uwaga": "SM nie nakłada mandatu. Kodeks: kara ograniczenia wolności albo grzywna do 1500 zł; obowiązkowo nawiązka do 1500 zł (§ 3)."
+   },
+   "warunki": [
+    "Ściganie na żądanie pokrzywdzonego (§ 2).",
+    "Kradzież owoców, warzyw lub kwiatów z cudzego ogrodu to inny przepis (art. 119 k.w. – kradzież)."
+   ],
+   "sprawdzono": [
+    "k.w. t.j. Dz.U. 2026 poz. 1372, art. 150 § 1: „Kto uszkadza nienależący do niego ogród warzywny, owocowy lub kwiatowy, drzewo owocowe lub krzew owocowy, podlega karze ograniczenia wolności albo grzywny do 1500 złotych”; § 2: ściganie na żądanie pokrzywdzonego; § 3: orzeka się nawiązkę do 1500 zł",
+    "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 1: „… art. 145 § 1, art. 151 § 1‒3 …” – art. 150 nie występuje"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "kw",
+    "rozpSM"
+   ]
+  },
+  {
+   "id": "kw130a",
+   "kat": "mienie",
+   "tytul": "Art. 130a k.w. – nie ma takiego przepisu",
+   "potoczne": [],
+   "podstawa": "art. 130a k.w.",
+   "opis": "W obecnym tekście Kodeksu wykroczeń po art. 130 następuje od razu art. 131. Art. 130a jest w Prawie o ruchu drogowym (usuwanie pojazdu z drogi).",
+   "sm": {
+    "moze": "nie",
+    "podstawa": "Przepis nie istnieje w k.w."
+   },
+   "kwota": {
+    "typ": "brak",
+    "uwaga": "Brak wykroczenia o tym numerze."
+   },
+   "sprawdzono": [
+    "k.w. t.j. Dz.U. 2026 poz. 1372: po art. 130 następuje art. 131 („Przepisy art. 119, 122 i 124 stosuje się również w razie popełnienia wykroczenia za granicą”)"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "kw"
+   ]
   }
  ],
  "kafle": [
@@ -9137,6 +9198,14 @@
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-08",
+   "tytul": "Aplikacja v0.13.1: art. 150 k.w.",
+   "opis": "Nowy wpis: uszkodzenie cudzego ogrodu (art. 150 k.w., SM nie nakłada mandatu). Art. 130a k.w. nie istnieje – wpis informacyjny.",
+   "zrodla": [
+    "kw"
+   ]
+  },
   {
    "data": "2026-12-08",
    "tytul": "Aplikacja v0.13: luźne śmieci i odpady we Wrocławiu",
