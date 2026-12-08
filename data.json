@@ -1,6 +1,6 @@
 {
- "wersja": "0.12",
- "dataBazy": "2026-12-02",
+ "wersja": "0.13",
+ "dataBazy": "2026-12-08",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
   "kw": {
@@ -266,6 +266,26 @@
   "sctWroc": {
    "nazwa": "Strefa czystego transportu – Wrocław odkłada SCT co najmniej do 2028 r. (autocentrum.pl, 2026)",
    "url": "https://www.autocentrum.pl/newsy/koniec-obaw-kierowcow-wroclaw-przesuwa-strefe-czystego-transportu-do-2028-roku/"
+  },
+  "ekoAnaliza2025": {
+   "nazwa": "Analiza stanu gospodarki odpadami komunalnymi na terenie Gminy Wrocław za rok 2025 (Ekosystem, BIP UMW)",
+   "url": "https://bip.um.wroc.pl/attachments/download/173787"
+  },
+  "gabarytyWroc": {
+   "nazwa": "wroclaw.pl – Gabaryty w miejscu niedozwolonym? To może być kosztowne (Ekosystem)",
+   "url": "https://www.wroclaw.pl/zielony-wroclaw/gabaryty-w-miejscu-niedozwolonym-to-moze-sporo-kosztowac-najwazniejsze-zasady"
+  },
+  "wysypiskoWroc": {
+   "nazwa": "wroclaw.pl Poradnik Mieszkańca – Gdzie można zgłosić dzikie wysypisko?",
+   "url": "https://www.wroclaw.pl/poradnik-mieszkanca/pytanie/gdzie-mozna-zglosic-dzikie-wysypisko"
+  },
+  "kontroleCentrum": {
+   "nazwa": "wroclaw.pl – Mandaty za śmiecenie: kontrole SMW wokół restauracji i sklepów (marzec 2026)",
+   "url": "https://www.wroclaw.pl/dla-mieszkanca/kontrole-wokol-restauracji-sklepow-mandaty-za-smiecenie-we-wroclawiu"
+  },
+  "tekstyliaWroc": {
+   "nazwa": "wroclaw.pl – Stare ubrania już nie do „zmieszanych”. Nowe przepisy",
+   "url": "https://www.wroclaw.pl/dla-mieszkanca/nowe-przepisy-tekstylia-wroclaw"
   }
  },
  "wpisy": [
@@ -8929,9 +8949,203 @@
     "usg",
     "ud482"
    ]
+  },
+  {
+   "id": "odpady-luzne",
+   "sekcja": "odpady",
+   "tytul": "Luźne śmieci – kto odpowiada i z czego",
+   "potoczne": [
+    "luźne śmieci",
+    "śmieci obok śmietnika",
+    "worek przy koszu",
+    "śmieci pod wiatą",
+    "altana śmietnikowa",
+    "dzikie wysypisko",
+    "porzucone odpady",
+    "gabaryty przy śmietniku",
+    "meble pod śmietnikiem",
+    "kartony",
+    "podrzucone śmieci"
+   ],
+   "punkty": [
+    "Najpierw ustal: czy jest sprawca (widziany, nagrany, ślady w odpadach), czyj jest teren i czy jest dostępny dla publiczności.",
+    "Sprawca ustalony, miejsce publiczne → art. 145 k.w. Nikt nie złapany, odpady przy pojemnikach na nieruchomości → obowiązek właściciela lub zarządcy.",
+    "Odpady leżące tam, gdzie nie powinny, usuwa posiadacz odpadów (art. 26 ust. 1 ustawy o odpadach); gdy tego nie zrobi, prezydent miasta nakazuje to decyzją (art. 26 ust. 2)."
+   ],
+   "sytuacje": [
+    {
+     "s": "Worki, kartony, odpady obok pojemników przy altanie lub na miejscu gromadzenia odpadów – sprawcy brak",
+     "k": "Właściciel lub zarządca nieruchomości",
+     "p": "art. 10 ust. 2a u.c.p.g. w zw. z § 17 regulaminu Wrocławia – odpady poza pojemnikami uprząta się co najmniej raz w tygodniu. Stale przepełnione pojemniki: także wymagana pojemność i liczba pojemników.",
+     "w": [
+      "wr-pojemniki",
+      "ucpg-pojemniki"
+     ]
+    },
+    {
+     "s": "Ktoś zostawia worek obok śmietnika lub kosza ulicznego, na chodniku, trawniku, w parku",
+     "k": "Sprawca",
+     "p": "art. 145 k.w. – zaśmiecanie miejsca dostępnego dla publiczności, 500 zł. Tak SMW karała w marcu 2026 r. pracowników lokali porzucających odpady obok śmietników w centrum.",
+     "w": [
+      "kw145"
+     ]
+    },
+    {
+     "s": "Meble, materace, gabaryty przy wiacie lub na chodniku",
+     "k": "Osoba porzucająca albo zarządca nieruchomości",
+     "p": "Gabaryty wolno zostawić tylko w kontenerze Ekosystemu w terminie z harmonogramu (pełny kontener – obok niego). W ścisłym centrum: objazdowa zbiórka spod wiat, w terminie z harmonogramu. Poza tym: osoba – art. 145 k.w. (miejsce publiczne); zarządca – nieuprzątnięte miejsce gromadzenia odpadów (§ 17).",
+     "w": [
+      "kw145",
+      "wr-pojemniki"
+     ]
+    },
+    {
+     "s": "Gruz, odpady remontowe, opony, elektrośmieci, baterie w pojemniku lub w kontenerze na gabaryty",
+     "k": "Osoba wyrzucająca; przy braku sprawcy – właściciel nieruchomości",
+     "p": "§ 4 regulaminu Wrocławia (zakazane odpady w pojemniku) – art. 10 ust. 2a u.c.p.g.; elektrośmieci – art. 95–96 ustawy o ZSEE; baterie – art. 78 ustawy o bateriach. Odpowiednie miejsce: PSZOK.",
+     "w": [
+      "wr-odpady-pojemnik",
+      "zsee",
+      "baterie"
+     ]
+    },
+    {
+     "s": "Chleb, resztki jedzenia wyłożone poza pojemnikiem (dla ptaków, kotów)",
+     "k": "Osoba wykładająca",
+     "p": "§ 4 regulaminu Wrocławia – odpadów żywności nie zostawia się w miejscach dostępnych dla zwierząt.",
+     "w": [
+      "wr-odpady-pojemnik"
+     ]
+    },
+    {
+     "s": "Dzikie wysypisko – sprawca ustalony",
+     "k": "Sprawca",
+     "p": "Miejsce publiczne – art. 145 k.w.; las – art. 162 k.w.; cudzy grunt polny – art. 154 § 2 k.w.; woda lub brzeg – art. 478 pkt 6 Prawa wodnego; droga – art. 91 k.w.",
+     "w": [
+      "kw145",
+      "kw162",
+      "kw154",
+      "wodne-6",
+      "kw91"
+     ]
+    },
+    {
+     "s": "Dzikie wysypisko – sprawca nieznany",
+     "k": "Władający terenem / gmina",
+     "p": "Teren gminny: zgłoszenie do Ekosystemu (infolinia 71 75 86 911, kontakt.ekosystem.wroc.pl). Tereny PKP, Wód Polskich, Lasów Państwowych, prywatne: zgłoszenie trafia do właściciela terenu. Właściciel lub sprawca dostaje wezwanie do uprzątnięcia; potem usunięcie na jego koszt.",
+     "w": []
+    },
+    {
+     "s": "Palenie śmieci (ognisko, piec, beczka)",
+     "k": "Sprawca",
+     "p": "art. 191 ustawy o odpadach – termiczne przekształcanie odpadów poza instalacją.",
+     "w": [
+      "odpady191"
+     ]
+    },
+    {
+     "s": "Brud i odpady na chodniku przy budynku; liście, zarośla",
+     "k": "Właściciel nieruchomości przyległej",
+     "p": "art. 10 ust. 2a u.c.p.g. w zw. z § 24 regulaminu Wrocławia.",
+     "w": [
+      "wr-teren"
+     ]
+    },
+    {
+     "s": "Przepełniony kosz uliczny, śmieci na terenie gminnym bez sprawcy",
+     "k": "Gmina (Ekosystem i wykonawcy umów)",
+     "p": "To nie wykroczenie mieszkańca. Zgłoszenie do Ekosystemu.",
+     "w": []
+    },
+    {
+     "s": "Psie odchody",
+     "k": "Opiekun psa",
+     "p": "§ 28 regulaminu Wrocławia – art. 10 ust. 2a u.c.p.g.",
+     "w": [
+      "wr-psie-kupy"
+     ]
+    }
+   ],
+   "uwaga": "Ekosystem wskazuje, że za gabaryty porzucone przy wiatach lub w innych niedozwolonych miejscach Straż Miejska może ukarać mandatem zarządcę nieruchomości albo osobę porzucającą odpady.",
+   "sprawdzono": [
+    "Ustawa o odpadach art. 26 ust. 1: posiadacz odpadów obowiązany do niezwłocznego usunięcia odpadów z miejsca nieprzeznaczonego do ich składowania lub magazynowania; ust. 2: decyzja wójta (burmistrza, prezydenta miasta)",
+    "Uchwała XXXII/789/26: nowy § 17 – usuwanie odpadów i zanieczyszczeń leżących poza workami lub pojemnikami co najmniej raz w tygodniu",
+    "wroclaw.pl / Ekosystem: SM może nałożyć mandat na zarządców nieruchomości oraz na osoby porzucające gabaryty; kontener zwykle 3 dni, nie wystawiać przed terminem; pełny kontener – odpady obok",
+    "Analiza gospodarki odpadami za 2025 r.: w ścisłym centrum odbierane są gabaryty pozostawione pod wiatami (objazdowa zbiórka)",
+    "wroclaw.pl (marzec 2026): mandaty po 500 zł dla pracowników lokali – m.in. porzucanie odpadów obok śmietników; od 2025 do III 2026 w centrum 5904 kontrole, 142 mandaty",
+    "wroclaw.pl Poradnik: dzikie wysypisko – Ekosystem 71 75 86 911, SM 986, Policja 997/112; wezwanie właściciela lub sprawcy, potem usunięcie na jego koszt"
+   ],
+   "sprawdz": [
+    "Sprawdź i powiedz mi: ktoś porzuca odpady przy wiacie na zamkniętym podwórku (miejsce niedostępne dla publiczności, więc nie art. 145 k.w.). Z czego to kwalifikujecie?"
+   ],
+   "zrodla": [
+    "odpady",
+    "kw",
+    "ucpg",
+    "regWroc",
+    "regWroc2026",
+    "gabarytyWroc",
+    "ekoAnaliza2025",
+    "kontroleCentrum",
+    "wysypiskoWroc"
+   ]
+  },
+  {
+   "id": "odpady-system",
+   "sekcja": "odpady",
+   "tytul": "Odpady we Wrocławiu – jak działa system",
+   "potoczne": [
+    "gospodarka odpadami",
+    "ekosystem",
+    "pszok",
+    "gabaryty",
+    "harmonogram odbioru",
+    "wywóz śmieci",
+    "segregacja",
+    "szop",
+    "kontener na gabaryty"
+   ],
+   "punkty": [
+    "Odbiór organizuje i nadzoruje Ekosystem sp. z o.o. w imieniu gminy; odpady odbierają firmy wyłonione w przetargach, osobno dla sektorów miasta.",
+    "Frakcje: zmieszane (czarne) – co najmniej raz w tygodniu; bio (brązowe) – co najmniej raz w tygodniu; papier (niebieskie) oraz metale i tworzywa (żółte) – co najmniej raz na 4 tygodnie, w zabudowie wielolokalowej i niezamieszkałej co 2 tygodnie; szkło (zielone) – co najmniej raz w miesiącu.",
+    "Gabaryty: kontenery podstawiane w miejscach ogólnodostępnych wg harmonogramu (gabaryty.ekosystem.wroc.pl), stoją zwykle 3 dni. Nie wolno wystawiać gabarytów przed terminem. Gdy kontener jest pełny, odpady można postawić obok.",
+    "Gabaryty w ścisłym centrum: objazdowa zbiórka – odbierane są odpady zostawione pod wiatami śmietnikowymi, w terminach z harmonogramu.",
+    "Częstotliwość gabarytów (uchwała XXV/671/20): co najmniej raz na dwa miesiące, w zabudowie wielolokalowej co najmniej raz w miesiącu. Kontener poza harmonogramem zamawia zarządca, spółdzielnia, wspólnota lub rada osiedla.",
+    "Do kontenera na gabaryty nie wrzuca się gruzu, odpadów poremontowych, opon ani elektrośmieci.",
+    "PSZOK (bezpłatnie, dla mieszkańców): ul. Michalczyka 9, ul. Janowska 51, ul. Szwajcarska 15. Przyjmują m.in. gabaryty, opony, elektrośmieci, odpady problemowe; nie przyjmują odpadów zmieszanych ani azbestu. Zasady: regulamin PSZOK (zarządzenie nr 2246/25).",
+    "Tekstylia (ubrania, pościel, ręczniki) – nie do zmieszanych; oddaje się je do PSZOK.",
+    "SZOP – bus odbierający drobne odpady niebezpieczne z domów (2 razy w miesiącu na osiedlach Psiego Pola, Fabrycznej, Starego Miasta, Śródmieścia i Krzyków). Przeterminowane leki – apteki.",
+    "Domy jednorodzinne: pojemnik wystawia się przed posesję w dniu odbioru – niewystawiony może nie zostać opróżniony.",
+    "Teren gminny (chodniki, przystanki, jezdnie w umowie na utrzymanie czystości) sprząta gmina przez Ekosystem; miejsce gromadzenia odpadów na nieruchomości – właściciel lub zarządca.",
+    "Zgłoszenia: Ekosystem – infolinia 71 75 86 911, kontakt.ekosystem.wroc.pl; Straż Miejska Wrocławia – 986."
+   ],
+   "uwaga": "Strony wroclaw.pl nadal piszą o odpowiedzialności zarządcy za pas 1,5 m wokół miejsca gromadzenia odpadów. To brzmienie starego § 17 – nowy § 17 (uchwała XXXII/789/26) tej odległości nie podaje.",
+   "sprawdzono": [
+    "Analiza gospodarki odpadami za 2025 r. (Ekosystem): 3 PSZOK (Michalczyka 9, Janowska 51, Szwajcarska 15), tab. 4 – frakcje i częstotliwość, gabaryty co najmniej raz na 2 miesiące / wielolokalowa raz w miesiącu (uchwała XXV/671/20), objazdowa zbiórka w centrum spod wiat, SZOP, regulamin PSZOK – zarządzenie 2246/25",
+    "wroclaw.pl (Ekosystem): kontenery na gabaryty zwykle 3 dni, harmonogram gabaryty.ekosystem.wroc.pl, zakaz wystawiania przed terminem, pełny kontener – odpady obok; bez gruzu, opon, elektroodpadów",
+    "wroclaw.pl: tekstylia tylko do PSZOK; domy jednorodzinne – pojemnik przed posesję",
+    "wroclaw.pl Poradnik: Ekosystem 71 75 86 911 i kontakt.ekosystem.wroc.pl; SMW 986"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "ekoAnaliza2025",
+    "gabarytyWroc",
+    "tekstyliaWroc",
+    "wysypiskoWroc",
+    "regWroc2026"
+   ]
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-08",
+   "tytul": "Aplikacja v0.13: luźne śmieci i odpady we Wrocławiu",
+   "opis": "Nowa ściąga „Luźne śmieci – kto odpowiada i z czego” (11 sytuacji z przyciskami do wpisów) i „Odpady we Wrocławiu – jak działa system” (frakcje, gabaryty, PSZOK, SZOP, zgłoszenia). W Prawie miejscowym i w Więcej.",
+   "zrodla": [
+    "ekoAnaliza2025",
+    "gabarytyWroc"
+   ]
+  },
   {
    "data": "2026-12-02",
    "tytul": "Aplikacja v0.12: 11 nowych wpisów z mandatownika i prawo miejscowe z BIP",

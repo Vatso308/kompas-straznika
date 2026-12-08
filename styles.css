@@ -181,3 +181,8 @@ ul.checks li::before{content:"✓";position:absolute;left:2px;color:var(--ok);fo
 .chips.usgjump{position:sticky;top:calc(56px + var(--safe-t));z-index:2;background:var(--bg);padding:8px 0;margin:0 0 6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
 .chips.usgjump .chip{flex:0 0 auto}
 .usgsec{scroll-margin-top:120px}
+
+.answer.sit{margin-top:8px}
+.answer.sit h3{margin:0 0 4px;font-size:15px}
+.answer.sit p{margin:3px 0}
+.answer.sit .chips{margin-top:6px}

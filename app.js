@@ -40,7 +40,8 @@
     DB.wpisy.forEach(w => add(w, 'wpis', [
       [w.tytul, 3], [(w.potoczne || []).join(' '), 3], [(w.znaki || []).join(' '), 5], [w.podstawa, 4], [w.opis, 1]
     ], [[w.podstawa, 6, true], [w.sm?.podstawa, 2], [w.ustawaInaczej, 2]]));
-    DB.kafle.forEach(k => add(k, 'kafel', [[k.tytul, 3], [(k.potoczne || []).join(' '), 3], [(k.punkty || []).join(' '), 1]],
+    DB.kafle.forEach(k => add(k, 'kafel', [[k.tytul, 3], [(k.potoczne || []).join(' '), 3], [(k.punkty || []).join(' '), 1],
+      [(k.sytuacje || []).map(s => s.s).join(' '), 2], [(k.sytuacje || []).map(s => s.p).join(' '), 1]],
       [[k.tytul, 5], [(k.punkty || []).join(' '), 2]]));
   }
 
@@ -265,6 +266,8 @@
           <a class="tile" href="#znaki" style="text-decoration:none"><b>Znaki drogowe</b><span>znak → wykroczenie → mandat</span></a>
           <button class="tile" data-kafel="spb-katalog"><b>Środki przymusu bezpośredniego</b><span>katalog, zasady</span></button>
           <a class="tile" href="#miejscowe" style="text-decoration:none"><b>Prawo miejscowe</b><span>Wrocław</span></a>
+          <button class="tile" data-kafel="odpady-luzne"><b>Luźne śmieci</b><span>kto odpowiada i z czego</span></button>
+          <button class="tile" data-kafel="odpady-system"><b>Odpady we Wrocławiu</b><span>gabaryty, PSZOK, zgłoszenia</span></button>
           <a class="tile" href="#zmiany" style="text-decoration:none"><b>Zmiany w prawie</b><span>${DB.zmiany.length} pozycje</span></a>
           <a class="tile" href="#zrodla" style="text-decoration:none"><b>Źródła</b><span>tylko oficjalne</span></a>
           <a class="tile" href="#pytania" style="text-decoration:none"><b>Sprawdź i powiedz mi</b><span>${[...DB.wpisy, ...DB.kafle].reduce((n, x) => n + openQ(x), 0)} otwartych pytań</span></a>
@@ -289,6 +292,8 @@
       const wpisy = DB.wpisy.filter(w => w.kat === 'miejscowe');
       view.innerHTML = `<h1>Prawo miejscowe – Wrocław</h1>
         <p class="small">Mandat za naruszenie przepisów porządkowych z aktów prawa miejscowego: § 2 ust. 1 pkt 21 rozp. MSWiA; za regulamin czystości – pkt 5 (u.c.p.g.); za uchwałę antysmogową – pkt 7 (POŚ).</p>
+        <h2>Odpady i luźne śmieci</h2><div class="tiles">${DB.kafle.filter(x => x.sekcja === 'odpady').map(x => `
+          <button class="tile" data-kafel="${esc(x.id)}"><b>${esc(x.tytul)}</b><span>${x.sytuacje ? x.sytuacje.length + ' sytuacji' : x.punkty.length + ' punktów'}</span></button>`).join('')}</div>
         <h2>Obowiązki i zakazy</h2><div class="list">${listCards(wpisy).join('')}</div>
         <h2>Akty</h2><div class="list">${akty}</div>
         <p class="small"><a href="https://edzienniki.duw.pl/" target="_blank" rel="noopener">Dziennik Urzędowy Województwa Dolnośląskiego</a></p>`;
@@ -369,6 +374,9 @@
     const k = DB.kafle.find(x => x.id === id); if (!k) return;
     openSheet(`<h2 id="sheet-title" style="margin-top:0">${esc(k.tytul)}</h2>
       <div class="answer"><ul class="points">${k.punkty.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>
+      ${(k.sytuacje || []).map(s => `<div class="answer sit"><h3>${esc(s.s)}</h3>
+        <p class="small"><b>Kto odpowiada:</b> ${esc(s.k)}</p><p class="small"><b>Z czego:</b> ${esc(s.p)}</p>
+        ${s.w && s.w.length ? `<div class="chips">${s.w.map(id => DB.wpisy.find(w => w.id === id)).filter(Boolean).map(w => `<button class="chip" data-open="${esc(w.id)}">${esc(w.tytul)}</button>`).join('')}</div>` : ''}</div>`).join('')}
       ${k.uwaga ? `<div class="note"><b>Uwaga:</b> ${esc(k.uwaga)}</div>` : ''}
       ${checksHtml(k)}
       <h2>Źródła</h2>${srcList(k.zrodla)}
