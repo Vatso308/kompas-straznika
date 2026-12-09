@@ -1,6 +1,6 @@
 {
- "wersja": "0.13.1",
- "dataBazy": "2026-12-08",
+ "wersja": "0.13.2",
+ "dataBazy": "2026-12-09",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
   "kw": {
@@ -286,6 +286,14 @@
   "tekstyliaWroc": {
    "nazwa": "wroclaw.pl – Stare ubrania już nie do „zmieszanych”. Nowe przepisy",
    "url": "https://www.wroclaw.pl/dla-mieszkanca/nowe-przepisy-tekstylia-wroclaw"
+  },
+  "antysmogWrocDz": {
+   "nazwa": "Uchwała nr XLI/1405/17 Sejmiku Woj. Dolnośląskiego z 30.11.2017 – tekst w Dz. Urz. Woj. Doln. 2017 poz. 5153",
+   "url": "https://edzienniki.duw.pl/WDU_D/2017/5153/akt.pdf"
+  },
+  "antysmog1407": {
+   "nazwa": "Uchwała nr XLI/1407/17 (Dz. Urz. Woj. Doln. 2017 poz. 5155) – § 2: obszar województwa z wyłączeniem Gminy Wrocław i uzdrowisk",
+   "url": "https://bip.kowary.pl/archiwum/public/akt32d4.pdf?id=238195"
   }
  },
  "wpisy": [
@@ -7170,17 +7178,26 @@
   {
    "id": "wr-antysmog",
    "kat": "miejscowe",
-   "tytul": "Kopciuch lub zakazane paliwo – uchwała antysmogowa dla Wrocławia",
+   "tytul": "Kopciuch (piec bezklasowy) lub zakazane paliwo – uchwała antysmogowa dla Wrocławia",
    "potoczne": [
     "kopciuch",
     "piec pozaklasowy",
     "palenie węglem",
     "mokre drewno",
     "muł węglowy",
-    "dym z komina"
+    "dym z komina",
+    "piec bezklasowy",
+    "kopciuchy",
+    "piec poniżej 3 klasy",
+    "kominek",
+    "uchwała antysmogowa",
+    "XLI/1405/17",
+    "XLI/1407/17",
+    "1405",
+    "1407"
    ],
-   "podstawa": "art. 334 POŚ w zw. z uchwałą nr XLI/1405/17 Sejmiku Woj. Dolnośląskiego",
-   "opis": "We Wrocławiu od 1.07.2018 nie wolno spalać m.in. węgla brunatnego, mułów i flotokoncentratów, miału węgla kamiennego poniżej 3 mm oraz drewna o wilgotności powyżej 20%. Od 1.07.2024 nie wolno używać kotłów i pieców poniżej klasy 3. Od 1.07.2028 – zakaz paliw stałych (wyjątki, gdy podłączenie do sieci ciepłowniczej lub gazowej jest technicznie niemożliwe). Kominki rekreacyjne – wymagania ekoprojektu.",
+   "podstawa": "art. 334 POŚ w zw. z uchwałą nr XLI/1405/17 Sejmiku Woj. Dolnośląskiego (wydaną na podstawie art. 96 POŚ)",
+   "opis": "We Wrocławiu (§ 7, od 1.07.2018) nie wolno spalać: mułów i flotokoncentratów węglowych (i mieszanek z nimi), węgla brunatnego i paliw z niego, węgla kamiennego sypkiego o uziarnieniu poniżej 3 mm, biomasy stałej o wilgotności powyżej 20%. Dopuszczone paliwa (§ 4): gaz, lekki olej opałowy, biomasa stała w kominkach z § 6. Terminy (§ 5): instalacje oddane do eksploatacji po 30.06.2018 – od razu tylko te paliwa; instalacje sprzed 1.07.2018 niespełniające klasy 3 (pył, PN-EN 303-5:2012) – od 1.07.2024; instalacje sprzed 1.07.2018 klas 3–5 – od 1.07.2028. Wyjątek (§ 4 ust. 2): kocioł na paliwo stałe spełniający ekoprojekt, gdy operator potwierdzi brak technicznej możliwości przyłączenia do sieci ciepłowniczej lub gazowej. Kominek na biomasę (§ 6): emisja pyłu w granicach ekoprojektu i nie może być podstawowym źródłem ciepła w lokalu.",
    "sm": {
     "moze": "tak",
     "podstawa": "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 7 (art. 334 POŚ)"
@@ -7192,19 +7209,25 @@
     "uwaga": "Art. 334 POŚ: grzywna (20–5000 zł). Mandat SM do 500 zł. Taryfikator nie podaje stawki."
    },
    "sprawdzono": [
-    "POŚ (t.j. Dz.U. 2026 poz. 1453) art. 334: „podlega karze grzywny”",
-    "Uchwała XLI/1405/17 – terminy wg przeglądu UWr (stan 1.10.2023)",
-    "Rozp. MSWiA § 2 ust. 1 pkt 7"
+    "Uchwała XLI/1405/17 (Dz. Urz. Woj. Doln. 2017 poz. 5153) § 2–8: zakres, paliwa dopuszczone (§ 4), terminy (§ 5), kominki (§ 6), paliwa zakazane od 1.07.2018 (§ 7), dokumentacja (§ 8)",
+    "Uchwała XLI/1407/17 § 2: stosuje się w województwie z wyłączeniem Gminy Wrocław oraz uzdrowisk (strefy A, B, C)",
+    "POŚ (t.j. Dz.U. 2026 poz. 1453) art. 334: „podlega karze grzywny”; art. 96 – podstawa uchwał antysmogowych sejmiku",
+    "Rozp. MSWiA § 2 ust. 1 pkt 7 (art. 334 POŚ)",
+    "Źródła z 2026 r. (m.in. legalnykominek.pl, legalnypiec.com.pl) nadal powołują XLI/1405/17 bez zmian"
    ],
-   "sprawdz": [
-    "Sprawdź i powiedz mi: czy uchwała XLI/1405/17 była zmieniana po 1.10.2023? Treść znam ze streszczenia, nie z Dziennika Urzędowego."
-   ],
+   "sprawdz": [],
    "zrodla": [
+    "antysmogWrocDz",
+    "antysmog1407",
     "antysmogWroc",
     "antysmogNIK",
     "pos",
     "rozpSM-tj",
     "kpw"
+   ],
+   "warunki": [
+    "Uchwała XLI/1407/17 (podawana np. przez wyszukiwarki) NIE dotyczy Wrocławia – jej § 2 wyłącza Gminę Wrocław i uzdrowiska. Dla Wrocławia: XLI/1405/17.",
+    "Użytkownik wykazuje spełnienie wymagań dokumentacją urządzenia: wyniki badań emisji, dokumentacja techniczna, instrukcje (§ 8)."
    ]
   },
   {
@@ -9199,6 +9222,15 @@
  ],
  "zmiany": [
   {
+   "data": "2026-12-09",
+   "tytul": "Aplikacja v0.13.2: uchwała antysmogowa sprawdzona z Dziennikiem Urzędowym",
+   "opis": "Wpis o kopciuchach sprawdzony z tekstem uchwały XLI/1405/17 (§ 4–8). Dopisano, że XLI/1407/17 nie dotyczy Wrocławia.",
+   "zrodla": [
+    "antysmogWrocDz",
+    "antysmog1407"
+   ]
+  },
+  {
    "data": "2026-12-08",
    "tytul": "Aplikacja v0.13.1: art. 150 k.w.",
    "opis": "Nowy wpis: uszkodzenie cudzego ogrodu (art. 150 k.w., SM nie nakłada mandatu). Art. 130a k.w. nie istnieje – wpis informacyjny.",
@@ -9393,14 +9425,13 @@
   {
    "nazwa": "Uchwała antysmogowa dla Gminy Wrocław",
    "akt": "Uchwała nr XLI/1405/17 Sejmiku Województwa Dolnośląskiego z 30.11.2017 (Dz. Urz. Woj. Doln. 2017 poz. 5153)",
-   "stan": "Od 1.07.2018 zakaz najgorszych paliw; od 1.07.2024 zakaz kotłów i pieców poniżej klasy 3; od 1.07.2028 zakaz paliw stałych (wyjątki – brak możliwości podłączenia do sieci). Streszczenie wg przeglądu UWr (stan na 1.10.2023).",
+   "stan": "§ 7: od 1.07.2018 zakaz mułów, flotokoncentratów, węgla brunatnego, miału poniżej 3 mm i biomasy o wilgotności ponad 20%. § 5: kotły i piece sprzed 1.07.2018 poniżej klasy 3 – zakaz od 1.07.2024; klasy 3–5 – od 1.07.2028 (wyjątek: ekoprojekt + brak możliwości przyłączenia do sieci). Nie mylić z XLI/1407/17 – ta dotyczy reszty województwa, bez Wrocławia. Tekst sprawdzony z Dz. Urz. 2017 poz. 5153.",
    "sankcja": "art. 334 POŚ – grzywna; mandat SM (rozp. MSWiA § 2 ust. 1 pkt 7)",
    "zrodla": [
-    "antysmogWroc",
-    "antysmogNIK",
+    "antysmogWrocDz",
+    "antysmog1407",
     "pos"
-   ],
-   "sprawdz": "Sprawdź i powiedz mi: czy uchwała XLI/1405/17 była zmieniana po 2023 r.? Nie odczytałem samego tekstu uchwały, tylko jej streszczenie."
+   ]
   },
   {
    "nazwa": "Park Kulturowy „Stare Miasto”",

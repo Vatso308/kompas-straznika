@@ -61,8 +61,8 @@
   }
   const isNum = t => /^\d+[a-z]?$/.test(t);
 
-  function search(q) {
-    const qt = tokens(q), nq = norm(q), numOnly = qt.length > 0 && qt.every(isNum);
+  function search(q, plain) {
+    const qt = tokens(q), nq = norm(q), numOnly = !plain && qt.length > 0 && qt.every(isNum);
     if (!qt.length) return [];
     const scored = INDEX.map(e => {
       let total = 0, hits = 0;
@@ -88,6 +88,7 @@
     }).filter(r => r.hits);
     const all = scored.filter(r => r.hits === qt.length);
     const res = (all.length ? all : scored).sort((a, b) => b.total - a.total);
+    if (!res.length && numOnly) return search(q, true);   // np. numer uchwały
     return res.map(r => r.e);
   }
 
