@@ -1,5 +1,5 @@
 {
- "wersja": "0.14.4",
+ "wersja": "0.14.5",
  "dataBazy": "2026-12-18",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
@@ -322,6 +322,22 @@
   "art130aKom": {
    "nazwa": "Standardy Prawa – art. 130a PoRD (ust. 1, 4, 8, 9)",
    "url": "https://standardyprawa.pl/akt/483/art/57469"
+  },
+  "kk226": {
+   "nazwa": "Kodeks karny (t.j. Dz.U. 2025 poz. 383) – art. 226",
+   "url": "https://arslege.pl/kodeks-karny/k1/a261/"
+  },
+  "kk222": {
+   "nazwa": "CSP Legionowo – Wybrane przestępstwa przeciwko działalności instytucji państwowych (art. 222 k.k.)",
+   "url": "https://csp.edu.pl/download/6/22243/141BajDBoberDGolatJWybraneprzestepstwaprzeciwkodzialalnosciinstytucjipanstwowych.pdf"
+  },
+  "tk2015": {
+   "nazwa": "Wyrok TK z 2015 r. w sprawie art. 226 § 1 k.k. (Dz.U. 2015 poz. 234)",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2015/234/text/T/D20150234TK.pdf"
+  },
+  "usg23": {
+   "nazwa": "Ustawa o strażach gminnych – art. 23 (arslege)",
+   "url": "https://arslege.pl/ochrona-prawna-straznika/k471/a40751/"
   }
  },
  "wpisy": [
@@ -9545,9 +9561,103 @@
     "rozpUsuwanie",
     "rozp50a"
    ]
+  },
+  {
+   "id": "zniewaga",
+   "sekcja": "nowy",
+   "tytul": "Znieważenie strażnika (obraza funkcjonariusza) – art. 226 k.k.",
+   "potoczne": [
+    "obraza funkcjonariusza",
+    "obraza strażnika",
+    "znieważenie funkcjonariusza",
+    "znieważenie strażnika",
+    "zniewaga",
+    "wyzwiska",
+    "wyzywanie",
+    "obelgi",
+    "przekleństwa",
+    "bluzgi",
+    "226",
+    "art 226",
+    "naruszenie nietykalności",
+    "222",
+    "popchnięcie strażnika",
+    "ochrona prawna"
+   ],
+   "punkty": [
+    "Ochrona prawna: w związku z wykonywaniem czynności służbowych strażnik korzysta z ochrony prawnej przewidzianej dla funkcjonariuszy publicznych (art. 23 u.s.g.).",
+    "Art. 226 § 1 k.k.: kto znieważa funkcjonariusza publicznego lub osobę do pomocy mu przybraną, podczas i w związku z pełnieniem obowiązków służbowych – grzywna, ograniczenie wolności albo pozbawienie wolności do roku.",
+    "Oba warunki łącznie: zniewaga musi paść PODCZAS i W ZWIĄZKU z czynnościami służbowymi (tak od 25.07.2008). Wyzwiska po służbie albo bez związku z czynnościami (np. prywatny spór) nie są przestępstwem z art. 226.",
+    "Zniewaga niepubliczna: TK w 2015 r. uznał, że karanie znieważenia funkcjonariusza dokonanego niepublicznie jest zgodne z Konstytucją.",
+    "To przestępstwo, nie wykroczenie – nie ma mandatu. Strażnik jest w tej sprawie pokrzywdzonym; sprawę prowadzi Policja.",
+    "Naruszenie nietykalności (np. popchnięcie, szarpanie) to osobne przestępstwo – art. 222 § 1 k.k.; tu wystarczy, że czyn nastąpi podczas LUB w związku z obowiązkami służbowymi.",
+    "Ujęcie: osobę stwarzającą w sposób oczywisty bezpośrednie zagrożenie dla życia, zdrowia lub mienia strażnik może ująć i niezwłocznie doprowadzić do Policji (art. 12 ust. 1 pkt 3 u.s.g.)."
+   ],
+   "sytuacje": [
+    {
+     "s": "Wulgaryzmy w miejscu publicznym, ale nie skierowane do strażnika",
+     "k": "Sprawca",
+     "p": "art. 141 k.w. – mandat SM.",
+     "w": [
+      "kw141"
+     ]
+    },
+    {
+     "s": "Krzyki, awantura, zakłócanie spokoju podczas interwencji",
+     "k": "Sprawca",
+     "p": "art. 51 k.w.",
+     "w": [
+      "kw51"
+     ]
+    },
+    {
+     "s": "Odmowa wykonania polecenia strażnika, utrudnianie czynności",
+     "k": "Sprawca",
+     "p": "art. 65a k.w.",
+     "w": [
+      "kw65a"
+     ]
+    },
+    {
+     "s": "Odmowa podania danych lub podanie fałszywych danych",
+     "k": "Sprawca",
+     "p": "art. 65 k.w.",
+     "w": [
+      "kw65"
+     ]
+    }
+   ],
+   "uwaga": "Art. 226 i 222 k.k. to przestępstwa – SM nie nakłada za nie mandatu. Wykroczenia z listy wyżej można rozliczyć niezależnie.",
+   "sprawdzono": [
+    "k.k. art. 226 § 1 – treść przepisu (arslege, t.j. Dz.U. 2025 poz. 383; cytat w wyroku TK, Dz.U. 2015 poz. 234)",
+    "SN / prawo.pl: wymóg „podczas i w związku” obowiązuje od 25.07.2008 (ustawa z 9.05.2008)",
+    "Wyrok TK (Dz.U. 2015 poz. 234): karalność znieważenia dokonanego niepublicznie zgodna z art. 54 ust. 1 Konstytucji",
+    "k.k. art. 222 § 1 – „podczas lub w związku z pełnieniem obowiązków służbowych” (CSP)",
+    "u.s.g. art. 23 – ochrona prawna strażnika (arslege; brzmienie z ustawy z 12.06.2003, Dz.U. Nr 130 poz. 1190)",
+    "u.s.g. art. 12 ust. 1 pkt 3 – ujęcie i doprowadzenie do Policji (karta „Uprawnienia strażnika”)"
+   ],
+   "sprawdz": [
+    "Sprawdź i powiedz mi: jak w Waszej jednostce wygląda procedura po znieważeniu strażnika (notatka służbowa, zawiadomienie Policji, kto składa)? Nie mam danych o wewnętrznej procedurze."
+   ],
+   "zrodla": [
+    "kk226",
+    "tk2015",
+    "kk222",
+    "usg23",
+    "usg"
+   ]
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-18",
+   "tytul": "Aplikacja v0.14.5: znieważenie strażnika (art. 226 k.k.)",
+   "opis": "Nowa karta w Uprawnieniach: obraza / znieważenie funkcjonariusza – warunki z art. 226 § 1 k.k., ochrona prawna strażnika (art. 23 u.s.g.), naruszenie nietykalności (art. 222 k.k.) i powiązane wykroczenia (art. 141, 51, 65, 65a k.w.).",
+   "zrodla": [
+    "kk226",
+    "usg23"
+   ]
+  },
   {
    "data": "2026-12-18",
    "tytul": "Aplikacja v0.14.4: wyszukiwanie odmienionych form",
