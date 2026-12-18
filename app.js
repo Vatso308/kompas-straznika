@@ -30,7 +30,7 @@
     ARTS = new Set();
     const add = (item, type, fields, artFields) => {
       const weighted = [];
-      fields.forEach(([txt, w]) => tokens(txt).forEach(t => weighted.push([t, w])));
+      fields.forEach(([txt, w]) => tokens(txt).forEach(t => weighted.push([t, w, stem(t)])));
       artFields.forEach(([txt, w, main]) => artNums(txt).forEach((n, i) => {
         weighted.push(['a' + n, i === 0 && main ? w + 2 : w]);
         if (main) ARTS.add(n);
@@ -60,6 +60,13 @@
     return [...new Set(out)];
   }
   const isNum = t => /^\d+[a-z]?$/.test(t);
+  /* prosty rdzeń polskich końcówek: wraki/wraków/wrakiem -> wrak, piecach -> piec */
+  const SUF = ['owie', 'ach', 'ami', 'ego', 'emu', 'ych', 'ymi', 'ich', 'imi', 'iem', 'iej', 'ow', 'om', 'em', 'ej', 'ie', 'a', 'e', 'i', 'y', 'u', 'o'];
+  const stem = t => {
+    if (t.length < 4 || isNum(t)) return t;
+    for (const x of SUF) if (t.endsWith(x) && t.length - x.length >= 3) return t.slice(0, -x.length);
+    return t;
+  };
 
   function search(q, plain) {
     const qt = tokens(q), nq = norm(q), numOnly = !plain && qt.length > 0 && qt.every(isNum);
@@ -68,7 +75,8 @@
       let total = 0, hits = 0;
       for (const t of qt) {
         let best = 0;
-        for (const [w, wt] of e.weighted) {
+        const ts = stem(t);
+        for (const [w, wt, ws] of e.weighted) {
           if (isNum(t)) {   // numery: tylko dokładnie (14 ≠ 145); w zapytaniu z samych numerów – tylko numery artykułów
             if (w === 'a' + t) best = Math.max(best, wt * 2);
             else if (w === t && !numOnly) best = Math.max(best, wt);
@@ -77,6 +85,8 @@
           if (w === t) best = Math.max(best, wt * 2);
           else if (w.startsWith(t) && t.length >= 2) best = Math.max(best, wt * 1.3);
           else if (t.length >= 4 && w.includes(t)) best = Math.max(best, wt);
+          else if (ws && ts.length >= 3 && ws === ts) best = Math.max(best, wt * 1.6);   // formy odmiany
+          else if (ws && ts.length >= 4 && w.startsWith(ts)) best = Math.max(best, wt * 1.1);
         }
         if (best) { hits++; total += best; }
       }
