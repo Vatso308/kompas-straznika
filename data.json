@@ -1,5 +1,5 @@
 {
- "wersja": "0.13.4",
+ "wersja": "0.14",
  "dataBazy": "2026-12-18",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
@@ -294,6 +294,34 @@
   "antysmog1407": {
    "nazwa": "Uchwała nr XLI/1407/17 (Dz. Urz. Woj. Doln. 2017 poz. 5155) – § 2: obszar województwa z wyłączeniem Gminy Wrocław i uzdrowisk",
    "url": "https://bip.kowary.pl/archiwum/public/akt32d4.pdf?id=238195"
+  },
+  "uwt-tj": {
+   "nazwa": "Ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi – t.j. Dz.U. 2023 poz. 2151, zm. 2026 poz. 875 (tekst ujednolicony ISAP, stan 23.07.2026)",
+   "url": "https://eli.gov.pl/api/acts/DU/2023/2151/text/U/D20232151Lj.pdf"
+  },
+  "mpOplataIzba2026": {
+   "nazwa": "Obwieszczenie Ministra Zdrowia z 29.01.2026 w sprawie maksymalnej opłaty za pobyt w izbie wytrzeźwień, placówce lub jednostce Policji (M.P. 2026 poz. 167)",
+   "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/167/text.pdf"
+  },
+  "wropon": {
+   "nazwa": "Raport KMPT (RPO) z wizytacji Izby Wytrzeźwień WrOPON, ul. Sokolnicza 14/18, Wrocław (2021)",
+   "url": "https://bip.brpo.gov.pl/sites/default/files/2022-02/Wyci%C4%85g%20-%20IW%20-%20WrOPON%20Wroc%C5%82aw%202021.pdf"
+  },
+  "rozpIzby2004": {
+   "nazwa": "Rozp. MZ z 4.02.2004 (uchylone w 2015) – § 1 pkt 1 powtarza trzy przesłanki z art. 40 ust. 1",
+   "url": "https://eli.gov.pl/eli/DU/2004/192/ogl/pol/pdf"
+  },
+  "rozpUsuwanie": {
+   "nazwa": "Rozp. MSWiA z 22.06.2011 w sprawie usuwania pojazdów, których używanie może zagrażać bezpieczeństwu lub porządkowi ruchu drogowego albo utrudniających prowadzenie akcji ratowniczej (t.j. Dz.U. 2018 poz. 2285)",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2018/2285/text.html"
+  },
+  "rozp50a": {
+   "nazwa": "Rozp. MSWiA z 2011 r. w sprawie usuwania pojazdów pozostawionych bez tablic rejestracyjnych lub których stan wskazuje, że nie są używane (t.j. Dz.U. 2022 poz. 1959)",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2022/1959/text.html"
+  },
+  "art130aKom": {
+   "nazwa": "Standardy Prawa – art. 130a PoRD (ust. 1, 4, 8, 9)",
+   "url": "https://standardyprawa.pl/akt/483/art/57469"
   }
  },
  "wpisy": [
@@ -8671,7 +8699,7 @@
    "tytul": "Art. 130a k.w. – nie ma takiego przepisu",
    "potoczne": [],
    "podstawa": "art. 130a k.w.",
-   "opis": "W obecnym tekście Kodeksu wykroczeń po art. 130 następuje od razu art. 131. Art. 130a jest w Prawie o ruchu drogowym (usuwanie pojazdu z drogi).",
+   "opis": "W obecnym tekście Kodeksu wykroczeń po art. 130 następuje od razu art. 131. Art. 130a jest w Prawie o ruchu drogowym – usuwanie pojazdu z drogi i blokada kół (karta „Blokada kół i odholowanie” w Uprawnieniach).",
    "sm": {
     "moze": "nie",
     "podstawa": "Przepis nie istnieje w k.w."
@@ -9295,9 +9323,287 @@
     "wysypiskoWroc",
     "regWroc2026"
    ]
+  },
+  {
+   "id": "izba",
+   "sekcja": "nowy",
+   "tytul": "Doprowadzenie do wytrzeźwienia (WrOPON, izba)",
+   "potoczne": [
+    "wropon",
+    "izba",
+    "izba wytrzeźwień",
+    "wytrzeźwienie",
+    "doprowadzenie",
+    "doprowadzenie do izby",
+    "zabranie na izbę",
+    "pijany",
+    "pijana",
+    "nietrzeźwy",
+    "nietrzeźwa",
+    "osoba nietrzeźwa",
+    "pijany leży",
+    "pijany na ławce",
+    "pijany na przystanku",
+    "odwiezienie do domu",
+    "sokolnicza",
+    "protokół doprowadzenia",
+    "promile",
+    "alkomat"
+   ],
+   "punkty": [
+    "Zadanie SM: doprowadzanie osób nietrzeźwych do izby wytrzeźwień lub miejsca zamieszkania (art. 11 pkt 7 u.s.g.). Zasady: art. 40 u.w.t.p.a.",
+    "PRZESŁANKI (art. 40 ust. 1): osoba jest w stanie nietrzeźwości ORAZ zachodzi co najmniej jedno: 1) swoim zachowaniem daje powód do zgorszenia w miejscu publicznym lub w zakładzie pracy; 2) znajduje się w okolicznościach zagrażających jej życiu lub zdrowiu; 3) zagraża życiu lub zdrowiu innych osób.",
+    "Stan nietrzeźwości (art. 46 ust. 3): ponad 0,5‰ alkoholu we krwi albo ponad 0,25 mg w 1 dm³ wydychanego powietrza. „Stan po użyciu” (0,2–0,5‰ / 0,1–0,25 mg) nie spełnia przesłanki.",
+    "Dokąd (art. 40 ust. 1–2): izba wytrzeźwień lub placówka (we Wrocławiu WrOPON, ul. Sokolnicza 14-18), podmiot leczniczy albo miejsce zamieszkania lub pobytu. Gdy nie ma izby ani placówki – jednostka Policji.",
+    "Sam stan nietrzeźwości nie jest wykroczeniem. Doprowadzenie to nie kara – mandat tylko za konkretne wykroczenie (lista niżej).",
+    "Doprowadzający strażnik sporządza protokół doprowadzenia (art. 40 ust. 3, pkt 1–11: m.in. dane doprowadzającego, data i godzina, okoliczności interwencji, dane i rysopis osoby, wykaz posiadanych przedmiotów). Przy uzasadnionych wątpliwościach co do tożsamości – sprawdza i potwierdza dane (ust. 4).",
+    "Przed doprowadzeniem: sprawdzenie prewencyjne osoby doprowadzanej (art. 12 ust. 1 pkt 3b u.s.g.). Środki przymusu bezpośredniego – m.in. przypadek z art. 11 pkt 9 u. ŚPB (bezpieczeństwo doprowadzenia).",
+    "Przyjęcie w izbie: na podstawie wyniku badania na zawartość alkoholu wskazującego stan nietrzeźwości; badanie wymaga zgody, bez niej – przyjęcie przy objawach nietrzeźwości potwierdzonych pisemnie przez lekarza lub felczera (art. 40¹). Niezwłoczne badanie lekarskie; gdy osoba wymaga hospitalizacji – przewóz do podmiotu leczniczego (art. 40²).",
+    "Pobyt: aż do wytrzeźwienia, nie dłużej niż 24 godziny; osoby do 18 lat oddzielnie od dorosłych (art. 40 ust. 5).",
+    "Małoletni: niezwłoczne zawiadomienie rodziców lub opiekunów oraz sądu opiekuńczego; dorosły – zawiadamia się wskazane przez niego osoby, na jego żądanie (art. 40 ust. 11).",
+    "Opłata za pobyt – od osoby przyjętej (art. 42² ust. 1); maksymalną kwotę waloryzuje co roku Minister Zdrowia (na 2026 r.: M.P. 2026 poz. 167).",
+    "Osoba doprowadzona może złożyć zażalenie do sądu rejonowego – na zasadność i legalność doprowadzenia oraz przyjęcia lub zatrzymania (art. 40 ust. 6).",
+    "Izba lub placówka zawiadamia gminną komisję rozwiązywania problemów alkoholowych o przypadkach uzasadniających postępowanie o obowiązku leczenia odwykowego (art. 40 ust. 10)."
+   ],
+   "sytuacje": [
+    {
+     "s": "Pije alkohol na ulicy, w parku, na przystanku",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 43¹ ust. 1 u.w.t.p.a. – spożywanie w miejscu objętym zakazem (wyjątki we Wrocławiu: Wyspa Słodowa i wyznaczone miejsca).",
+     "w": [
+      "uwt431"
+     ]
+    },
+    {
+     "s": "Krzyczy, awanturuje się, zakłóca ciszę nocną",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 51 § 1 k.w. (popełnione w stanie nietrzeźwości – sprawdź znamiona § 2 we wpisie).",
+     "w": [
+      "kw51"
+     ]
+    },
+    {
+     "s": "Załatwia potrzeby fizjologiczne, obnaża się w miejscu publicznym",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 140 k.w. – nieobyczajny wybryk.",
+     "w": [
+      "kw140"
+     ]
+    },
+    {
+     "s": "Używa wulgaryzmów w miejscu publicznym",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 141 k.w.",
+     "w": [
+      "kw141"
+     ]
+    },
+    {
+     "s": "Rzuca butelki, puszki, śmieci",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 145 k.w.",
+     "w": [
+      "kw145"
+     ]
+    },
+    {
+     "s": "Niszczy ławkę, kosz, wiatę",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 143 k.w. – złośliwe uszkadzanie urządzeń użytku publicznego.",
+     "w": [
+      "kw143"
+     ]
+    },
+    {
+     "s": "Nie chce podać danych lub podaje fałszywe",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 65 k.w.",
+     "w": [
+      "kw65"
+     ]
+    },
+    {
+     "s": "Jedzie rowerem lub hulajnogą po alkoholu",
+     "k": "Osoba nietrzeźwa",
+     "p": "art. 87 k.w. – właściwa Policja (SM nie nakłada mandatu).",
+     "w": [
+      "rower-alkohol"
+     ]
+    }
+   ],
+   "uwaga": "Lista wykroczeń to sytuacje, które przepisy łączą z zachowaniem osób nietrzeźwych – nie statystyka jednostki. Każde wymaga osobnej oceny znamion.",
+   "sprawdzono": [
+    "u.w.t.p.a. (t.j. Dz.U. 2023 poz. 2151, zm. 2026 poz. 875; tekst ujednolicony stan 23.07.2026): art. 40 ust. 1–6, 10, 11; art. 40¹; art. 40²; art. 42² ust. 1; art. 46 ust. 2–3",
+    "Rozp. MZ z 4.02.2004 § 1 pkt 1 (dziś uchylone) – trzy przesłanki: zgorszenie w miejscu publicznym lub w zakładzie pracy, okoliczności zagrażające życiu lub zdrowiu, zagrażanie życiu lub zdrowiu innych osób",
+    "u.s.g. art. 11 pkt 7 i art. 12 ust. 1 pkt 3b; u. ŚPB art. 11 pkt 9 (wpisy w aplikacji)",
+    "Raport KMPT (RPO) 2021: Izba Wytrzeźwień WrOPON, ul. Sokolnicza 14/18, Wrocław",
+    "M.P. 2026 poz. 167: obwieszczenie MZ o maksymalnej opłacie po waloryzacji"
+   ],
+   "sprawdz": [
+    "Sprawdź i powiedz mi: jak w praktyce doprowadzacie do WrOPON (własny transport, wezwanie Policji, telefon dyżurny ośrodka) i jaki dokument wypełniacie oprócz protokołu z art. 40 ust. 3? Nie mam potwierdzonych danych o procedurze jednostki ani o aktualnym numerze telefonu WrOPON."
+   ],
+   "zrodla": [
+    "uwt-tj",
+    "rozpIzby2004",
+    "usg",
+    "wropon",
+    "mpOplataIzba2026"
+   ]
+  },
+  {
+   "id": "blokada",
+   "sekcja": "nowy",
+   "tytul": "Blokada kół i odholowanie (art. 130a PoRD)",
+   "potoczne": [
+    "blokada",
+    "blokada kół",
+    "blokada na koło",
+    "blokada na koła",
+    "założenie blokady",
+    "zdjęcie blokady",
+    "unieruchomienie pojazdu",
+    "odholowanie",
+    "holowanie",
+    "laweta",
+    "usunięcie pojazdu",
+    "dyspozycja usunięcia",
+    "wrak",
+    "auto bez tablic",
+    "porzucony samochód",
+    "130a",
+    "art 130a"
+   ],
+   "punkty": [
+    "Uprawnienie SM: usuwanie pojazdów i blokowanie kół na zasadach z Prawa o ruchu drogowym (art. 12 ust. 1 pkt 6 u.s.g.).",
+    "BLOKADA – przesłanki (art. 130a ust. 8 PoRD): pojazd pozostawiony w miejscu, gdzie jest to zabronione, ALE nieutrudniający ruchu i niezagrażający bezpieczeństwu. Pojazd unieruchamia Policja lub straż gminna (ust. 9).",
+    "Gdy pojazd w zakazanym miejscu UTRUDNIA ruch lub w inny sposób zagraża bezpieczeństwu – nie blokada, tylko usunięcie z drogi na koszt właściciela (ust. 1 pkt 1).",
+    "ODHOLOWANIE – strażnik wydaje dyspozycję usunięcia tylko w 3 sytuacjach (ust. 4 pkt 2): ust. 1 pkt 1 – miejsce zabronione + utrudnia ruch lub zagraża bezpieczeństwu; pkt 4 – miejsce dla osoby niepełnosprawnej bez karty parkingowej; pkt 5 – miejsce ze znakiem zapowiadającym usunięcie pojazdu na koszt właściciela.",
+    "Pozostałe przypadki z art. 130a (brak OC, przekroczona masa lub wymiary, kierujący bez uprawnień, ust. 2 i 3) – dyspozycję wydaje policjant, nie strażnik (ust. 4 pkt 1).",
+    "Dyspozycja usunięcia: pisemna; wydana ustnie (także przez radio lub telefon) wymaga niezwłocznego potwierdzenia na piśmie. Po usunięciu podmiot, który wydał dyspozycję, niezwłocznie powiadamia m.in. komendanta Policji, wskazując miejsce umieszczenia pojazdu (rozp. MSWiA z 2011 r.).",
+    "Pojazd bez tablic rejestracyjnych lub taki, którego stan wskazuje, że nie jest używany – osobna podstawa: art. 50a PoRD; usuwa go straż gminna lub Policja (rozp. MSWiA, t.j. Dz.U. 2022 poz. 1959).",
+    "Blokada i odholowanie to nie kara. Wykroczenie (np. B-35, B-36, koperta) rozlicza się osobno: mandat, pouczenie albo wniosek o ukaranie.",
+    "Przepisy PoRD o blokadzie i usuwaniu dotyczą dróg publicznych oraz stref zamieszkania i stref ruchu; na zwykłym terenie prywatnym ich nie stosuje się."
+   ],
+   "sytuacje": [
+    {
+     "s": "B-35 „zakaz postoju”",
+     "k": "Kierujący",
+     "p": "art. 92 § 1 k.w. Blokada, gdy nie utrudnia ruchu; usunięcie, gdy utrudnia lub zagraża.",
+     "w": [
+      "b35"
+     ]
+    },
+    {
+     "s": "B-36 „zakaz zatrzymywania się”",
+     "k": "Kierujący",
+     "p": "art. 92 § 1 k.w. Jak wyżej.",
+     "w": [
+      "b36"
+     ]
+    },
+    {
+     "s": "B-37 / B-38, B-39 strefa ograniczonego postoju",
+     "k": "Kierujący",
+     "p": "art. 92 § 1 k.w.",
+     "w": [
+      "b37",
+      "b39"
+     ]
+    },
+    {
+     "s": "Koperta – miejsce dla osoby niepełnosprawnej bez karty parkingowej",
+     "k": "Kierujący",
+     "p": "Wykroczenie wg wpisu; usunięcie dopuszczalne z mocy ust. 1 pkt 4 (strażnik może wydać dyspozycję).",
+     "w": [
+      "koperta"
+     ]
+    },
+    {
+     "s": "Postój na chodniku",
+     "k": "Kierujący",
+     "p": "art. 97 k.w. w zw. z art. 47 PoRD.",
+     "w": [
+      "pord47"
+     ]
+    },
+    {
+     "s": "Na przejściu dla pieszych lub 10 m przed nim",
+     "k": "Kierujący",
+     "p": "art. 97 k.w. w zw. z art. 49 PoRD.",
+     "w": [
+      "pord49-przejscie"
+     ]
+    },
+    {
+     "s": "Na drodze lub pasie dla rowerów",
+     "k": "Kierujący",
+     "p": "art. 97 k.w. w zw. z art. 49 PoRD.",
+     "w": [
+      "pord49-rower"
+     ]
+    },
+    {
+     "s": "Przy przystanku (bliżej niż 15 m)",
+     "k": "Kierujący",
+     "p": "art. 97 k.w. w zw. z art. 49 PoRD.",
+     "w": [
+      "pord49-przystanek"
+     ]
+    },
+    {
+     "s": "Zastawiony wjazd lub wyjazd, zablokowane inne auto",
+     "k": "Kierujący",
+     "p": "art. 97 k.w. w zw. z art. 49 ust. 2 PoRD – zwykle utrudnia ruch, więc w grę wchodzi usunięcie.",
+     "w": [
+      "post-wjazd"
+     ]
+    },
+    {
+     "s": "Na skrzyżowaniu lub bliżej niż 10 m od niego",
+     "k": "Kierujący",
+     "p": "art. 97 k.w. w zw. z art. 49 ust. 1 pkt 1 PoRD.",
+     "w": [
+      "post-skrzyzowanie"
+     ]
+    },
+    {
+     "s": "Strefa zamieszkania poza wyznaczonym miejscem",
+     "k": "Kierujący",
+     "p": "art. 97 k.w. w zw. z art. 49 PoRD.",
+     "w": [
+      "pord49-strefa"
+     ]
+    }
+   ],
+   "uwaga": "Ocena „utrudnia ruch / zagraża bezpieczeństwu” należy do strażnika i decyduje, czy właściwa jest blokada (ust. 8), czy usunięcie (ust. 1 pkt 1).",
+   "sprawdzono": [
+    "PoRD art. 130a ust. 1 pkt 1–7, ust. 4 pkt 1–3, ust. 8, ust. 9 (Standardy Prawa, arslege – tekst przepisu)",
+    "u.s.g. art. 12 ust. 1 pkt 6 (wpis „Uprawnienia strażnika”)",
+    "Rozp. MSWiA z 22.06.2011 (t.j. Dz.U. 2018 poz. 2285): dyspozycja usunięcia (§ 2), powiadomienia (§ 3); brak przepisów o blokowaniu kół",
+    "Rozp. MSWiA (t.j. Dz.U. 2022 poz. 1959) – usuwanie pojazdów z art. 50a: dyspozycja ustna wymaga niezwłocznego potwierdzenia na piśmie",
+    "infor.pl: na terenach prywatnych nie stosuje się przepisów porządkowych PoRD o blokowaniu i odholowaniu"
+   ],
+   "sprawdz": [
+    "Sprawdź i powiedz mi: obecne przepisy nie regulują trybu zdejmowania blokady (brak rozporządzenia – nie znalazłem terminu odblokowania ani opłaty). Jak to robi Wasza jednostka: co zostawiacie za szybą, w jakim czasie zdejmujecie blokadę, czy jest opłata?"
+   ],
+   "zrodla": [
+    "art130aKom",
+    "pord",
+    "usg",
+    "rozpUsuwanie",
+    "rozp50a"
+   ]
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-18",
+   "tytul": "Aplikacja v0.14: WrOPON (izba) oraz blokada kół i odholowanie",
+   "opis": "Nowa karta w Uprawnieniach i w wyszukiwarce (hasła: wropon, izba, pijany, nietrzeźwy…): przesłanki z art. 40 u.w.t.p.a., definicja stanu nietrzeźwości, dokąd doprowadzać, protokół, pobyt do 24 h, małoletni, opłata, zażalenie, oraz typowe wykroczenia z przyciskami do wpisów. Druga nowa karta: „Blokada kół i odholowanie (art. 130a PoRD)” – kiedy blokada, kiedy usunięcie, w jakich sytuacjach strażnik wydaje dyspozycję, pojazdy bez tablic (art. 50a) i typowe wykroczenia parkingowe z przyciskami do wpisów.",
+   "zrodla": [
+    "uwt-tj"
+   ]
+  },
   {
    "data": "2026-12-18",
    "tytul": "Aplikacja v0.13.4: szambo → Prawo wodne",
