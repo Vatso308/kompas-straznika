@@ -386,7 +386,7 @@
     openSheet(`<h2 id="sheet-title" style="margin-top:0">${esc(k.tytul)}</h2>
       <div class="answer"><ul class="points">${k.punkty.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>
       ${(k.sytuacje || []).map(s => `<div class="answer sit"><h3>${esc(s.s)}</h3>
-        <p class="small"><b>Kto odpowiada:</b> ${esc(s.k)}</p><p class="small"><b>Z czego:</b> ${esc(s.p)}</p>
+        <p class="small"><b>${esc((k.etykiety || [])[0] || 'Kto odpowiada')}:</b> ${esc(s.k)}</p><p class="small"><b>${esc((k.etykiety || [])[1] || 'Z czego')}:</b> ${esc(s.p)}</p>
         ${s.w && s.w.length ? `<div class="chips">${s.w.map(id => DB.wpisy.find(w => w.id === id)).filter(Boolean).map(w => `<button class="chip" data-open="${esc(w.id)}">${esc(w.tytul)}</button>`).join('')}</div>` : ''}</div>`).join('')}
       ${k.uwaga ? `<div class="note"><b>Uwaga:</b> ${esc(k.uwaga)}</div>` : ''}
       ${checksHtml(k)}

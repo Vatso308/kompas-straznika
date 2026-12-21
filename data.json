@@ -1,6 +1,6 @@
 {
- "wersja": "0.14.7",
- "dataBazy": "2026-12-18",
+ "wersja": "0.14.8",
+ "dataBazy": "2026-12-21",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
   "kw": {
@@ -9444,7 +9444,6 @@
     "unieruchomienie pojazdu",
     "odholowanie",
     "holowanie",
-    "laweta",
     "usunięcie pojazdu",
     "dyspozycja usunięcia",
     "wrak",
@@ -9462,7 +9461,8 @@
     "Dyspozycja usunięcia: pisemna; wydana ustnie (także przez radio lub telefon) wymaga niezwłocznego potwierdzenia na piśmie. Po usunięciu podmiot, który wydał dyspozycję, niezwłocznie powiadamia m.in. komendanta Policji, wskazując miejsce umieszczenia pojazdu (rozp. MSWiA z 2011 r.).",
     "Pojazd bez tablic rejestracyjnych lub taki, którego stan wskazuje, że nie jest używany – osobna podstawa: art. 50a PoRD; usuwa go straż gminna lub Policja (rozp. MSWiA, t.j. Dz.U. 2022 poz. 1959).",
     "Blokada i odholowanie to nie kara. Wykroczenie (np. B-35, B-36, koperta) rozlicza się osobno: mandat, pouczenie albo wniosek o ukaranie.",
-    "Przepisy PoRD o blokadzie i usuwaniu dotyczą dróg publicznych oraz stref zamieszkania i stref ruchu; na zwykłym terenie prywatnym ich nie stosuje się."
+    "Przepisy PoRD o blokadzie i usuwaniu dotyczą dróg publicznych oraz stref zamieszkania i stref ruchu; na zwykłym terenie prywatnym ich nie stosuje się.",
+    "Procedura jednostki przy wezwaniu lawety (żółty kwit, ZK, notatka) – karta „Laweta – ściąga postępowania”."
    ],
    "sytuacje": [
     {
@@ -9658,9 +9658,84 @@
     "usg23",
     "usg"
    ]
+  },
+  {
+   "id": "laweta",
+   "sekcja": "nowy",
+   "tytul": "Laweta – ściąga postępowania (odholowanie pojazdu)",
+   "potoczne": [
+    "laweta",
+    "lawety",
+    "wezwanie lawety",
+    "laweciarz",
+    "odholowanie",
+    "holowanie",
+    "żółty kwit",
+    "zawiadomienie do wydanej dyspozycji",
+    "dyspozycja usunięcia",
+    "numer dyspozycji",
+    "ZK",
+    "wezwanie dla kierującego",
+    "notatka z odholowania"
+   ],
+   "etykiety": [
+    "Dokument",
+    "Co robimy"
+   ],
+   "punkty": [
+    "Start: wezwanie lawety + nadanie numeru dyspozycji usunięcia pojazdu. Numer nadaje Centrum Kierowania zaraz po otrzymaniu informacji o wykroczeniu i przyczynach odholowania.",
+    "Druk dyspozycji usunięcia pojazdu – 3 egzemplarze, samokopiujący.",
+    "Dokumentacja zdjęciowa: oznakowanie, postój pojazdu, uszkodzenia pojazdu.",
+    "Po przyjeździe lawety: dajemy laweciarzowi do podpisu dyspozycję usunięcia pojazdu.",
+    "Na koniec: zgłaszamy zakończenie do Centrum Kierowania i sporządzamy notatkę urzędową z odholowania pojazdu.",
+    "Kiedy w ogóle wolno odholować – karta „Blokada kół i odholowanie (art. 130a PoRD)”."
+   ],
+   "sytuacje": [
+    {
+     "s": "Laweta przyjeżdża – JEST kierujący",
+     "k": "Żółty kwit (zawiadomienie do wydanej dyspozycji) – tylko przy braku gotówki lub odmowie zapłaty",
+     "p": "Kierujący rozlicza się z laweciarzem. W przypadku braku gotówki lub odmowy uiszczenia opłaty wystawiamy żółty kwit.",
+     "w": []
+    },
+    {
+     "s": "Laweta przyjeżdża – NIE MA kierującego",
+     "k": "Brak dodatkowych dokumentów",
+     "p": "Pojazd odjeżdża, nie wystawiamy dodatkowych dokumentów.",
+     "w": []
+    },
+    {
+     "s": "Laweta przyjeżdża – BRAK TECHNICZNYCH MOŻLIWOŚCI odholowania",
+     "k": "ZK (wezwanie dla kierującego pojazdem w związku z popełnionym wykroczeniem)",
+     "p": "Wystawiamy ZK. Zależnie od sytuacji dopuszczalne jest założenie blokady (gdy pojazd nie stwarza zagrożenia i nie utrudnia ruchu – np. koperta dla osoby niepełnosprawnej).",
+     "w": [
+      "koperta"
+     ]
+    },
+    {
+     "s": "Laweta NIE przyjeżdża – JEST kierujący",
+     "k": "Żółty kwit (zawiadomienie do wydanej dyspozycji)",
+     "p": "Wystawiamy żółty kwit. Nie pobieramy opłaty za lawetę.",
+     "w": []
+    }
+   ],
+   "uwaga": "To procedura jednostki (ściąga szkoleniowa), nie przepis prawa.",
+   "sprawdzono": [
+    "Ściąga jednostki „LAWETA” – schemat postępowania (zdjęcie od prowadzącego bazę, 21.12.2026)"
+   ],
+   "sprawdz": [],
+   "zrodla": [
+    "art130aKom",
+    "rozpUsuwanie"
+   ]
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-21",
+   "tytul": "Aplikacja v0.14.8: ściąga „Laweta”",
+   "opis": "Nowa karta w Uprawnieniach na podstawie ściągi jednostki: wezwanie lawety i numer dyspozycji z Centrum Kierowania, 4 warianty (laweta przyjeżdża/nie przyjeżdża, kierujący jest/nie ma, brak możliwości odholowania), żółty kwit, ZK, blokada, dokumentacja zdjęciowa, podpis laweciarza, notatka urzędowa.",
+   "zrodla": []
+  },
   {
    "data": "2026-12-18",
    "tytul": "Aplikacja v0.14.7: art. 65a k.w. – polecenia strażnika",
