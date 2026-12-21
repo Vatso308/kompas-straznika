@@ -1,5 +1,5 @@
 {
- "wersja": "0.14.9",
+ "wersja": "0.14.10",
  "dataBazy": "2026-12-21",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
@@ -9469,10 +9469,9 @@
    ],
    "punkty": [
     "Uprawnienie SM: usuwanie pojazdów i blokowanie kół na zasadach z Prawa o ruchu drogowym (art. 12 ust. 1 pkt 6 u.s.g.).",
-    "BLOKADA – przesłanki (art. 130a ust. 8 PoRD): pojazd pozostawiony w miejscu, gdzie jest to zabronione, ALE nieutrudniający ruchu i niezagrażający bezpieczeństwu. Pojazd unieruchamia Policja lub straż gminna (ust. 9).",
+    "BLOKADA – przesłanki (art. 130a ust. 8 PoRD): pojazd pozostawiony w miejscu, gdzie jest to zabronione, ALE nieutrudniający ruchu i niezagrażający bezpieczeństwu. Straż gminna (miejska) może go unieruchomić blokadą (ust. 9).",
     "Gdy pojazd w zakazanym miejscu UTRUDNIA ruch lub w inny sposób zagraża bezpieczeństwu – nie blokada, tylko usunięcie z drogi na koszt właściciela (ust. 1 pkt 1).",
-    "ODHOLOWANIE – strażnik wydaje dyspozycję usunięcia tylko w 3 sytuacjach (ust. 4 pkt 2): ust. 1 pkt 1 – miejsce zabronione + utrudnia ruch lub zagraża bezpieczeństwu; pkt 4 – miejsce dla osoby niepełnosprawnej bez karty parkingowej; pkt 5 – miejsce ze znakiem zapowiadającym usunięcie pojazdu na koszt właściciela.",
-    "Pozostałe przypadki z art. 130a (brak OC, przekroczona masa lub wymiary, kierujący bez uprawnień, ust. 2 i 3) – dyspozycję wydaje policjant, nie strażnik (ust. 4 pkt 1).",
+    "ODHOLOWANIE – strażnik wydaje dyspozycję usunięcia pojazdu (art. 130a ust. 4 pkt 2 PoRD) tylko gdy pojazd: (1) pozostawiono w miejscu, gdzie jest to zabronione, i utrudnia ruch lub w inny sposób zagraża bezpieczeństwu (ust. 1 pkt 1); (2) stoi bez karty parkingowej na miejscu dla osoby niepełnosprawnej (ust. 1 pkt 4); (3) stoi w miejscu, gdzie znak zapowiada usunięcie pojazdu na koszt właściciela (ust. 1 pkt 5).",
     "Dyspozycja usunięcia: pisemna; wydana ustnie (także przez radio lub telefon) wymaga niezwłocznego potwierdzenia na piśmie. Po usunięciu podmiot, który wydał dyspozycję, niezwłocznie powiadamia m.in. komendanta Policji, wskazując miejsce umieszczenia pojazdu (rozp. MSWiA z 2011 r.).",
     "Pojazd bez tablic rejestracyjnych lub taki, którego stan wskazuje, że nie jest używany – osobna podstawa: art. 50a PoRD; usuwa go straż gminna lub Policja (rozp. MSWiA, t.j. Dz.U. 2022 poz. 1959).",
     "Blokada i odholowanie to nie kara. Wykroczenie (np. B-35, B-36, koperta) rozlicza się osobno: mandat, pouczenie albo wniosek o ukaranie.",
@@ -9572,7 +9571,7 @@
    ],
    "uwaga": "Ocena „utrudnia ruch / zagraża bezpieczeństwu” należy do strażnika i decyduje, czy właściwa jest blokada (ust. 8), czy usunięcie (ust. 1 pkt 1).",
    "sprawdzono": [
-    "PoRD art. 130a ust. 1 pkt 1–7, ust. 4 pkt 1–3, ust. 8, ust. 9 (Standardy Prawa, arslege – tekst przepisu)",
+    "PoRD art. 130a ust. 1 pkt 1, 4, 5, ust. 4 pkt 2, ust. 8, ust. 9 (arslege – tekst przepisu, sprawdzone ponownie 21.12.2026)",
     "u.s.g. art. 12 ust. 1 pkt 6 (wpis „Uprawnienia strażnika”)",
     "Rozp. MSWiA z 22.06.2011 (t.j. Dz.U. 2018 poz. 2285): dyspozycja usunięcia (§ 2), powiadomienia (§ 3); brak przepisów o blokowaniu kół",
     "Rozp. MSWiA (t.j. Dz.U. 2022 poz. 1959) – usuwanie pojazdów z art. 50a: dyspozycja ustna wymaga niezwłocznego potwierdzenia na piśmie",
@@ -9745,6 +9744,12 @@
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-21",
+   "tytul": "Aplikacja v0.14.10: blokada kół – tylko uprawnienia SM",
+   "opis": "Karta „Blokada kół i odholowanie”: poprawiony punkt o odholowaniu (3 sytuacje z art. 130a ust. 1 pkt 1, 4, 5 w zw. z ust. 4 pkt 2 PoRD, rozpisane osobno); usunięte przypadki zastrzeżone dla Policji (brak OC, masa i wymiary, kierujący bez uprawnień, ust. 2 i 3).",
+   "zrodla": []
+  },
   {
    "data": "2026-12-21",
    "tytul": "Aplikacja v0.14.9: segregacja w wyszukiwarce",
