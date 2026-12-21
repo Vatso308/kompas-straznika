@@ -1,5 +1,5 @@
 {
- "wersja": "0.14.10",
+ "wersja": "0.14.11",
  "dataBazy": "2026-12-21",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
@@ -9741,9 +9741,146 @@
     "art130aKom",
     "rozpUsuwanie"
    ]
+  },
+  {
+   "id": "zlom",
+   "sekcja": "nowy",
+   "tytul": "Skup złomu / złomowisko – kontrola (ściąga)",
+   "potoczne": [
+    "skup złomu",
+    "złom",
+    "złomowisko",
+    "złomiarz",
+    "skup metali",
+    "punkt skupu",
+    "kontrola skupu",
+    "stacja demontażu",
+    "autozłom",
+    "szrot",
+    "BDO",
+    "baza danych o odpadach",
+    "sprzedaż metali na lewo",
+    "kradziony złom"
+   ],
+   "etykiety": [
+    "Podstawa",
+    "Na co zwrócić uwagę"
+   ],
+   "punkty": [
+    "Zawsze trzeba okazać upoważnienie Prezydenta (dopisek na ściądze: „z UPA” – patrz pytanie niżej).",
+    "Osobę przyjmującą złom zapytać, czy jest właścicielem.",
+    "BDO – Baza danych o odpadach."
+   ],
+   "sytuacje": [
+    {
+     "s": "Brak segregacji odpadów elektrycznych",
+     "k": "art. 95, 96 ustawy o zużytym sprzęcie elektrycznym i elektronicznym",
+     "p": "Zużyty sprzęt elektryczny zmieszany z innymi odpadami.",
+     "w": [
+      "zsee"
+     ]
+    },
+    {
+     "s": "Baterie i akumulatory",
+     "k": "art. 78 ustawy o bateriach i akumulatorach",
+     "p": "Mają być przechowywane osobno, nie dotykając gruntu.",
+     "w": [
+      "baterie"
+     ]
+    },
+    {
+     "s": "Waga bez dokumentu kontroli metrologicznej",
+     "k": "art. 26 ust. 1 pkt 2 Prawa o miarach",
+     "p": "Brak dokumentów dotyczących kontroli metrologicznej (legalizacji) przyrządu pomiarowego.",
+     "w": [
+      "miary"
+     ]
+    },
+    {
+     "s": "Lekceważenie zasad ostrożności",
+     "k": "art. 75 § 1 k.w.",
+     "p": "Np. doniczka na parapecie.",
+     "w": [
+      "kw75"
+     ]
+    },
+    {
+     "s": "Niezachowanie czystości w obrębie nieruchomości",
+     "k": "art. 117 k.w.",
+     "p": "Np. nieodśnieżony chodnik.",
+     "w": [
+      "kw117"
+     ]
+    },
+    {
+     "s": "Pojazd wycofany z eksploatacji",
+     "k": "art. 48 ustawy o recyklingu pojazdów wycofanych z eksploatacji",
+     "p": "Nieprzekazanie pojazdu wycofanego z eksploatacji do stacji demontażu.",
+     "w": [
+      "recykling"
+     ]
+    },
+    {
+     "s": "Śmieci bez umowy wywozu, sprzedaż metali „na lewo”",
+     "k": "art. 177, 188 ustawy o odpadach",
+     "p": "Postępowanie z odpadami wbrew ustawie.",
+     "w": [
+      "odpady-inne"
+     ]
+    },
+    {
+     "s": "Palenie śmieci",
+     "k": "art. 191 ustawy o odpadach",
+     "p": "Termiczne przekształcanie odpadów poza instalacją.",
+     "w": [
+      "odpady191"
+     ]
+    },
+    {
+     "s": "Ścieki do wód",
+     "k": "art. 478 pkt 5 Prawa wodnego",
+     "p": "Wprowadzanie ścieków do wód powierzchniowych lub morskich.",
+     "w": [
+      "wodne-5"
+     ]
+    },
+    {
+     "s": "Regulamin czystości gminy",
+     "k": "art. 10 ust. 2a u.c.p.g.",
+     "p": "Mycie samochodów na posesji, nieuprzątnięcie nieczystości po psie, przepełnione pojemniki na śmieci.",
+     "w": [
+      "wr-mycie-auta",
+      "wr-psie-kupy",
+      "wr-pojemniki"
+     ]
+    }
+   ],
+   "uwaga": "Ściąga szkoleniowa jednostki – lista przepisów do sprawdzenia przy kontroli skupu złomu. Kwoty i uprawnienia SM w podlinkowanych wpisach.",
+   "sprawdzono": [
+    "Ściąga jednostki „SKUP ZŁOMU” (zdjęcie od prowadzącego bazę, 21.12.2026)",
+    "Każdy podlinkowany wpis sprawdzony wcześniej z ustawą i rozp. MSWiA § 2 (SM: tak)"
+   ],
+   "sprawdz": [
+    "Sprawdź i powiedz mi: na ściądze jest ręczny dopisek „zawsze trzeba okazać upoważnienie Prezydenta z UPA” – nie umiem odczytać skrótu „UPA” (może inny skrót). Co tam jest napisane i czy chodzi o upoważnienie Prezydenta Wrocławia do kontroli?"
+   ],
+   "zrodla": [
+    "odpady2026",
+    "zsee",
+    "baterie",
+    "miary",
+    "recykling",
+    "kw",
+    "ucpg"
+   ]
   }
  ],
  "zmiany": [
+  {
+   "data": "2026-12-21",
+   "tytul": "Aplikacja v0.14.11: ściąga „Skup złomu”",
+   "opis": "Nowa karta w Uprawnieniach na podstawie ściągi jednostki: przepisy do sprawdzenia przy kontroli skupu złomu / złomowiska (ZSEE, baterie, prawo o miarach, art. 75 i 117 k.w., recykling pojazdów, ustawa o odpadach, Prawo wodne, regulamin czystości) z przyciskami do wpisów.",
+   "zrodla": []
+  },
   {
    "data": "2026-12-21",
    "tytul": "Aplikacja v0.14.10: blokada kół – tylko uprawnienia SM",
