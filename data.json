@@ -1,6 +1,6 @@
 {
- "wersja": "0.14.11",
- "dataBazy": "2026-12-21",
+ "wersja": "0.14.12",
+ "dataBazy": "2026-12-29",
  "zasada": "Kolejność źródeł kwot i kwalifikacji: 1) mandatownik jednostki (IX 2022), 2) ustawy i rozporządzenia (Dz.U., ISAP/ELI), 3) inne materiały (np. karta jednostki, podręczniki). Wyjątek: sprostowania potwierdzone przez prowadzącego bazę – wtedy obowiązuje jego wersja. Gdy taryfikator i mandatownik nie podają stawki (poza wykroczeniami drogowymi), mandat wynosi 20–500 zł. Gdy mandatownik różni się od ustawy, aplikacja pokazuje kwotę z mandatownika i opisuje różnicę w uwadze. Czego nie dało się potwierdzić, oznaczono „Sprawdź i powiedz mi”.",
  "zrodla": {
   "kw": {
@@ -338,6 +338,18 @@
   "usg23": {
    "nazwa": "Ustawa o strażach gminnych – art. 23 (arslege)",
    "url": "https://arslege.pl/ochrona-prawna-straznika/k471/a40751/"
+  },
+  "ucpg6": {
+   "nazwa": "u.c.p.g. – art. 6 (LexLege, t.j. Dz.U. 2025 poz. 733, stan 27.06.2026)",
+   "url": "https://lexlege.pl/ustawa-o-utrzymaniu-czystosci-i-porzadku-w-gminach/art-6/"
+  },
+  "ucpg10": {
+   "nazwa": "u.c.p.g. – art. 10 (ArsLege, t.j. Dz.U. 2025 poz. 733)",
+   "url": "https://arslege.pl/ustawa-o-utrzymaniu-czystosci-i-porzadku-w-gminach/k475/s4927/"
+  },
+  "miUmowaUstna": {
+   "nazwa": "Odpowiedź MI na interpelację nr 797 (X kadencja) – umowa na odbiór nieczystości ciekłych, dowody opłat",
+   "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTD2TK5Q/i00797-o1.pdf"
   }
  },
  "wpisy": [
@@ -5585,6 +5597,66 @@
    "par": "ust. 2"
   },
   {
+   "id": "ucpg-szambo-umowa",
+   "kat": "szczegolne",
+   "tytul": "Brak umowy i dowodów opłat za wywóz szamba (art. 6 u.c.p.g.)",
+   "potoczne": [
+    "art 6 ucpg",
+    "umowa na szambo",
+    "umowa na wywóz szamba",
+    "brak umowy na szambo",
+    "nie ma umowy na szambo",
+    "wywóz szamba",
+    "opróżnianie szamba",
+    "faktury za szambo",
+    "rachunki za szambo",
+    "paragony za szambo",
+    "dowody opłat",
+    "nieczystości ciekłe umowa",
+    "kontrola szamba",
+    "kontrola umów",
+    "beczkowóz"
+   ],
+   "podstawa": "art. 10 ust. 2 u.c.p.g. w zw. z art. 5 ust. 1 pkt 3b i art. 6 ust. 1",
+   "opis": "Właściciel nieruchomości, który pozbywa się nieczystości ciekłych (szambo, osadnik przydomowej oczyszczalni), musi to udokumentować umową z gminną jednostką lub firmą z zezwoleniem – przez okazanie umowy i dowodów uiszczania opłat za te usługi (art. 6 ust. 1).",
+   "warunki": [
+    "Sankcja: art. 10 ust. 2 – kto nie wykonuje obowiązków z art. 5 ust. 1 lub 1a, podlega karze grzywny.",
+    "Umowa może być też ustna – wtedy jej istnienie potwierdzają dowody opłat (np. faktury, paragony) (odpowiedź MI na interpelację nr 797).",
+    "Rada gminy może uchwałą określić inne sposoby udokumentowania obowiązku (art. 6 ust. 1a).",
+    "Utrudnianie lub udaremnianie kontroli z art. 6 ust. 5a to osobne wykroczenie (art. 10 ust. 2d) – poza katalogiem mandatowym SM.",
+    "Szambo wylewane lub przeciekające do rowu, rzeki, ziemi – nie tutaj, tylko art. 478 pkt 5 Prawa wodnego."
+   ],
+   "sm": {
+    "moze": "tak",
+    "podstawa": "Rozp. MSWiA (t.j. Dz.U. 2026 poz. 167) § 2 ust. 1 pkt 5 (u.c.p.g. art. 10 ust. 1–2c)"
+   },
+   "kwota": {
+    "typ": "widelki",
+    "min": 20,
+    "max": 500,
+    "uwaga": "Zasada prowadzącego bazę: gdy taryfikator i mandatownik nie podają stawki, mandat 20–500 zł (grzywna od 20 zł – art. 24 § 1 k.w.; limit mandatu 500 zł – art. 96 § 1 k.p.w.)."
+   },
+   "ustawaInaczej": null,
+   "sprawdzono": [
+    "u.c.p.g. art. 6 ust. 1 i 1a (LexLege, stan 27.06.2026; Standardy Prawa)",
+    "u.c.p.g. art. 10 ust. 2 i ust. 2d (ArsLege)",
+    "Odpowiedź MI na interpelację nr 797 – umowa ustna potwierdzana dowodami opłat",
+    "Rozp. MSWiA § 2 ust. 1 pkt 5 – u.c.p.g. art. 10 ust. 1–2c"
+   ],
+   "sprawdz": [
+    "Sprawdź i powiedz mi: wcześniej ustaliłeś, że szambo kwalifikujemy z Prawa wodnego, nie z art. 10 u.c.p.g. Zostawiłem to dla wylewania i przecieków. Czy sam BRAK UMOWY / dowodów opłat kwalifikujecie z art. 10 ust. 2 u.c.p.g. (tak wynika z ustawy), czy inaczej?"
+   ],
+   "zrodla": [
+    "ucpg6",
+    "ucpg10",
+    "miUmowaUstna",
+    "rozpSM",
+    "kpw"
+   ],
+   "grupa": "g-ucpg10",
+   "par": "ust. 2"
+  },
+  {
    "id": "ucpg-regulamin",
    "kat": "szczegolne",
    "tytul": "Naruszenie regulaminu utrzymania czystości i porządku",
@@ -6528,7 +6600,8 @@
    "grupa": "g-pw478",
    "par": "pkt 5",
    "warunki": [
-    "Szambo wylewane lub przeciekające do rowu, rzeki albo do ziemi – kwalifikacja z art. 478 pkt 5 Prawa wodnego (sprostowanie prowadzącego bazę, 18.12.2026)."
+    "Szambo wylewane lub przeciekające do rowu, rzeki albo do ziemi – kwalifikacja z art. 478 pkt 5 Prawa wodnego (sprostowanie prowadzącego bazę, 18.12.2026).",
+    "Brak umowy lub dowodów opłat za wywóz szamba – osobny wpis: art. 10 ust. 2 w zw. z art. 6 ust. 1 u.c.p.g."
    ]
   },
   {
@@ -9876,6 +9949,14 @@
  ],
  "zmiany": [
   {
+   "data": "2026-12-29",
+   "tytul": "Aplikacja v0.14.12: art. 6 u.c.p.g. – umowa na wywóz szamba",
+   "opis": "Nowy wpis: brak umowy i dowodów opłat za wywóz nieczystości ciekłych (art. 10 ust. 2 w zw. z art. 5 ust. 1 pkt 3b i art. 6 ust. 1 u.c.p.g.), w grupie art. 10 u.c.p.g.",
+   "zrodla": [
+    "ucpg6"
+   ]
+  },
+  {
    "data": "2026-12-21",
    "tytul": "Aplikacja v0.14.11: ściąga „Skup złomu”",
    "opis": "Nowa karta w Uprawnieniach na podstawie ściągi jednostki: przepisy do sprawdzenia przy kontroli skupu złomu / złomowiska (ZSEE, baterie, prawo o miarach, art. 75 i 117 k.w., recykling pojazdów, ustawa o odpadach, Prawo wodne, regulamin czystości) z przyciskami do wpisów.",
@@ -10287,6 +10368,10 @@
     ],
     [
      "ucpg-pojemniki",
+     "ust. 2"
+    ],
+    [
+     "ucpg-szambo-umowa",
      "ust. 2"
     ],
     [
