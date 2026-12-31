@@ -181,6 +181,10 @@
   let lastQuery = '';
 
   const views = {
+    quiz() {
+      view.innerHTML = '<iframe class="quizframe" id="quizframe" src="quiz.html" title="Quiz strażnika – pytania i tryb szkoleniowy"></iframe>';
+      fitQuiz();
+    },
     szukaj() {
       view.innerHTML = `
         <div class="search"><input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search"
@@ -400,6 +404,16 @@
     const t = e.target.closest('[data-kafel]'); if (t) return showKafel(t.dataset.kafel);
     const k = e.target.closest('[data-kat]'); if (k) { store.set('kat', k.dataset.kat); views.mandaty(); }
   });
+
+  /* ramka quizu wypełnia ekran między nagłówkiem a dolnym paskiem */
+  function fitQuiz() {
+    const f = $('#quizframe'); if (!f) return;
+    const top = Math.round(document.querySelector('header.top').getBoundingClientRect().bottom),
+      bottom = Math.round(document.querySelector('.tabs').getBoundingClientRect().height);
+    f.style.top = top + 'px';
+    f.style.height = Math.max(200, innerHeight - top - bottom) + 'px';
+  }
+  addEventListener('resize', fitQuiz);
 
   /* ---------- routing ---------- */
   const TAB_OF = { znaki: 'wiecej', miejscowe: 'wiecej', zmiany: 'wiecej', zrodla: 'wiecej', pytania: 'wiecej' };
