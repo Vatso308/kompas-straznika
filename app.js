@@ -538,7 +538,21 @@
     route();
     $('#start-ok').onclick = () => { $('#start').hidden = true; store.set('start', true); $('#q')?.focus?.(); };
     if (!store.get('start', false)) $('#start').hidden = false;
-    try { if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {}); } catch { /* sandbox */ }
+    try {
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+        // nowa wersja: zaraz po uruchomieniu przeładuj sam; w trakcie pracy pokaż pasek do odświeżenia
+        const had = !!navigator.serviceWorker.controller, t0 = Date.now(); let done = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (!had || done) return; done = true;
+          if (Date.now() - t0 < 15000) return location.reload();
+          const b = document.createElement('button'); b.className = 'upd'; b.textContent = 'Jest nowa wersja aplikacji – dotknij, aby odświeżyć';
+          b.onclick = () => location.reload(); document.body.appendChild(b);
+        });
+        navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+          document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+        }).catch(() => {});
+      }
+    } catch { /* sandbox */ }
   }
   init();
 })();
