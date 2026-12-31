@@ -181,10 +181,7 @@
   let lastQuery = '';
 
   const views = {
-    quiz() {
-      view.innerHTML = '<iframe class="quizframe" id="quizframe" src="quiz.html" title="Quiz strażnika – pytania i tryb szkoleniowy"></iframe>';
-      fitQuiz();
-    },
+    quiz() { quizView(); },
     szukaj() {
       view.innerHTML = `
         <div class="search"><input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search"
@@ -405,15 +402,112 @@
     const k = e.target.closest('[data-kat]'); if (k) { store.set('kat', k.dataset.kat); views.mandaty(); }
   });
 
-  /* ramka quizu wypełnia ekran między nagłówkiem a dolnym paskiem */
-  function fitQuiz() {
-    const f = $('#quizframe'); if (!f) return;
-    const top = Math.round(document.querySelector('header.top').getBoundingClientRect().bottom),
-      bottom = Math.round(document.querySelector('.tabs').getBoundingClientRect().height);
-    f.style.top = top + 'px';
-    f.style.height = Math.max(200, innerHeight - top - bottom) + 'px';
+  /* ---------- quiz szkoleniowy ---------- */
+  // dane: quiz.json {c:[{q,a[3],k,alt?,w?}], o:[{q,s,p[],w?}]}; postęp: 0 = do poprawy, 1 = raz dobrze, 2 = umiem
+  let QD = null, QS = { v: 'home' }, QP = { c: {}, o: {} };
+  const QK = 'quiz-straznika-1';
+  try { const x = JSON.parse(localStorage.getItem(QK)); if (x && x.c && x.o) QP = x; } catch {}
+  const qSave = () => { try { localStorage.setItem(QK, JSON.stringify(QP)); } catch {} };
+  const qMark = (t, i, ok) => { QP[t][i] = ok ? Math.min(2, (QP[t][i] || 0) + 1) : 0; qSave(); };
+  const qMix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const qIds = t => QD[t].map((_, i) => i), qRank = v => v === 0 ? 0 : v === undefined ? 1 : v === 1 ? 2 : 3;
+  const qPick = (t, n) => qMix(qIds(t)).sort((x, y) => qRank(QP[t][x]) - qRank(QP[t][y])).slice(0, n);
+  const qBad = t => qIds(t).filter(i => QP[t][i] === 0);
+  const qGood = (q, x) => x === q.k || (q.alt !== undefined && x === q.alt);
+  const qCls = v => v === 0 ? 'x' : v === 1 ? 's1' : v === 2 ? 's2' : '';
+  const qNm = v => v === 0 ? 'do poprawy' : v === 1 ? 'raz dobrze' : v === 2 ? 'umiem' : 'nowe';
+  const qStart = (v, q) => { QS = { v, q, k: 0, ord: q.map(() => qMix([0, 1, 2])), a: [], hit: 0, n: q.length, t: [], sh: 0 }; qDraw(); scrollTo(0, 0); };
+  const qWarn = q => q.w ? `<div class="note"><b>Uwaga.</b> ${esc(q.w)}</div>` : '';
+  const qTop = (a, b) => `<div class="qz-top"><span class="muted small">${a} z ${b}</span><button class="qz-link" data-qgo="home">Zakończ</button></div>
+    <div class="qz-bar"><i style="width:${a / b * 100}%"></i></div>`;
+  const qMap = t => `<div class="qz-map">${qIds(t).map(i => `<button data-qone="${t}" data-qi="${i}" class="${qCls(QP[t][i])}" aria-label="Pytanie ${i + 1}, ${qNm(QP[t][i])}">${i + 1}</button>`).join('')}</div>`;
+  const qAns = (q, o, f) => `<div class="qz-ans">${o.map((x, j) => `<button data-qx="${x}" ${f(x)}><b>${'abc'[j]}</b><span>${esc(q.a[x])}</span></button>`).join('')}</div>`;
+
+  async function quizView() {
+    if (!QD) {
+      view.innerHTML = '<div class="empty">Wczytuję pytania…</div>';
+      try { QD = await (await fetch('quiz.json', { cache: 'no-cache' })).json(); }
+      catch { view.innerHTML = '<div class="empty">Nie udało się wczytać pytań. Otwórz aplikację raz z dostępem do sieci.</div>'; return; }
+      if ((location.hash || '').slice(1) !== 'quiz') return;
+    }
+    qDraw();
   }
-  addEventListener('resize', fitQuiz);
+  function qDraw() {
+    const V = { home: qHome, learn: qLearn, exam: qExam, res: qRes, open: qOpen, end: qEnd };
+    (V[QS.v] || qHome)();
+  }
+  function qHome() {
+    const kn = t => qIds(t).filter(i => QP[t][i] === 2).length, bc = qBad('c'), bo = qBad('o');
+    view.innerHTML = `<h1>Quiz strażnika</h1>
+      <p class="muted small" style="margin-top:-6px">Pytania z materiałów szkoleniowych: ${QD.c.length} testowych (a/b/c) i ${QD.o.length} otwartych.</p>
+      <div class="list">
+        <button class="card qz-go primary" data-qgo="learn"><h3>Ucz się: 10 pytań</h3><span>Od razu widzisz odpowiedź, błędy wracają w rundzie</span></button>
+        <button class="card qz-go" data-qgo="open"><h3>Pytania otwarte: 5 kart</h3><span class="law">Odpowiadasz z pamięci i odhaczasz punkty</span></button>
+        <button class="card qz-go" data-qgo="e60"><h3>Próbny egzamin: ${QD.c.length} pytań</h3><span class="law">Wynik i omówienie na końcu</span></button>
+        ${bc.length ? `<button class="card qz-go" data-qgo="bc"><div class="row" style="margin:0"><h3 style="margin:0">Popraw błędy: test</h3><span class="verdict nie">${bc.length}</span></div></button>` : ''}
+        ${bo.length ? `<button class="card qz-go" data-qgo="bo"><div class="row" style="margin:0"><h3 style="margin:0">Popraw błędy: otwarte</h3><span class="verdict nie">${bo.length}</span></div></button>` : ''}
+      </div>
+      <h2>Test: umiesz ${kn('c')} z ${QD.c.length}</h2>
+      <div class="qz-leg"><span><i></i>nowe</span><span><i class="x"></i>do poprawy</span><span><i class="s1"></i>raz dobrze</span><span><i class="s2"></i>umiem (2× z rzędu)</span></div>
+      ${qMap('c')}
+      <h2>Otwarte: umiesz ${kn('o')} z ${QD.o.length}</h2>${qMap('o')}
+      <p class="disclaimer">Dotknij numeru, żeby otworzyć pytanie. Klucz pochodzi z materiałów szkoleniowych; pytania, w których rozmija się z przepisami albo jest niejasny, mają żółtą uwagę. Postęp zapisuje się tylko na tym urządzeniu.</p>
+      <div class="qz-act">${QS.rst ? '<button class="btn qz-sec" data-qgo="wipe">Tak, usuń postęp</button><button class="btn qz-sec" data-qgo="keep">Anuluj</button>' : '<button class="btn qz-sec" data-qgo="rst">Wyczyść postęp</button>'}</div>`;
+  }
+  function qLearn() {
+    const q = QD.c[QS.q[QS.k]], x = QS.a[QS.k], dn = x !== undefined;
+    view.innerHTML = qTop(QS.k + 1, QS.q.length) + `<p class="qz-q">${esc(q.q)}</p>` +
+      qAns(q, QS.ord[QS.k], y => dn ? `disabled class="${qGood(q, y) ? 'ok' : y === x ? 'no' : ''}"` : '') +
+      (dn ? `<p class="qz-fb ${qGood(q, x) ? 'g">Dobrze.' : `r">Źle. Poprawna: ${esc(q.a[q.k])}.`}</p>${qWarn(q)}
+        <div class="qz-act"><button class="btn primary" data-qgo="next">${QS.k + 1 < QS.q.length ? 'Dalej' : 'Zakończ rundę'}</button></div>` : '');
+  }
+  function qExam() {
+    const q = QD.c[QS.q[QS.k]], x = QS.a[QS.k];
+    view.innerHTML = qTop(QS.k + 1, QS.n) + `<p class="qz-q">${esc(q.q)}</p>` +
+      qAns(q, QS.ord[QS.k], y => y === x ? 'class="sel" aria-pressed="true"' : '') +
+      `<div class="qz-act">${QS.k ? '<button class="btn qz-sec" data-qgo="back">Wstecz</button>' : ''}<button class="btn primary" data-qgo="enext">${QS.k + 1 < QS.n ? (x === undefined ? 'Pomiń' : 'Dalej') : 'Zakończ i sprawdź'}</button></div>`;
+  }
+  function qRes() {
+    const r = QS.q.map((i, k) => ({ q: QD.c[i], i, x: QS.a[k] })), h = r.filter(z => qGood(z.q, z.x)).length, b = r.filter(z => !qGood(z.q, z.x) || z.q.w);
+    view.innerHTML = `<div class="answer qz-score"><div class="big">${h}/${QS.n}</div><p class="muted">${Math.round(h / QS.n * 100)}% poprawnych odpowiedzi</p>
+      <button class="btn primary" data-qgo="home">Wróć do startu quizu</button></div>` +
+      (b.length ? '<h2>Omówienie</h2>' : '') + b.map(z => { const g = qGood(z.q, z.x); return `<div class="answer"><h3 style="margin:0 0 6px;font-size:15px">${z.i + 1}. ${esc(z.q.q)}</h3>
+        <p class="small ${g ? 'qz-g' : 'qz-r'}" style="margin:3px 0">Twoja odpowiedź: ${z.x == null ? 'brak' : esc(z.q.a[z.x])}</p>${g ? '' : `<p class="small qz-g" style="margin:3px 0">Poprawna: ${esc(z.q.a[z.q.k])}</p>`}${qWarn(z.q)}</div>`; }).join('');
+  }
+  function qOpen() {
+    const q = QD.o[QS.q[QS.k]], t = QS.t || [];
+    view.innerHTML = qTop(QS.k + 1, QS.q.length) + `<p class="qz-q">${esc(q.q)}</p>` + (QS.sh ?
+      `<p class="muted small">${q.s ? esc(q.s) + ' · ' : ''}Zaznacz punkty, które udało Ci się podać: ${t.length} z ${q.p.length}</p>
+       <div class="qz-ans">${q.p.map((p, j) => `<button data-qt="${j}" aria-pressed="${t.includes(j)}" class="${t.includes(j) ? 'ok' : ''}"><b>${t.includes(j) ? '✓' : '○'}</b><span>${esc(p)}</span></button>`).join('')}</div>${qWarn(q)}
+       <div class="qz-act"><button class="btn qz-sec" data-qgo="o0">Do powtórki</button><button class="btn primary" data-qgo="o1">Umiem</button></div>` :
+      `<p class="muted small">Odpowiedz na głos lub w myślach. Punktów w odpowiedzi: ${q.p.length}</p>
+       <div class="qz-act"><button class="btn primary" data-qgo="show">Pokaż odpowiedź</button></div>`);
+  }
+  function qEnd() {
+    view.innerHTML = `<div class="answer qz-score"><div class="big">${QS.hit}/${QS.n}</div><p class="muted">${QS.t0 === 'o' ? 'Tyle kart umiesz.' : 'Tyle dobrych odpowiedzi za pierwszym razem.'}</p>
+      <div class="qz-act"><button class="btn qz-sec" data-qgo="home">Start quizu</button><button class="btn primary" data-qgo="${QS.t0 === 'o' ? 'open' : 'learn'}">Następna runda</button></div></div>`;
+  }
+  function qOd(ok) { qMark('o', QS.q[QS.k], ok); QS.hit += ok; QS.k++; QS.sh = 0; QS.t = []; if (QS.k >= QS.q.length) QS = { v: 'end', hit: QS.hit, n: QS.n, t0: 'o' }; }
+  const QG = {
+    home: () => { QS = { v: 'home' }; }, learn: () => qStart('learn', qPick('c', 10)), open: () => qStart('open', qPick('o', 5)),
+    e60: () => qStart('exam', qMix(qIds('c'))), bc: () => qStart('learn', qMix(qBad('c'))), bo: () => qStart('open', qMix(qBad('o'))),
+    rst: () => { QS.rst = 1; }, keep: () => { QS.rst = 0; }, wipe: () => { QP = { c: {}, o: {} }; qSave(); QS = { v: 'home' }; },
+    next: () => { QS.k++; if (QS.k >= QS.q.length) QS = { v: 'end', hit: QS.hit, n: QS.n, t0: 'c' }; }, back: () => { QS.k--; },
+    enext: () => { if (QS.k + 1 < QS.n) QS.k++; else { QS.q.forEach((i, k) => qMark('c', i, qGood(QD.c[i], QS.a[k]))); QS.v = 'res'; } },
+    show: () => { QS.sh = 1; QS.t = []; }, o1: () => qOd(1), o0: () => qOd(0)
+  };
+  view.addEventListener('click', e => {
+    if (!QD || (location.hash || '').slice(1) !== 'quiz') return;
+    const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+    if (d.qgo) { QG[d.qgo](); qDraw(); if (!['rst', 'keep'].includes(d.qgo)) scrollTo(0, 0); return; }
+    if (d.qone) return qStart(d.qone === 'c' ? 'learn' : 'open', [+d.qi]);
+    if (d.qt) { const j = +d.qt; QS.t = QS.t.includes(j) ? QS.t.filter(z => z !== j) : [...QS.t, j]; qDraw(); return; }
+    if (d.qx !== undefined && !b.disabled) {
+      const x = +d.qx; QS.a[QS.k] = x;
+      if (QS.v === 'learn') { const i = QS.q[QS.k], ok = qGood(QD.c[i], x); qMark('c', i, ok); if (ok) { if (QS.k < QS.n) QS.hit++; } else { QS.q.push(i); QS.ord.push(qMix([0, 1, 2])); } }
+      qDraw(); if (QS.v === 'learn') $('[data-qgo=next]')?.scrollIntoView({ block: 'nearest' });
+    }
+  });
 
   /* ---------- routing ---------- */
   const TAB_OF = { znaki: 'wiecej', miejscowe: 'wiecej', zmiany: 'wiecej', zrodla: 'wiecej', pytania: 'wiecej' };

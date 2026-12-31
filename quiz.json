@@ -1,0 +1,1112 @@
+{
+ "c": [
+  {
+   "q": "Przystępując do legitymowania strażnik podaje",
+   "a": [
+    "swoje nazwisko, nr służbowy",
+    "swoje nazwisko, numer służbowy",
+    "stopień, imię i nazwisko w sposób umożliwiający ich odnotowanie, a także przyczynę podjęcia czynności (podstawa faktyczna, prawna)"
+   ],
+   "k": 2
+  },
+  {
+   "q": "W myśl art. 28 KW środkami karnymi są",
+   "a": [
+    "zakaz prowadzenia pojazdu poza strefą zamieszkania",
+    "grzywna",
+    "obowiązek naprawienia szkody, nawiązka"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Zgodnie z ustawą o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi, sprzedaży alkoholu zabrania się",
+   "a": [
+    "na lotniskach i w samolotach",
+    "osobom do lat 18",
+    "młodzieży szkolnej"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Orzekanie w sprawach o wykroczenia następuje w trybie",
+   "a": [
+    "zwyczajnym, nadzwyczajnym, nakazowym",
+    "prostym, zwyczajnym, nakazowym",
+    "zwyczajnym, przyspieszonym, nakazowym"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Strażnik miejski uprawniony jest do występowania przed sądem w sprawach o",
+   "a": [
+    "przestępstwa i wykroczenia",
+    "we wszystkich sprawach o wykroczenia",
+    "w sprawach o wykroczenia"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Przez użycie środka przymusu bezpośredniego należy rozumieć zastosowanie tego środka wobec",
+   "a": [
+    "wobec zwierzęcia",
+    "wobec osoby",
+    "w każdej sytuacji"
+   ],
+   "k": 1
+  },
+  {
+   "q": "W ciągu ilu dni można zażądać uzupełnienia decyzji administracyjnej",
+   "a": [
+    "7 dni licząc od dnia doręczenia lub ogłoszenia",
+    "30 dni od dnia wydania decyzji",
+    "14 dni od dnia doręczenia lub ogłoszenia"
+   ],
+   "k": 2,
+   "w": "W dokumencie zaznaczono 7 dni. Poprawnie jest 14 dni od doręczenia lub ogłoszenia decyzji (art. 111 § 1 KPA)."
+  },
+  {
+   "q": "Dokończ zdanie. W związku z wykonywaniem czynności służbowych strażnik korzysta z ochrony prawnej przydzielonej dla",
+   "a": [
+    "funkcjonariuszy państwowych",
+    "funkcjonariuszy publicznych",
+    "osób pełniących funkcje publiczne"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Zgodnie z art. 5 ustawy o utrzymaniu czystości i porządku w gminie właściciel nieruchomości zapewnia utrzymanie porządku przez",
+   "a": [
+    "zbieranie pozostawionych na terenie nieruchomości odpadów komunalnych zgodnie z wymogami określonymi w regulaminie",
+    "uporządkowanie błota i śniegu z chodnika przy posesji mimo dopuszczenia na nim płatnego postoju",
+    "uporządkowanie błota i śniegu z drogi publicznej"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Przedmiotu przeznaczonego do obezwładniania osób za pomocą energii elektrycznej można użyć do",
+   "a": [
+    "wyegzekwowania wymaganego prawem zachowania",
+    "przeciwdziałania naruszeniu porządku lub bezpieczeństwa publicznego",
+    "pokonania czynnego oporu"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Straż gminną/miejską tworzy",
+   "a": [
+    "Wójt, Burmistrz, Prezydent Miasta",
+    "Rada Gminy (Miasta) po zasięgnięciu opinii właściwego terytorialnie Komendanta Wojewódzkiego Policji",
+    "Wojewoda na wniosek przewodniczącego rady gminy"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Stan po spożyciu alkoholu",
+   "a": [
+    "stężenie alkoholu 0,2 do 0,5 promila lub 0,1 do 0,25 mg/dm3 w wydychanym powietrzu",
+    "stężenia alkoholu powyżej 0,5 i powyżej 0,25 mg/dm3",
+    "stężenie we krwi powyżej 0,5 promila"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Strażnik w czasie czynności służbowych zobowiązany jest do noszenia",
+   "a": [
+    "umundurowanie, legitymację służbową, znak identyfikacyjny",
+    "umundurowanie, emblemat gminy, znak identyfikacyjny",
+    "umundurowanie, legitymacja, znak identyfikacyjny i emblemat gminy"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Upoważnienie do nakładania grzywien w drodze mandatów karnych wydaje",
+   "a": [
+    "komendant straży miejskiej",
+    "komendant wojewódzki policji",
+    "właściwy wójt burmistrz"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Osoba która została doprowadzona przez funkcjonariuszy do izby w okolicznościach zagrażających jej życiu i zdrowiu może",
+   "a": [
+    "złożyć do sądu rejonowego zażalenie na doprowadzenie do 3 dni",
+    "złożyć do właściwego terytorialnie sądu rejonowego zażalenie na doprowadzenie w terminie do 7 dni",
+    "złożyć zażalenie do 1 miesiąca"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Podstawą formalną rozstrzygnięć administracyjnych jest",
+   "a": [
+    "decyzja administracyjna",
+    "wyrok sądu arbitrażowego",
+    "wyrok sądu powszechnego"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Świadectwo ukończenia przez strażnika szkolenia podstawowego wydaje",
+   "a": [
+    "komendant straży po otrzymaniu protokołu egzaminacyjnego",
+    "podmiot szkoleniowy po otrzymaniu opinii komendanta policji",
+    "właściwy komendant wojewódzki policji na podstawie protokołu egzaminacyjnego"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Kontrola ruchu drogowego wykonywana przez strażników miejskich odbywa się na podstawie upoważnienia wydanego przez",
+   "a": [
+    "prezydenta wójta burmistrza bezterminowo",
+    "właściwego komendanta powiatowego policji na okres 3 lat",
+    "właściwego komendanta powiatowego policji"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Funkcjonariuszem straży miejskiej może być osoba która",
+   "a": [
+    "jest obywatelem kraju UE",
+    "ukończyła 21 lat",
+    "posiada obywatelstwo polskie i powyżej 18 lat"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Straż miejska realizuje prawo do obserwowania przy użyciu środków technicznych",
+   "a": [
+    "krajobrazu i dźwięku zdarzeń w miejscach publicznych",
+    "krajobrazu zdarzeń w miejscach publicznych",
+    "obrazu zdarzeń jedynie zdalnie"
+   ],
+   "k": 1,
+   "w": "W odpowiedziach jest „krajobraz”, ale art. 11 ust. 2 ustawy o strażach gminnych mówi o „obrazie zdarzeń w miejscach publicznych”."
+  },
+  {
+   "q": "Mandat karny kredytowany jest prawomocny w momencie",
+   "a": [
+    "uiszczenia grzywny w określonym terminie",
+    "pokwitowania jego odbioru przez obwinionego",
+    "upływu 7 dni od chwili jego wystawienia"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Za wykroczenia odpowiada osoba która",
+   "a": [
+    "w dniu popełnienia czynu ukończyła 17 lat",
+    "popełniając czyn zabroniony z winy umyślnej ukończyła 18 lat",
+    "popełnia czyn zabroniony z winy umyślnej ukończyła 17 rok życia"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Grzywnę w postaci mandatu karnego gotówkowego można nałożyć wobec osoby, która",
+   "a": [
+    "nie posiada stałego zameldowania na terenie RP",
+    "obcokrajowca",
+    "przebywa czasowo na terenie RP lub nie ma stałego miejsca zamieszkania lub pobytu"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Wobec której kategorii wymienionych osób można użyć jedynie środki ŚPB w postaci technik obezwładniania",
+   "a": [
+    "osób których wygląd wskazuje na 18 lat",
+    "kobiet o widocznej ciąży",
+    "osób których wygląd wskazuje na wiek ok 15 lat"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Kradzież z włamaniem jest",
+   "a": [
+    "wykroczeniem gdy wartość rzeczy nie przekracza 800 zł",
+    "przestępstwem gdy wartość rzeczy przekracza 800 zł",
+    "zawsze przestępstwem, niezależnie od wartości"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Zgodnie z ustawą o ochronie zdrowia przed następstwami użycia wyrobów tytoniowych zakazuje się palenia",
+   "a": [
+    "w miejscach publicznych",
+    "na terenie ogródków działkowych",
+    "ogólnodostępnych miejscach przeznaczonych do zabaw dzieci"
+   ],
+   "k": 0,
+   "w": "Klucz w dokumencie: miejsca publiczne. Ogólnodostępne miejsca zabaw dzieci też są na liście zakazów (w tym samym dokumencie, pytanie otwarte 6), więc quiz zalicza obie odpowiedzi.",
+   "alt": 2
+  },
+  {
+   "q": "Kto nie opuszcza zbiegowiska publicznego pomimo wezwania uprawnionych służb",
+   "a": [
+    "52 KW",
+    "64 KW",
+    "50 KW"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Karami zgodnie z art. 18 KW",
+   "a": [
+    "areszt, nagana, grzywna",
+    "zakaz prowadzenia pojazdu, nawiązka, areszt, grzywna",
+    "areszt, grzywna, ograniczenie wolności, nagana"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Poinformowanie o prawie do odmowy przyjęcia mandatu karnego jest",
+   "a": [
+    "fakultatywne",
+    "obligatoryjne",
+    "obligatoryjne ale tylko wobec sprawców niektórych przestępstw"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Zgodnie z art. 15 ustawy o wychowaniu w trzeźwości zakaz sprzedaży obowiązuje",
+   "a": [
+    "na terenie zakładu pracy i miejsc zbiorowego żywienia napojów powyżej 18%",
+    "młodzieży poniżej 18 roku życia, zawartość alkoholu powyżej 18%",
+    "na kredyt lub pod zastaw"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Zakaz zatrzymywania i postoju pojazdu",
+   "a": [
+    "5 m",
+    "10m",
+    "15m"
+   ],
+   "k": 1,
+   "w": "Pytanie w dokumencie jest niepełne: nie podaje, od czego liczy się odległość. Klucz wskazuje 10 m."
+  },
+  {
+   "q": "Środkami odwoławczymi w sprawach o wykroczenia są",
+   "a": [
+    "apelacja i zażalenie",
+    "sprzeciw i apelacja",
+    "sprzeciw i zażalenie"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Podstawą organizacji służby ochrony na terenie obiektu",
+   "a": [
+    "instrukcja alarmowa",
+    "zarządzenia właściciela obiektu",
+    "plan ochrony obiektu"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Osobę można umieścić w izbie wytrzeźwień na",
+   "a": [
+    "12 godz. od doprowadzenia do izby",
+    "24 godz.",
+    "48 godz."
+   ],
+   "k": 1
+  },
+  {
+   "q": "Zgodnie z art. 12 ustawy o strażach gminnych, strażnik ma prawo do",
+   "a": [
+    "dokonywania kontroli osobistej osób podejrzanych o przestępstwo",
+    "dokonania kontroli osobistej i przeglądania bagażu osób pełnoletnich",
+    "dokonywania kontroli osobistej osoby i przeglądania bagażu podręcznego gdy istnieje uzasadnione podejrzenie popełnienia czynu zabronionego pod groźbą kary"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Odholowanie pojazdu",
+   "a": [
+    "postój pojazdu powoduje bezpośrednie zagrożenie",
+    "pozostawienia pojazdu w miejscu gdzie jest to zabronione i utrudnia ruch",
+    "pozostawienia pojazdu nie utrudnia ruchu i nie zagraża bezpieczeństwu"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Termin właściwy do usunięcia wraku we wniosku formalnym o wykonanie to",
+   "a": [
+    "7 dni",
+    "10 dni",
+    "5 dni"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Podstawowa jednostka samorządu terytorialnego wg Konstytucji to",
+   "a": [
+    "powiat",
+    "miasto",
+    "gmina"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Mandat karny gotówkowy staje się prawomocny z chwilą",
+   "a": [
+    "wręczenia go ukaranemu",
+    "uiszczenia grzywny funkcjonariuszowi, który je wystawił",
+    "wypełnienia druku mandatu karnego przez funkcjonariusza"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Podział ze względu na strefę działania ochrony obiektu",
+   "a": [
+    "czasowa, dorywcza, okazjonalna",
+    "posterunki stałe i doraźne",
+    "wewnętrzna, zewnętrzna i kompleksowa"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Obrona konieczna polega na",
+   "a": [
+    "odparciu bezpośredniego ataku na dobro chronione",
+    "poświęceniu jednego dobra dla drugiego",
+    "odparciu bezpośredniego ataku na obiekt użyteczności publicznej"
+   ],
+   "k": 0
+  },
+  {
+   "q": "W razie pożaru pojazdu konwoju",
+   "a": [
+    "2 drużyny, gaśnicza i ewakuacyjna",
+    "4 drużyny, zabezpieczająco - gaśnicza, ewakuacyjna, ochronna, zabezpieczająca",
+    "3 drużyny, gaśnicza, ewakuacyjna i ochronna"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Pracownik SM podlega określonej ocenie",
+   "a": [
+    "na piśmie, bezpośredni przełożony, nie rzadziej niż co 3 lata",
+    "na piśmie, przełożony, nie rzadziej niż co 2 lata i nie częściej niż co 6 miesięcy",
+    "nie rzadziej niż co 4 lata i nie częściej niż raz na 6 lat"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Koszty funkcjonowania straży pokrywa się",
+   "a": [
+    "z budżetu gminy",
+    "z budżetu województwa",
+    "z budżetu państwa"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Karę aresztu wymierza się w",
+   "a": [
+    "w tygodniach i dniach od 7 dni do 4 tygodni",
+    "w miesiącach od 1 do 3",
+    "w dniach od 5 do 30 dni"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Strażnik składa ślubowanie",
+   "a": [
+    "tylko ustnie w dniu ukończenia szkolenia podstawowego",
+    "pisemnie w dniu otrzymania umowy na czas nieokreślony",
+    "pisemnie z dniem zatrudnienia"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Przestępstwa dzielimy na",
+   "a": [
+    "zbrodnie i wykroczenia",
+    "zbrodnie i przewinienia",
+    "zbrodnie i występek"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Dokumentami potwierdzającymi tożsamość osoby są",
+   "a": [
+    "dowód osobisty, paszport, dowód osobisty cudzoziemca",
+    "dowód osobisty, prawo jazdy, polisa opłacona",
+    "dowód osobisty, zaświadczenie o zarobkach, dowód rejestracyjny pojazdu"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Pierwszą czynnością funkcjonariusza po przybyciu na miejsce wypadku jest",
+   "a": [
+    "zadbanie o bezpieczeństwo swoje i innych",
+    "wezwanie pomocy",
+    "wysłuchanie relacji świadków"
+   ],
+   "k": 0
+  },
+  {
+   "q": "Postępowanie administracyjne w Polsce jest",
+   "a": [
+    "jednoinstancyjne",
+    "dwuinstancyjne",
+    "bezinstancyjne"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Zgodnie z art. 130a pojazd jest usuwany z drogi na koszt właściciela",
+   "a": [
+    "gdy pozostawiony jest w miejscu zabronionym",
+    "gdy pozostawiony jest w miejscu zabronionym ale utrudnia ruch",
+    "gdy utrudnia ruch i zagraża bezpieczeństwu, i stoi w miejscu zabronionym"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Zgodnie z art. 29a ustawy o strażach gminnych",
+   "a": [
+    "łącznie z pracą w godz. nadliczbowych nie może przekroczyć 52/4 miesiące rozliczeniowe",
+    "łącznie z pracą w godz. nadliczbowych nie może przekroczyć 46/3 miesiące rozliczeniowe",
+    "łącznie z pracą w godz. nadliczbowych nie może przekroczyć 48 / 4 miesiące rozliczeniowe"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Postępowanie w sprawach o wykroczenia powinno odbywać się przed sądem",
+   "a": [
+    "na żądanie osoby obwinionej",
+    "zawsze",
+    "gdy zachodzi wątpliwość co do poczytalności"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Strażnik miejski podczas kontroli publicznego transportu drogowego sprawdza",
+   "a": [
+    "wszystkie dokumenty przewoźnika i ładunek",
+    "zaświadczenie przewozu i tarczy kierowcy",
+    "zaświadczenie i potwierdzenie przewozu"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Celem ochrony obiektu jest",
+   "a": [
+    "zapewnienie bezpieczeństwa obiektu",
+    "reagowanie na wszystkie wykroczenia na obiekcie",
+    "ochrona osób na terenie obiektu"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Przesłanka wyłączająca karę pouczenia i nagany to",
+   "a": [
+    "popełnienie wykroczenia w warunkach recydywy specjalnej",
+    "popełnienia szkody na korzyść małoletnich",
+    "popełnienie wykroczenia o charakterze chuligańskim"
+   ],
+   "k": 0,
+   "w": "Klucz w dokumencie: recydywa specjalna. Art. 36 § 2 KW mówi, że nagany nie można orzec za wykroczenie o charakterze chuligańskim. Quiz zalicza obie odpowiedzi; zapytaj prowadzącego, której oczekuje.",
+   "alt": 2
+  },
+  {
+   "q": "Organem władnym do uchylenia prawomocnego mandatu karnego jest",
+   "a": [
+    "prezydent miasta, burmistrz na wniosek komendanta SM",
+    "sąd właściwy, na którego terenie została nałożona grzywna",
+    "sąd właściwy dla miejsca zamieszkania osoby"
+   ],
+   "k": 1
+  },
+  {
+   "q": "Akty prawa miejscowego podlegają ogłoszeniu w",
+   "a": [
+    "dzienniku urzędowym ministrów",
+    "dzienniku ustaw",
+    "w wojewódzkim dzienniku urzędowym"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Strażnik wykonując czynności w zakresie kontroli ruchu drogowego może zatrzymać pojazd gdy kierowca",
+   "a": [
+    "kieruje pojazdem bez włączonych świateł",
+    "kieruje pojazdem bez zapiętych pasów",
+    "nie zastosował się do znaku B-1"
+   ],
+   "k": 2
+  },
+  {
+   "q": "Zabrania się postoju pojazdu",
+   "a": [
+    "w miejscu utrudniającym dostęp do innych prawidłowo zaparkowanych pojazdów",
+    "w strefie zamieszkania",
+    "w miejscu utrudniającym dostęp do innego prawidłowo zaparkowanego pojazdu lub wyjazd tego pojazdu"
+   ],
+   "k": 2
+  }
+ ],
+ "o": [
+  {
+   "q": "Wymień zgodnie z Kodeksem drogowym zasady dotyczące postoju pojazdów",
+   "s": "art. 49 PoRD (wg dokumentu)",
+   "p": [
+    "Tylko w miejscu i warunkach, w których pojazd jest z dostatecznej odległości widoczny dla innych i nie zagraża bezpieczeństwu ruchu ani go nie utrudnia",
+    "Na jezdni: jak najbliżej jej krawędzi i równolegle do niej",
+    "Sposób zatrzymania lub postoju zgodny ze wskazaniem znaków drogowych",
+    "W czasie postoju pojazd zabezpieczony przed uruchomieniem przez osobę niepowołaną, z zachowaniem innych środków ostrożności niezbędnych do uniknięcia wypadku"
+   ]
+  },
+  {
+   "q": "Wymień środki karne właściwe Kodeksowi wykroczeń",
+   "s": "art. 28 § 1 KW",
+   "p": [
+    "Zakaz prowadzenia pojazdów",
+    "Przepadek przedmiotów",
+    "Nawiązka",
+    "Obowiązek naprawienia szkody",
+    "Podanie orzeczenia o ukaraniu do publicznej wiadomości w szczególny sposób",
+    "Inne środki karne określone przez ustawę"
+   ]
+  },
+  {
+   "q": "Wyjaśnij pojęcie immunitetu",
+   "s": "",
+   "p": [
+    "Instytucja chroniąca osobę pełniącą ważną funkcję od odpowiedzialności karnej za popełnione przestępstwa",
+    "W Polsce przysługuje m.in. posłom i sędziom",
+    "Może oznaczać stałe uchylenie karalności albo czasowe zwolnienie z możliwości wszczęcia postępowania karnego"
+   ]
+  },
+  {
+   "q": "Kto może zostać funkcjonariuszem straży miejskiej / gminnej?",
+   "s": "art. 24 ustawy o strażach gminnych",
+   "p": [
+    "Posiada obywatelstwo polskie",
+    "Ukończył 21 lat",
+    "Korzysta z pełni praw publicznych",
+    "Ma co najmniej wykształcenie średnie lub średnie branżowe",
+    "Cieszy się nienaganną opinią",
+    "Jest sprawny pod względem fizycznym i psychicznym",
+    "Nie był skazany prawomocnym wyrokiem za umyślne przestępstwo ścigane z oskarżenia publicznego lub przestępstwo skarbowe",
+    "Ma uregulowany stosunek do służby wojskowej"
+   ]
+  },
+  {
+   "q": "Podaj definicję konwoju",
+   "s": "",
+   "p": [
+    "Zespół czynności związanych z przemieszczaniem",
+    "osoby konwojowanej",
+    "albo przedmiotów niebezpiecznych lub wartościowych"
+   ]
+  },
+  {
+   "q": "Gdzie obowiązuje zakaz palenia wyrobów tytoniowych?",
+   "s": "art. 5 ustawy o ochronie zdrowia przed następstwami używania tytoniu",
+   "p": [
+    "Zakłady lecznicze i inne obiekty, gdzie udziela się świadczeń zdrowotnych",
+    "Jednostki systemu oświaty i pomocy społecznej",
+    "Uczelnie",
+    "Zakłady pracy",
+    "Obiekty kultury i wypoczynku do użytku publicznego",
+    "Lokale gastronomiczno-rozrywkowe",
+    "Pasażerskie środki transportu publicznego i obiekty obsługi pasażerów",
+    "Przystanki komunikacji publicznej",
+    "Obiekty sportowe",
+    "Ogólnodostępne miejsca do zabaw dzieci",
+    "Inne miejsca użytku publicznego"
+   ]
+  },
+  {
+   "q": "Wymień rodzaje mandatów karnych i podaj, kiedy stają się prawomocne",
+   "s": "",
+   "p": [
+    "Kredytowany: z chwilą podpisania (pokwitowania odbioru)",
+    "Gotówkowy: z chwilą opłacenia",
+    "Zaoczny: z chwilą opłacenia"
+   ]
+  },
+  {
+   "q": "Jakich środków przymusu bezpośredniego może użyć strażnik?",
+   "s": "ustawa o ŚPB i broni palnej + ustawa o strażach gminnych",
+   "p": [
+    "Siła fizyczna: techniki transportowe i obrony (bez technik ataku)",
+    "Kajdanki: wyłącznie zakładane na ręce",
+    "Pałka służbowa",
+    "Pies służbowy",
+    "Siatka obezwładniająca",
+    "Chemiczne środki obezwładniające: ręczne miotacze substancji"
+   ],
+   "w": "Lista w dokumencie jest niepełna. Art. 14 ustawy o strażach gminnych wskazuje też art. 12 ust. 1 pkt 13 ustawy o ŚPB, czyli przedmioty do obezwładniania za pomocą energii elektrycznej."
+  },
+  {
+   "q": "Wobec kogo i w jakim zakresie strażnicy mogą wykonywać kontrolę ruchu drogowego?",
+   "s": "art. 129b ust. 2 PoRD",
+   "p": [
+    "Kierujący pojazdem niestosujący się do zakazu ruchu w obu kierunkach (B-1)",
+    "Naruszający przepisy o zatrzymaniu lub postoju pojazdów",
+    "Naruszający przepisy o ruchu motorowerów, rowerów, wózków rowerowych, hulajnóg elektrycznych, UTO, pojazdów zaprzęgowych, jeździe wierzchem i pędzeniu zwierząt",
+    "Naruszający przepisy o ruchu pieszych i osób na urządzeniach wspomagających ruch",
+    "Naruszający ograniczenia w strefie czystego transportu",
+    "Naruszający przepisy o nacisku osi"
+   ]
+  },
+  {
+   "q": "Podaj przypadki użycia pałki służbowej (minimum 4)",
+   "s": "art. 11 pkt 1–11 i 13 ustawy o ŚPB (wg dokumentu)",
+   "p": [
+    "Wyegzekwowanie wymaganego prawem zachowania zgodnie z wydanym poleceniem",
+    "Odparcie bezpośredniego, bezprawnego zamachu na życie, zdrowie lub wolność uprawnionego lub innej osoby",
+    "Przeciwdziałanie czynnościom zmierzającym bezpośrednio do takiego zamachu",
+    "Przeciwdziałanie naruszeniu porządku lub bezpieczeństwa publicznego",
+    "Przeciwdziałanie bezpośredniemu zamachowi na ochraniane obszary, obiekty lub urządzenia",
+    "Ochrona porządku lub bezpieczeństwa na chronionych obszarach lub w obiektach",
+    "Przeciwdziałanie niszczeniu mienia",
+    "Zapewnienie bezpieczeństwa konwoju lub doprowadzenia",
+    "Ujęcie osoby, udaremnienie jej ucieczki lub pościg",
+    "Pokonanie czynnego oporu"
+   ]
+  },
+  {
+   "q": "Wyjaśnij pojęcie i cel legitymowania. Podaj podstawę prawną",
+   "s": "art. 12 ust. 1 pkt 2 ustawy o strażach gminnych",
+   "p": [
+    "Czynność służbowa polegająca na ustaleniu lub potwierdzeniu tożsamości osoby na podstawie dokumentów lub oświadczeń innych osób",
+    "Cel: ustalenie sprawcy wykroczenia lub przestępstwa",
+    "Cel: identyfikacja świadków zdarzenia",
+    "Cel: wykonanie innych zadań ustawowych, np. ujęcie osoby stwarzającej zagrożenie lub poszukiwanej",
+    "Podstawa: art. 12 ust. 1 pkt 2, legitymowanie osób w uzasadnionych przypadkach w celu ustalenia tożsamości"
+   ]
+  },
+  {
+   "q": "Podaj definicję wykroczenia",
+   "s": "art. 1 KW",
+   "p": [
+    "Czyn społecznie szkodliwy",
+    "Zabroniony przez ustawę w czasie jego popełnienia",
+    "Pod groźbą kary aresztu, ograniczenia wolności, grzywny do 5000 zł lub nagany",
+    "Zawiniony: sprawcy można przypisać winę w czasie czynu",
+    "Odpowiada osoba, która w czasie popełnienia czynu ukończyła 17 lat"
+   ]
+  },
+  {
+   "q": "Jak można ustalić tożsamość osoby?",
+   "s": "",
+   "p": [
+    "Dowód osobisty",
+    "Paszport",
+    "Zagraniczny dokument tożsamości",
+    "Dokument elektroniczny",
+    "Inny dokument zawierający fotografię oraz numer i serię",
+    "Oświadczenie innej, wylegitymowanej osoby",
+    "Osobista znajomość strażnika"
+   ]
+  },
+  {
+   "q": "Kiedy udział obrońcy w postępowaniu karnym jest obligatoryjny?",
+   "s": "art. 79 i 80 KPK",
+   "p": [
+    "Oskarżony nie ukończył 18 lat",
+    "Jest głuchy, niemy lub niewidomy",
+    "Uzasadniona wątpliwość, czy w czasie czynu mógł rozpoznać jego znaczenie lub kierować swoim postępowaniem",
+    "Uzasadniona wątpliwość, czy stan zdrowia psychicznego pozwala mu na udział w postępowaniu lub samodzielną i rozsądną obronę",
+    "Sprawa dotyczy zbrodni (art. 80)"
+   ]
+  },
+  {
+   "q": "Kiedy mamy do czynienia ze stanem wyższej konieczności? Podaj warunki",
+   "s": "art. 26 § 1 KK",
+   "p": [
+    "Działanie w celu uchylenia bezpośredniego niebezpieczeństwa (nie tylko od człowieka)",
+    "Niebezpieczeństwo grozi jakiemukolwiek dobru chronionemu prawem",
+    "Niebezpieczeństwa nie można inaczej uniknąć (subsydiarność)",
+    "Dobro poświęcone ma wartość niższą od ratowanego",
+    "Przykład: wybicie szyby w cudzym aucie, aby uratować dziecko lub zwierzę"
+   ]
+  },
+  {
+   "q": "Podaj podstawowe obowiązki w służbie ochronnej i sposób jej dokumentowania",
+   "s": "",
+   "p": [
+    "Ochrona osób i mienia",
+    "Kontrola obiektu",
+    "Reagowanie na zagrożenia",
+    "Dokumentowanie służby",
+    "Dokumenty: tabela służby, dziennik służby, dziennik wydarzeń"
+   ]
+  },
+  {
+   "q": "W jakich przypadkach można doprowadzić osobę do izby wytrzeźwień?",
+   "s": "",
+   "p": [
+    "Stan i zachowanie zagraża życiu i bezpieczeństwu jej samej lub innych",
+    "Osoba budzi zgorszenie w miejscu publicznym",
+    "Osoba nie ma widocznych obrażeń"
+   ]
+  },
+  {
+   "q": "Gdzie zabrania się sprzedaży, podawania i spożywania alkoholu?",
+   "s": "art. 14 ustawy o wychowaniu w trzeźwości",
+   "p": [
+    "Szkoły, domy studenckie, placówki oświatowo-wychowawcze i opiekuńcze",
+    "Zakłady pracy i miejsca zbiorowego żywienia pracowników",
+    "Miejsca i czas masowych zgromadzeń",
+    "Miejsca publiczne, z wyjątkiem miejsc przeznaczonych do spożycia na miejscu w punktach sprzedaży",
+    "Środki i obiekty transportu publicznego; wyjątki: wagony restauracyjne i bufety, pociągi międzynarodowe, międzynarodowe porty lotnicze i samoloty, statki i porty morskie",
+    "Obiekty organów wojskowych i spraw wewnętrznych oraz rejon koszar",
+    "Powyżej 18%: zakaz sprzedaży, podawania i spożywania w ośrodkach szkoleniowych",
+    "Powyżej 18%: zakaz sprzedaży i podawania w domach wypoczynkowych"
+   ]
+  },
+  {
+   "q": "Co powinien zawierać wniosek o ukaranie do sądu?",
+   "s": "art. 57 KPW",
+   "p": [
+    "Imię, nazwisko i adres obwinionego oraz inne dane do ustalenia tożsamości",
+    "Określenie zarzucanego czynu: miejsce, czas, sposób, okoliczności",
+    "Wskazanie dowodów",
+    "Imię, nazwisko i podpis sporządzającego (adres, gdy wniosek składa pokrzywdzony)",
+    "Oskarżyciel publiczny dodatkowo: przepisy, pod które czyn podpada",
+    "Miejsce zatrudnienia obwinionego i w miarę możliwości jego warunki materialne, rodzinne i osobiste",
+    "Pokrzywdzeni, o ile ich ujawniono",
+    "Wysokość wyrządzonej szkody",
+    "Stanowisko osoby sporządzającej wniosek",
+    "Sąd właściwy do rozpoznania sprawy",
+    "Dane o uprzednim skazaniu za podobny czyn, jeśli oskarżyciel się na to powołuje",
+    "Załączniki: materiały czynności wyjaśniających, adresy świadków i pokrzywdzonych, odpis wniosku dla każdego obwinionego"
+   ]
+  },
+  {
+   "q": "Podaj definicję ochrony obiektu",
+   "s": "",
+   "p": [
+    "Działania zapobiegające przestępstwom i wykroczeniom przeciwko mieniu",
+    "Przeciwdziałające powstawaniu szkody wynikającej z tych zdarzeń",
+    "Niedopuszczające do wstępu osób nieuprawnionych na teren chroniony"
+   ],
+   "w": "W dokumencie jest „dopuszczające do wstępu osób nieuprawnionych”. To najpewniej literówka, więc tutaj jest „niedopuszczające”."
+  },
+  {
+   "q": "Podaj zasady użycia środków przymusu bezpośredniego",
+   "s": "",
+   "p": [
+    "Minimalizacji skutków: możliwie najmniejsza szkoda",
+    "Szczególnej ostrożności: ŚPB mogą zagrażać życiu lub zdrowiu",
+    "Przestrzegania praw człowieka i etyki zawodowej",
+    "Niezbędności: tylko w zakresie niezbędnym do osiągnięcia celu",
+    "Celowości: tylko do celów z ustawy; odstąpić, gdy cel osiągnięto",
+    "Proporcjonalności: odpowiednio do zagrożenia, środek o najmniejszej dolegliwości",
+    "Kompetencji (legalności): wyłącznie przy realizacji zadań ustawowych",
+    "Ostrzeżenia: uprzedzić o zamiarze użycia, gdy wezwanie było bezskuteczne",
+    "Ostateczności: gdy nie ma innego sposobu osiągnięcia celu",
+    "Ponadto: adekwatności, koncentracji, ograniczenia podmiotowego, odpowiedzialności"
+   ]
+  },
+  {
+   "q": "Omów postępowanie konwojentów w razie wydarzenia nadzwyczajnego",
+   "s": "§ 43 zarządzenia 360 KGP (wg dokumentu)",
+   "p": [
+    "Wezwać pomocy hasłem „konwój wzywa pomocy” i niezwłocznie powiadomić dyżurnego właściwej jednostki Policji",
+    "Dowodzić obroną konwoju, zapewnić pierwszą pomoc, w miarę możliwości zorganizować pościg",
+    "Zabezpieczyć miejsce wydarzenia",
+    "Niezwłocznie sporządzić szczegółową notatkę służbową: dla dyżurnego, kopia dla bezpośredniego przełożonego",
+    "Przy pożarze trzy grupy: gasząca, ochraniająca, ratująca"
+   ]
+  },
+  {
+   "q": "Na czym powinno polegać zabezpieczenie miejsca zdarzenia?",
+   "s": "",
+   "p": [
+    "Zapewnienie bezpieczeństwa sobie i innym",
+    "Zabezpieczenie miejsca zdarzenia",
+    "Usuwanie osób postronnych",
+    "Udzielenie pomocy w razie potrzeby",
+    "Rejestrowanie zdarzeń",
+    "Ustalenie świadków zdarzenia"
+   ]
+  },
+  {
+   "q": "Kiedy pojazd JEST usuwany na koszt właściciela (sytuacje obligatoryjne)?",
+   "s": "art. 130a ust. 1 PoRD",
+   "p": [
+    "Pozostawiony w miejscu zabronionym i utrudnia ruch lub w inny sposób zagraża bezpieczeństwu",
+    "Brak dokumentu OC, gdy pojazd jest zarejestrowany w kraju spoza UE",
+    "Przekroczone wymiary, masa całkowita lub nacisk osi, chyba że można skierować pojazd na pobliską właściwą drogę",
+    "Bez karty parkingowej na miejscu dla osób niepełnosprawnych",
+    "W miejscu ze znakiem o usunięciu na koszt właściciela (tabliczka T-24)",
+    "Kierujący bez uprawnień lub z zatrzymanym prawem jazdy i nie ma komu przekazać pojazdu",
+    "Porusza się po drodze innej niż wyznaczona"
+   ]
+  },
+  {
+   "q": "Kiedy pojazd MOŻE być usunięty z drogi (sytuacje warunkowe i wraki)?",
+   "s": "art. 130a ust. 2–3 i art. 50a PoRD",
+   "p": [
+    "Warunek z ust. 2: nie można zabezpieczyć pojazdu w inny sposób",
+    "Kierujący nietrzeźwy, po użyciu alkoholu lub podobnie działającego środka",
+    "Kierujący nie ma przy sobie wymaganych dokumentów",
+    "Stan techniczny zagraża bezpieczeństwu, uszkadza drogę lub narusza wymagania ochrony środowiska",
+    "Ust. 3: pojazd utrudnia prowadzenie akcji ratowniczej",
+    "Art. 50a: brak tablic albo stan wskazuje, że pojazd nie jest używany (wrak); usuwa straż gminna lub Policja"
+   ]
+  },
+  {
+   "q": "Wyjaśnij pojęcie obrony koniecznej. Podaj przykład",
+   "s": "art. 25 KK",
+   "p": [
+    "Ochrona dóbr własnych lub innej osoby; muszą wystąpić zamach i obrona",
+    "Zamach rzeczywisty (realny)",
+    "Zamach bezprawny (tylko od człowieka)",
+    "Zamach bezpośredni",
+    "Obrona współmierna do zamachu; zamachem może być też zaniechanie",
+    "Charakter samoistny: można bronić się środkami koniecznymi, by zmusić napastnika do odstąpienia",
+    "Przykład: odparcie ataku podczas pobicia"
+   ]
+  },
+  {
+   "q": "Kiedy dochodzi do przekroczenia granic obrony koniecznej i jakie są skutki?",
+   "s": "art. 25 § 2–3 KK",
+   "p": [
+    "Zamach ustał, a my dalej się bronimy",
+    "Sposób obrony był niewspółmierny do niebezpieczeństwa zamachu",
+    "§ 2: sąd może nadzwyczajnie złagodzić karę, a nawet odstąpić od jej wymierzenia",
+    "§ 2a: brak kary przy odpieraniu wdarcia się do mieszkania, domu lub na ogrodzony teren, chyba że przekroczenie było rażące",
+    "§ 3: brak kary, gdy działano pod wpływem strachu lub wzburzenia usprawiedliwionych okolicznościami"
+   ]
+  },
+  {
+   "q": "Kto i w jaki sposób może utworzyć straż miejską?",
+   "s": "art. 2 ustawy o strażach gminnych",
+   "p": [
+    "Rada gminy",
+    "W drodze uchwały",
+    "Po zasięgnięciu opinii komendanta wojewódzkiego Policji"
+   ]
+  },
+  {
+   "q": "Wyjaśnij różnicę: użycie a wykorzystanie ŚPB",
+   "s": "",
+   "p": [
+    "Użycie: zastosowanie ŚPB wobec osoby",
+    "Wykorzystanie: zastosowanie wobec zwierzęcia",
+    "Wykorzystanie: zatrzymanie, zablokowanie lub unieruchomienie pojazdu albo pokonanie przeszkody"
+   ]
+  },
+  {
+   "q": "Kiedy wykroczenie uważa się za popełnione? Omów umyślne i nieumyślne",
+   "s": "art. 6 KW",
+   "p": [
+    "Sprawca ukończył 17 lat i można przypisać mu winę",
+    "Czyn jest zabroniony przez ustawę w chwili popełnienia i społecznie szkodliwy",
+    "Umyślne: sprawca chce popełnić czyn albo przewiduje taką możliwość i godzi się na to",
+    "Nieumyślne: brak zamiaru, ale nie zachował ostrożności, choć skutki przewidział lub mógł przewidzieć"
+   ]
+  },
+  {
+   "q": "Wymień zakazy obowiązujące konwojentów",
+   "s": "zarządzenie 360 KGP (wg dokumentu)",
+   "p": [
+    "Nie pozostawiać osoby konwojowanej bez nadzoru",
+    "Nie udzielać osobom postronnym informacji o konwoju lub osobach konwojowanych",
+    "Nie podejmować czynności niezwiązanych z konwojem"
+   ]
+  },
+  {
+   "q": "O jakich prawach musi być pouczona osoba, wobec której jest podstawa do wniosku o ukaranie?",
+   "s": "KPW",
+   "p": [
+    "Prawo do obrony",
+    "Składanie wyjaśnień",
+    "Odmowa składania wyjaśnień",
+    "Zgłaszanie wniosków dowodowych",
+    "Przeglądanie akt",
+    "Pomoc tłumacza"
+   ]
+  },
+  {
+   "q": "Wymień obowiązki strażnika miejskiego",
+   "s": "art. 27 ustawy o strażach gminnych",
+   "p": [
+    "Przestrzeganie prawa; rzetelne, bezstronne i terminowe wykonywanie poleceń przełożonych",
+    "Poszanowanie powagi, honoru i godności obywateli i własnej",
+    "Zachowanie tajemnicy prawnie chronionej",
+    "Interwencje przy zagrożeniu życia, zdrowia lub mienia i naruszeniu dóbr osobistych",
+    "Uprzejmość i życzliwość wobec obywateli, przełożonych, podwładnych i współpracowników",
+    "Stałe podnoszenie kwalifikacji zawodowych",
+    "Zachowanie się z godnością w czasie pracy i poza nią"
+   ]
+  },
+  {
+   "q": "Wymień rodzaje środków przymusu bezpośredniego",
+   "s": "art. 12 ustawy o ŚPB",
+   "p": [
+    "Siła fizyczna",
+    "Kajdanki",
+    "Kaftan bezpieczeństwa i pasy obezwładniające",
+    "Siatka obezwładniająca i podobne środki",
+    "Kask zabezpieczający",
+    "Pałka służbowa",
+    "Wodne środki obezwładniające",
+    "Zwierzęta służbowe",
+    "Chemiczne środki obezwładniające",
+    "Pociski niepenetracyjne",
+    "Obezwładnianie za pomocą energii elektrycznej",
+    "Pojazdy służbowe",
+    "Środki pirotechniczne ogłuszające lub olśniewające",
+    "Środki do zatrzymywania i unieruchamiania pojazdów",
+    "Środki do pokonywania zamknięć budowlanych i przeszkód, w tym materiały wybuchowe",
+    "Środki do zniszczenia, unieruchomienia lub przejęcia bezzałogowego statku powietrznego",
+    "Cela zabezpieczająca",
+    "Izba lub pokój izolacyjny"
+   ]
+  },
+  {
+   "q": "Omów pałkę służbową: cel i ograniczenia",
+   "s": "art. 19 ustawy o ŚPB",
+   "p": [
+    "Obezwładnienie osoby przez zadanie bólu fizycznego lub zablokowanie kończyn",
+    "Wykorzystanie w celu obezwładnienia zwierzęcia",
+    "Nie wolno uderzać ani pchać w głowę, szyję, brzuch oraz nieumięśnione i szczególnie wrażliwe części ciała",
+    "Wyjątek: konieczność odparcia zamachu bezpośrednio zagrażającego życiu lub zdrowiu"
+   ]
+  },
+  {
+   "q": "Kiedy ustaje karalność za wykroczenie?",
+   "s": "art. 45 § 1 KW",
+   "p": [
+    "Gdy od popełnienia upłynął rok",
+    "Jeśli w tym czasie wszczęto postępowanie: z upływem 2 lat od zakończenia tego okresu"
+   ]
+  },
+  {
+   "q": "Podaj hierarchię źródeł prawa powszechnie obowiązującego w Polsce",
+   "s": "",
+   "p": [
+    "1. Konstytucja",
+    "2. Ratyfikowane umowy międzynarodowe",
+    "3. Ustawy",
+    "4. Rozporządzenia",
+    "5. Rozporządzenia z mocą ustawy (stan wojenny, gdy organ ustawodawczy nie może się zebrać)",
+    "6. Akty prawa miejscowego"
+   ],
+   "w": "Dwie różnice wobec dokumentu. Dyrektywy UE nie są ratyfikowanymi umowami, choć dokument podaje je jako przykład. Rozporządzenia z mocą ustawy wydaje Prezydent, gdy zebrać się nie może Sejm (art. 234 Konstytucji), a nie Rada Ministrów, i mają one rangę ustawy."
+  },
+  {
+   "q": "Wymień kary zasadnicze z KW i ich wysokości",
+   "s": "art. 18 KW",
+   "p": [
+    "Areszt: od 5 do 30 dni",
+    "Ograniczenie wolności: 1 miesiąc",
+    "Grzywna: od 20 zł do 5000 zł, chyba że ustawa stanowi inaczej",
+    "Nagana"
+   ]
+  },
+  {
+   "q": "Wymień środki karne z Kodeksu karnego",
+   "s": "art. 39 KK",
+   "p": [
+    "Pozbawienie praw publicznych",
+    "Zakaz zajmowania stanowiska, wykonywania zawodu lub prowadzenia działalności gospodarczej",
+    "Zakaz działalności związanej z wychowaniem, leczeniem, edukacją małoletnich lub opieką nad nimi",
+    "Zakaz przebywania w określonych miejscach, kontaktowania się, zbliżania się lub opuszczania miejsca pobytu bez zgody sądu",
+    "Zakaz wstępu na imprezę masową",
+    "Zakaz wstępu do ośrodków gier i udziału w grach hazardowych",
+    "Nakaz okresowego opuszczenia lokalu zajmowanego wspólnie z pokrzywdzonym",
+    "Zakaz prowadzenia pojazdów",
+    "Świadczenie pieniężne",
+    "Podanie wyroku do publicznej wiadomości",
+    "Degradacja",
+    "Zakaz pracy w organach państwowych i samorządowych oraz spółkach z co najmniej 10% udziałem publicznym"
+   ]
+  },
+  {
+   "q": "Dodatkowe: wymień zadania straży gminnej",
+   "s": "art. 11 ust. 1 ustawy o strażach gminnych",
+   "p": [
+    "Ochrona spokoju i porządku w miejscach publicznych",
+    "Porządek i kontrola ruchu drogowego w zakresie z przepisów",
+    "Kontrola publicznego transportu zbiorowego",
+    "Współdziałanie w ratowaniu życia i zdrowia, usuwaniu awarii i skutków klęsk żywiołowych",
+    "Zabezpieczenie miejsca przestępstwa lub katastrofy do przybycia służb i ustalenie świadków",
+    "Ochrona obiektów komunalnych i urządzeń użyteczności publicznej",
+    "Ochrona porządku podczas zgromadzeń i imprez publicznych",
+    "Doprowadzanie nietrzeźwych do izby wytrzeźwień lub miejsca zamieszkania",
+    "Informowanie społeczności o zagrożeniach i działania zapobiegawcze",
+    "Konwojowanie dokumentów, przedmiotów wartościowych i pieniędzy dla gminy"
+   ]
+  },
+  {
+   "q": "Dodatkowe: w jakim celu straż może rejestrować obraz w miejscach publicznych?",
+   "s": "art. 11 ust. 2 ustawy o strażach gminnych",
+   "p": [
+    "Utrwalanie dowodów przestępstwa lub wykroczenia",
+    "Przeciwdziałanie naruszaniu spokoju i porządku w miejscach publicznych",
+    "Ochrona obiektów komunalnych i urządzeń użyteczności publicznej",
+    "Warunek: czynności są niezbędne do wykonywania zadań"
+   ]
+  },
+  {
+   "q": "Dodatkowe: wymień uprawnienia strażnika",
+   "s": "art. 12 ust. 1 ustawy o strażach gminnych",
+   "p": [
+    "Pouczanie, zwracanie uwagi, ostrzeganie i inne środki wychowawcze",
+    "Legitymowanie w uzasadnionych przypadkach",
+    "Ujęcie osób stwarzających oczywiste, bezpośrednie zagrożenie i niezwłoczne doprowadzenie do Policji",
+    "Kontrola osobista i przeglądanie podręcznego bagażu",
+    "Sprawdzenie prewencyjne osób doprowadzanych",
+    "Nakładanie grzywien w postępowaniu mandatowym",
+    "Czynności wyjaśniające, wnioski o ukaranie, oskarżanie przed sądem, środki odwoławcze",
+    "Usuwanie pojazdów i blokowanie kół",
+    "Wydawanie poleceń określonego zachowania się",
+    "Żądanie pomocy od instytucji państwowych i samorządowych",
+    "W nagłych przypadkach: zwrócenie się o pomoc do jednostek gospodarczych, organizacji i każdej osoby"
+   ]
+  },
+  {
+   "q": "Dodatkowe: na czym polega kontrola osobista i jak się ją zaczyna?",
+   "s": "art. 12 ust. 1c–1e ustawy o strażach gminnych",
+   "p": [
+    "Sprawdzenie odzieży, obuwia i przedmiotów na ciele",
+    "Sprawdzenie podręcznego bagażu i innych posiadanych przedmiotów",
+    "Sprawdzenie jamy ustnej, nosa, uszu i włosów",
+    "Wzrokowo lub manualnie",
+    "Strażnik podaje stanowisko, imię i nazwisko, podstawę prawną i przyczynę",
+    "Legitymuje osobę kontrolowaną i inne osoby uczestniczące",
+    "Może wezwać do dobrowolnego wydania broni lub niebezpiecznych przedmiotów; odbiera je"
+   ]
+  },
+  {
+   "q": "Dodatkowe: kto i gdzie przeprowadza kontrolę osobistą, kto może być obecny?",
+   "s": "art. 12 ust. 1g–1i ustawy o strażach gminnych",
+   "p": [
+    "Strażnik tej samej płci, w miejscu niedostępnym dla osób postronnych",
+    "Wyjątek: gdy trzeba działać niezwłocznie, np. zagrożenie życia, zdrowia lub mienia",
+    "Może być obecna osoba przybrana przez strażnika",
+    "Może być obecna osoba wskazana przez kontrolowanego, jeśli nie uniemożliwi ani istotnie nie utrudni kontroli"
+   ]
+  },
+  {
+   "q": "Dodatkowe: co po zakończeniu kontroli osobistej?",
+   "s": "art. 12 ust. 1j–1n ustawy o strażach gminnych",
+   "p": [
+    "Pouczenie o prawie do zażalenia i do żądania protokołu",
+    "Protokół na żądanie zgłoszone bezpośrednio po kontroli albo gdy znaleziono broń lub inne niebezpieczne czy zakazane przedmioty",
+    "W pozostałych przypadkach wpis w notatniku służbowym lub notatka służbowa",
+    "Zażalenie do sądu rejonowego miejsca kontroli w terminie 7 dni",
+    "Sąd bada zasadność, legalność i prawidłowość; o nieprawidłowościach zawiadamia prokuratora i komendanta straży"
+   ]
+  },
+  {
+   "q": "Dodatkowe: na czym polega sprawdzenie prewencyjne osób doprowadzanych?",
+   "s": "art. 12 ust. 1o–1q ustawy o strażach gminnych",
+   "p": [
+    "Manualne sprawdzenie osoby, jej odzieży i przedmiotów na ciele lub przez nią posiadanych",
+    "W uzasadnionych przypadkach badanie zawartości alkoholu w wydychanym powietrzu",
+    "Przy uzasadnionym podejrzeniu posiadania niebezpiecznych przedmiotów: kontrola osobista"
+   ]
+  }
+ ]
+}
